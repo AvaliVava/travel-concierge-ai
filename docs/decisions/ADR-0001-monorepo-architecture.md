@@ -42,6 +42,11 @@ infrastructure remains conditional on evidence and a later ADR.
 
 ## Consequences and unresolved items
 
+Subsequent decision: [ADR-0002](ADR-0002-python-api-database-conventions.md),
+approved on 2026-11-10, decides the Python API/database portion of OPEN-14 for
+Milestone 2. The initial foundation context below is retained; frontend, worker
+and other packaging concerns remain unresolved and OPEN-14 is not fully closed.
+
 The repository provides common locations for code, contracts, tests, evaluations,
 and documentation while retaining explicit security and transaction boundaries.
 Maintaining those boundaries requires implementation and review; a directory tree

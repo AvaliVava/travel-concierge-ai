@@ -1,5 +1,10 @@
 # Foundation baseline
 
+Historical record of the foundation task. Subsequent Python API/database design
+approval and checkpoint 2B evidence are recorded in the
+[2B baseline](MILESTONE_2B_BASELINE.md). The open-decision and implementation
+statements below describe their original foundation checkpoint.
+
 Date: 2026-11-10. Source:
 [Foundation Specification v1.0](../product-requirements/TRAVEL_CONCIERGE_PROJECT_FOUNDATION_SPEC_v1.0.md).
 This records repository evidence separately from product plans and historical

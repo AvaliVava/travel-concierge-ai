@@ -1,12 +1,24 @@
 # System overview
 
 Source: [Foundation Specification v1.0](../product-requirements/TRAVEL_CONCIERGE_PROJECT_FOUNDATION_SPEC_v1.0.md),
-sections 3-8 and 10-11. This is the intended architecture; all application
-components are `planned`. Directories are structural placeholders. The owner
+sections 3-8 and 10-11. This is the intended architecture. Checkpoint 2B implements
+the API foundation/offline checks, 2C adds the local database environment, and
+2D adds only synthetic draft persistence/migrations. Other product capabilities
+remain `planned`. The owner
 [approved the initial foundation on 2026-11-10](../decisions/2026-11-10-foundation-approval.md).
-All 17 open decisions remain unresolved. Implementation, supplier integrations,
-production security, infrastructure sizing, and transaction-specific approvals
-remain pending; this approval does not authorize production operations.
+[ADR-0002](../decisions/ADR-0002-python-api-database-conventions.md) and the revised
+Milestone 2 specification were also approved on 2026-11-10. OPEN-14 is partially
+decided for the Python API/database scope; other packaging concerns and the
+other 16 decisions remain unresolved. Actual 2B results/limits appear in the
+[engineering log](../engineering-log/MILESTONE_2B_BASELINE.md). Supplier integrations,
+production security/sizing and financial operations remain separately gated.
+The subsequent authorized [2C checkpoint](../engineering-log/MILESTONE_2C_BASELINE.md)
+verifies local PostgreSQL/roles. Checkpoints 2A-2D are accepted for progression;
+the [2D checkpoint](../engineering-log/MILESTONE_2D_BASELINE.md) supplies
+schema/readiness/persistence evidence. Authorized
+[2E verification](../engineering-log/MILESTONE_2E_BASELINE.md) adds isolated
+commit, rollback and failure tests plus a narrow missing-table 503 correction,
+pending independent review. No boundary/schema/endpoint is added by 2E.
 
 ## Boundaries and flow
 
@@ -47,13 +59,15 @@ This is a logical map, not a final network design or a payment sequencing choice
 | [packages/observability/](../../packages/observability/), [shared/](../../packages/shared/) | Redacted telemetry; shared configuration, errors, schemas, events, identifiers |
 | [database/](../../database/) | Business models, migrations, repositories, seeds |
 | [tests/](../../tests/), [evaluations/](../../evaluations/) | Software checks and versioned AI evaluations |
-| [infrastructure/](../../infrastructure/), [.github/workflows/](../../.github/workflows/) | Future infrastructure/delivery; no active configuration |
+| [infrastructure/](../../infrastructure/), [.github/workflows/](../../.github/workflows/) | Local database-only Compose in 2C; production infrastructure and delivery remain deferred |
 
 All directory levels in specification sections 8/8.1 are retained, including
 the additional [automation/](../../automation/) and [specs/](../../specs/) areas.
-The source holds the complete target named-file tree. Named Python modules,
-Dockerfiles, package manifests, build files, and workflow YAML are deliberately
-deferred rather than populated with fake implementations. OPEN-14/17 remain open.
+The source holds the complete target named-file tree. Authorized 2B backend
+packaging/API, the 2C local PostgreSQL environment and approved 2D synthetic
+contracts/migrations are implemented. Remaining named modules,
+Dockerfiles and workflows stay deferred. OPEN-14 is partially decided; OPEN-17
+remains open.
 
 ## Agent and tool responsibilities
 
@@ -99,11 +113,11 @@ requests are scoped domain actions. No tool result confers permissions.
 | Technology | Disposition; current implementation |
 | --- | --- |
 | Next.js, React, TypeScript | Agreed direction; no frontend implementation |
-| Python, FastAPI, Pydantic | Agreed direction; no API implementation |
+| Python, FastAPI, Pydantic | Factory/settings/probes/errors; 2D adds only synthetic draft POST/GET without authentication/ownership |
 | LangGraph | Agreed direction; no project orchestration configured |
 | MCP SDK/adapters and internal APIs | Agreed direction; no tools implemented |
-| PostgreSQL, SQLAlchemy, Alembic | Agreed direction; no project database/migrations configured |
-| Terraform; Docker/Compose; GitHub Actions | Agreed approaches; no infrastructure, containers, or workflows configured |
+| PostgreSQL, SQLAlchemy, Alembic | Existing local 18.7 cluster; lazy synchronous sessions, one synthetic model/revision, explicit grants and schema readiness verified on allocated test databases |
+| Terraform; Docker/Compose; GitHub Actions | Local database-only Compose implemented; cloud and workflows deferred |
 | OpenTelemetry + managed telemetry | Agreed direction; backend/privacy settings open |
 | Provider SDK; optional LiteLLM | Model/provider/routing/budget open (OPEN-01) |
 | LangGraph PostgreSQL saver | Proposed checkpoint mechanism |
@@ -115,7 +129,7 @@ requests are scoped domain actions. No tool result confers permissions.
 | OIDC via Cognito/Auth0/Keycloak | Identity approach; provider open (OPEN-02) |
 | App roles/policies; optional OPA/Cedar | Authorization design required; engines only if justified |
 | Langfuse or LangSmith | Candidates; privacy review required (OPEN-11) |
-| pytest and JS/TS testing; AI evaluation harness | Required future verification; JS/TS tool and datasets not chosen/configured |
+| pytest and JS/TS testing; AI evaluation harness | Python 2B offline tests implemented; JS/TS tooling and AI datasets remain unconfigured |
 | Secure payment provider | Open (OPEN-05); no real transactions |
 
 Flights (Duffel/Amadeus), hotels (Booking.com Demand/Expedia Rapid), weather

@@ -11,9 +11,18 @@ feature specifications, code, and local evidence. This file applies repository-w
   conflicts rather than silently choosing requirements. Preserve `OPEN` items.
 - The owner approved the initial product and engineering foundation on 2026-11-10;
   see the [approval record](docs/decisions/2026-11-10-foundation-approval.md).
-  All 17 open decisions remain unresolved. Implementation, supplier integrations,
-  production security, infrastructure sizing, and transaction-specific approvals
-  remain pending; baseline approval does not authorize production operations.
+  The owner also approved ADR-0002 and the revised Milestone 2 specification on
+  2026-11-10. OPEN-14's Python API/database portion is decided for Milestone 2;
+  frontend/worker and other packaging concerns keep OPEN-14 open. The other 16
+  decisions remain unresolved. Checkpoints 2A-2D are accepted for progression.
+  The current owner task authorizes only 2E's tests and minimum corrections to
+  approved behavior; 2F remains pending. Preserve development and both original
+  2D allocations/evidence; use fresh recorded databases for live suites. Downgrades
+  require a recorded disposable allocation with verified identity/ownership;
+  never downgrade development or infer deletion authority from a name prefix.
+  See the [2E baseline](docs/engineering-log/MILESTONE_2E_BASELINE.md).
+  Supplier integrations, production
+  security/sizing and financial operations remain separately gated.
 - Work within the current authorized task, branch, and acceptance criteria. Avoid
   unrelated modules, refactors, new application layers, and architectural redesign.
 - Do not invent product requirements, integrations, benchmarks, tests, metrics,

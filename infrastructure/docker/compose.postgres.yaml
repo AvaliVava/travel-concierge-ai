@@ -1,0 +1,60 @@
+# Local checkpoint 2C only. Start through the guarded local_postgres.py utility.
+name: travel-concierge-ai-local
+services:
+  postgres:
+    image: postgres:18.7-trixie@sha256:32f5fdbf4d27ebe0d4552313126a593400f40b21bff207e43617b2305838bce3
+    platform: linux/amd64
+    restart: "no"
+    labels:
+      io.travel-concierge.owner: travel-concierge-ai-local
+      io.travel-concierge.allocation: ${LOCAL_POSTGRES_ALLOCATION_ID:?Initialize the local credential set first}
+    environment:
+      POSTGRES_USER: tc_local_admin
+      POSTGRES_DB: postgres
+      POSTGRES_PASSWORD_FILE: /run/secrets/bootstrap_password
+      POSTGRES_INITDB_ARGS: --auth-host=scram-sha-256 --auth-local=scram-sha-256
+      PGDATA: /var/lib/postgresql/18/docker
+      TZ: UTC
+      PGTZ: UTC
+    command:
+      - postgres
+      - -c
+      - log_statement=none
+      - -c
+      - log_min_error_statement=panic
+      - -c
+      - password_encryption=scram-sha-256
+    ports:
+      - target: 5432
+        published: ${LOCAL_POSTGRES_PORT:?Choose an available local port}
+        host_ip: 127.0.0.1
+        protocol: tcp
+    volumes:
+      - postgres_data:/var/lib/postgresql
+      - ./init-local-postgres.sh:/docker-entrypoint-initdb.d/10-local-roles.sh:ro
+    secrets:
+      - bootstrap_password
+      - api_password
+      - migration_password
+      - allocator_password
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - 'PGPASSWORD="$$(cat /run/secrets/api_password)" psql -h 127.0.0.1 -U tc_api -d travel_concierge_dev -X -w -A -t -c ''SELECT 1'' >/dev/null 2>&1'
+      interval: 5s
+      timeout: 3s
+      retries: 12
+      start_period: 15s
+volumes:
+  postgres_data:
+    name: travel-concierge-ai-local-pg18-data
+    external: true
+secrets:
+  bootstrap_password:
+    file: ./.secrets/local-postgres/bootstrap_password
+  api_password:
+    file: ./.secrets/local-postgres/api_password
+  migration_password:
+    file: ./.secrets/local-postgres/migration_password
+  allocator_password:
+    file: ./.secrets/local-postgres/allocator_password
