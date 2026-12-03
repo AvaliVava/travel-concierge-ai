@@ -1,0 +1,2 @@
+# Linux PostgreSQL initialization scripts must retain LF on Windows checkouts.
+infrastructure/docker/*.sh text eol=lf

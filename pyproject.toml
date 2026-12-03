@@ -1,0 +1,66 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "travel-concierge-backend"
+version = "0.1.0"
+description = "Local Travel Concierge API foundation; no production capabilities"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "fastapi>=0.115,<1",
+    "uvicorn>=0.30,<1",
+    "pydantic>=2.9,<3",
+    "pydantic-settings>=2.5,<3",
+    "sqlalchemy>=2.0,<3",
+    "psycopg[binary]>=3.2,<4",
+    "alembic>=1.13,<2",
+    "anyio>=4.4,<5",
+]
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "httpx>=0.27,<1", "setuptools==84.2.1"]
+
+[tool.setuptools]
+include-package-data = false
+packages = [
+    "travel_concierge_api",
+    "travel_concierge_api.api",
+    "travel_concierge_api.api.v1",
+    "travel_concierge_api.middleware",
+    "travel_concierge_database",
+    "travel_concierge_database.models",
+    "travel_concierge_database.repositories",
+    "travel_concierge_domain",
+    "travel_concierge_domain.trips",
+    "travel_concierge_shared",
+    "travel_concierge_shared.schemas",
+]
+
+[tool.setuptools.package-dir]
+travel_concierge_api = "services/api/app"
+travel_concierge_database = "database"
+travel_concierge_domain = "packages/domain"
+travel_concierge_shared = "packages/shared"
+
+# Reviewed migration assets are resources, not another import hierarchy.
+[tool.setuptools.package-data]
+travel_concierge_database = [
+    "migrations/*.ini",
+    "migrations/*.mako",
+    "migrations/*.py",
+    "migrations/versions/*.py",
+]
+
+[tool.uv]
+required-version = "==0.13.8"
+
+[tool.pytest.ini_options]
+testpaths = ["tests/unit", "tests/contract"]
+addopts = "--import-mode=importlib --strict-markers --strict-config"
+markers = [
+    "unit: deterministic offline behavior",
+    "contract: offline HTTP and package contracts",
+    "integration: requires separately authorized PostgreSQL",
+    "migration: requires separately authorized PostgreSQL migration tests",
+]

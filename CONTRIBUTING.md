@@ -3,16 +3,20 @@
 Read the complete [Foundation Specification v1.0](docs/product-requirements/TRAVEL_CONCIERGE_PROJECT_FOUNDATION_SPEC_v1.0.md)
 and [agent instructions](AGENTS.md) before substantial work. The specification is
 the [approved initial baseline as of 2026-11-10](docs/decisions/2026-11-10-foundation-approval.md).
-All 17 open decisions remain unresolved; implementation and production operations
+The owner also accepted [ADR-0002](docs/decisions/ADR-0002-python-api-database-conventions.md)
+and the revised Milestone 2 direction on 2026-11-10. OPEN-14's Python API/database
+portion is decided; frontend/worker and other packaging remain open. The other
+16 decisions retain their dispositions. Checkpoints 2A-2D are accepted for
+progression. The current task authorizes 2E only; 2F and production operations
 require separate authorization. Supplier and release choices remain open.
 
 ## Change workflow
 
 1. Define the objective, milestone, scope, acceptance criteria, and non-goals.
    Use reviewed feature/API/data/acceptance specifications when implementation begins.
-2. Check the actual tree and authorized branch. Foundation work stays on
-   `setup/repository-foundation`; do not switch branches, commit, push, or open a
-   PR during this task. Future branch naming is not specified here.
+2. Check the actual tree and authorized branch. Milestone 2 work uses
+   `feat/milestone-2-api-database`; do not switch branches, commit, push, or open a
+   PR during this task. Historical foundation evidence names its earlier branch.
 3. Preserve the modular monorepo and approved component boundaries. Surface
    contradictions and `OPEN` decisions before making choices that depend on them.
 4. Implement only authorized work, with meaningful tests for behavior and
@@ -32,7 +36,14 @@ require separate authorization. Supplier and release choices remain open.
 Planned verification includes unit, integration, contract, end-to-end, security,
 concurrency, resilience, and selected load tests. Include expired offers,
 authorization failures, timeouts, duplicate events, and uncertain supplier outcomes
-where relevant. Tests and application frameworks are not yet configured.
+where relevant. The API foundation/offline regressions and focused real
+PostgreSQL checks exist. The 2E suites cover independent commits, rollback,
+faults and two fresh, sequential runs with reversed test order. See the
+[2E baseline](docs/engineering-log/MILESTONE_2E_BASELINE.md).
+Before fixing an implementation defect, record the failing test, root cause and
+affected source. Preserve applied migration history and the original 2D evidence.
+Only an explicitly allocated database with verified OID, owner and allocation
+marker may undergo destructive migration tests. Never downgrade development.
 
 AI evaluations must version cases, rubrics, prompt/model IDs, baselines, artifacts,
 costs, latency, and failure analyses. Evaluate routing, tool selection, grounding,

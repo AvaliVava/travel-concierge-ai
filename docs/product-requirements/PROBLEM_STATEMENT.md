@@ -3,7 +3,14 @@
 Source: [Foundation Specification v1.0](TRAVEL_CONCIERGE_PROJECT_FOUNDATION_SPEC_v1.0.md),
 sections 1-2. Status: planned product requirements; no product behavior implemented.
 The owner [approved the initial foundation on 2026-11-10](../decisions/2026-11-10-foundation-approval.md).
-All 17 open decisions and implementation approvals remain pending.
+The owner subsequently accepted the Python API/database direction in
+[ADR-0002](../decisions/ADR-0002-python-api-database-conventions.md) on 2026-11-10.
+OPEN-14 is partially decided; other packaging concerns and the other 16 decisions
+remain open. Checkpoints 2A-2D are accepted for progression; the current task
+authorizes 2E verification and bounded defect correction only. See the
+[2E baseline](../engineering-log/MILESTONE_2E_BASELINE.md). Later implementation and production
+operations require separate authorization. The travel product requirements below
+remain planned.
 
 ## Problem and intended users
 
