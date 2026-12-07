@@ -22,6 +22,7 @@ import zipfile
 ROOTS = {
     "travel_concierge_api", "travel_concierge_database",
     "travel_concierge_domain", "travel_concierge_shared",
+    "travel_concierge_security",
 }
 PACKAGES = ROOTS | {
     "travel_concierge_api.api", "travel_concierge_api.middleware",

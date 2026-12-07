@@ -35,6 +35,7 @@ packages = [
     "travel_concierge_domain.trips",
     "travel_concierge_shared",
     "travel_concierge_shared.schemas",
+    "travel_concierge_security",
 ]
 
 [tool.setuptools.package-dir]
@@ -42,6 +43,7 @@ travel_concierge_api = "services/api/app"
 travel_concierge_database = "database"
 travel_concierge_domain = "packages/domain"
 travel_concierge_shared = "packages/shared"
+travel_concierge_security = "packages/security"
 
 # Reviewed migration assets are resources, not another import hierarchy.
 [tool.setuptools.package-data]

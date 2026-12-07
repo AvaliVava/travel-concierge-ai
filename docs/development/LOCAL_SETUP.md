@@ -3,9 +3,13 @@
 Authority: [Foundation Specification v1.0](../product-requirements/TRAVEL_CONCIERGE_PROJECT_FOUNDATION_SPEC_v1.0.md),
 [accepted ADR-0002](../decisions/ADR-0002-python-api-database-conventions.md), and
 the [accepted Milestone 2 specification](../../specs/features/MILESTONE_2_API_DATABASE_IMPLEMENTATION_SPEC_DRAFT.md).
-The owner approved the Python API/database direction on 2026-11-10. Checkpoints
-2A-2D are accepted for progression. The current task authorizes only 2E testing
-and bounded corrections; 2F remains pending. The
+The owner approved the Python API/database direction on 2026-11-10. Milestone 2
+merged via PR #2; its historical commands/evidence below are not permission to
+run database operations during 3C. The current task authorizes static frontend
+foundation, inert security packaging, bounded installs and offline checks only.
+Use [frontend setup](FRONTEND_SETUP.md) for current reproducible 3C commands and
+[ADR-0003](../decisions/ADR-0003-frontend-and-local-identity-conventions.md) for
+the approved local direction. The
 [2E baseline](../engineering-log/MILESTONE_2E_BASELINE.md) records exact targets,
 commands and evidence. Earlier logs remain historical and unchanged.
 
@@ -14,8 +18,8 @@ commands and evidence. Earlier logs remain historical and unchanged.
 Use Windows PowerShell and Python 3.11. The verified interpreter is Python
 3.11.9; uv is pinned to 0.13.8. Exact resolved versions and evidence are in the
 [2B baseline](../engineering-log/MILESTONE_2B_BASELINE.md). No Node.js or Docker
-service is required for these offline checks. Frontend/worker packaging remains
-open under OPEN-14.
+service is required for the Python offline checks. Frontend conventions are
+accepted only for local Milestone 3; worker/other packaging keeps OPEN-14 open.
 
 ```powershell
 Set-Location 'C:\Users\VaVa\Desktop\travel-concierge-ai'
@@ -23,7 +27,9 @@ git branch --show-current
 git status --short --untracked-files=all
 ```
 
-The authorized branch is `feat/milestone-2-api-database`. Do not switch branches.
+The current Milestone 3C branch is `feat/milestone-3-frontend-identity`.
+Historical Milestone 2 work used `feat/milestone-2-api-database`.
+Do not switch branches during the current task.
 Read the complete foundation and applicable decisions before changes. Historical
 foundation tools, checkout paths and branch evidence remain in the
 [foundation baseline](../engineering-log/FOUNDATION_BASELINE.md).
@@ -79,10 +85,11 @@ outside the checkout run both installed interpreters with absolute paths:
 ```
 
 The [package verifier](../../automation/validation/verify_python_package.py)
-checks the four approved import roots, wheel payload, inert imports, lifespan,
+currently checks five approved import roots, wheel payload, inert imports, lifespan,
 liveness and default readiness without opening an application network connection.
-It uses only installed runtime dependencies. Exact executed paths/commands and
-results are in the 2B baseline. The verifier also checks the four actual 2D
+The historical Milestone 2 verifier covered four roots; 3C adds the inert security
+package root. It uses only installed runtime dependencies. Historical executed
+paths/commands and results are in the 2B baseline. The verifier also checks the four actual 2D
 migration assets and single head, including offline SQL from the installed package.
 
 ## Explicit local configuration and optional server
