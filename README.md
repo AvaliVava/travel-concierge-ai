@@ -10,9 +10,11 @@ The authoritative source for this foundation task is the
 The owner [approved the initial foundation on 2026-11-10](docs/decisions/2026-11-10-foundation-approval.md).
 The owner also accepted [ADR-0002](docs/decisions/ADR-0002-python-api-database-conventions.md)
 and the revised Milestone 2 design on 2026-11-10. OPEN-14's Python API/database
-portion is decided; frontend/worker and other packaging concerns remain open.
-The other 16 decisions, supplier access, production security/sizing and financial
-operations remain unresolved or separately gated.
+portion is decided. The owner approved the bounded local Milestone 3B direction;
+[ADR-0003](docs/decisions/ADR-0003-frontend-and-local-identity-conventions.md)
+records local frontend/identity decisions. Worker packaging, production identity,
+supplier access, production security/sizing and financial operations remain open
+or separately gated. All 17 OPEN identifiers are preserved.
 
 ## Current status
 
@@ -24,9 +26,14 @@ Checkpoint 2D's synthetic schema, migrations, POST/GET and readiness passed
 independent review; its [baseline](docs/engineering-log/MILESTONE_2D_BASELINE.md)
 is preserved. Checkpoint 2E adds commit/rollback/failure and isolation tests,
 with one narrow missing-schema error correction. The
-[2E baseline](docs/engineering-log/MILESTONE_2E_BASELINE.md) records 194 offline
-passes and two 28-test live runs, pending independent review. 2F remains pending. The
-[foundation baseline](docs/engineering-log/FOUNDATION_BASELINE.md) is historical.
+[2E baseline](docs/engineering-log/MILESTONE_2E_BASELINE.md) retains that evidence.
+Milestone 2 passed review and merged through [PR #2](https://github.com/AvaliVava/travel-concierge-ai/pull/2)
+at `395b1d972813ea949c5dd4fd4f6a1d61577b4919`. The unchanged
+[2F report](docs/engineering-log/MILESTONE_2F_VERIFICATION_DRAFT.md) records the
+final 194 offline and 28 fresh PostgreSQL passes; its negative stale-lock checks
+remain inconclusive. The owner authorized 3C static frontend foundation only;
+see the [3C baseline](docs/engineering-log/MILESTONE_3C_BASELINE.md).
+Historical checkpoint task restrictions remain in their original reports.
 
 | Area | Lifecycle status | Evidence / limitation |
 | --- | --- | --- |
@@ -34,9 +41,11 @@ passes and two 28-test live runs, pending independent review. 2F remains pending
 | API foundation and Python packaging | `implemented`; installed-package checks recorded | Factory/settings, liveness, request IDs/errors and lazy resources; real readiness requires the exact migrated schema |
 | Local PostgreSQL environment | `implemented`; C1 connectivity verified | Existing owned loopback-only container/volume and roles retained |
 | Synthetic draft persistence and migrations | `implemented`; D1-D5 locally verified | One three-field table, explicit grants and POST/GET; only allocated test databases migrated, development remains unmigrated/503 |
-| Web/admin apps, agents, tools and identity | `planned` | No implementation or authentication/ownership enforcement |
+| Customer frontend shell | `implemented`; 3C verification recorded separately | Static navigation/pages only; no sign-in, live account, trip lookup or mutation |
+| Security package | `implemented` packaging only | Explicit installable root with inert initialization; no identity/policy behavior |
+| Admin app, agents, tools and identity | `planned` | No authentication/ownership enforcement or provider setup |
 | Supplier integrations, approvals, booking, payment, refunds | `planned` | No credentials, provider contracts, or working integrations established |
-| Python tests | 2E offline and two fresh PostgreSQL suites pass | Independent commits, rollback/constraints, schema/outage/pool/timeout faults and reversed-order isolation; local evidence only |
+| Offline verification | 3C: 198 Python tests and 16 frontend component tests pass | Historical 2F PostgreSQL results remain separate; no live database tests run during 3C |
 | AI evaluations, CI/CD and cloud deployment | `planned` | No evaluation datasets, running workflows or cloud configuration |
 | Production capabilities | No `production_ready` capabilities | Release, operational, commercial, and security gates remain outstanding |
 
@@ -74,7 +83,9 @@ See the [system overview](docs/architecture/SYSTEM_OVERVIEW.md) for exact status
 
 Use the [local setup guide](docs/development/LOCAL_SETUP.md) for an isolated uv
 environment, locked installation, offline tests and wheel checks. Do not replace
-an existing virtual environment. No PostgreSQL container is needed for 2B.
+an existing virtual environment. Use [frontend setup](docs/development/FRONTEND_SETUP.md)
+for the pinned Node/npm workspace, static build and tests. No PostgreSQL or
+identity service is needed for 3C.
 From the repository in PowerShell:
 
 ```powershell
@@ -104,7 +115,7 @@ checked by the separate offline suite; external integrations remain unverified.
 
 The specification defines the gates, not a delivery calendar. Exact MVP scope,
 providers, transaction design, markets, compliance, performance targets, package
-conventions outside the accepted Python API/database scope, and release policy
+conventions outside the accepted local Python/customer frontend scope, and release policy
 remain open. All 17 decision identifiers and source
 discrepancies appear in [known limitations](docs/limitations/KNOWN_LIMITATIONS.md).
 

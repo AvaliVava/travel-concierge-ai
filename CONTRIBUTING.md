@@ -5,18 +5,22 @@ and [agent instructions](AGENTS.md) before substantial work. The specification i
 the [approved initial baseline as of 2026-11-10](docs/decisions/2026-11-10-foundation-approval.md).
 The owner also accepted [ADR-0002](docs/decisions/ADR-0002-python-api-database-conventions.md)
 and the revised Milestone 2 direction on 2026-11-10. OPEN-14's Python API/database
-portion is decided; frontend/worker and other packaging remain open. The other
-16 decisions retain their dispositions. Checkpoints 2A-2D are accepted for
-progression. The current task authorizes 2E only; 2F and production operations
-require separate authorization. Supplier and release choices remain open.
+portion is decided. Milestone 2 merged through PR #2. The owner approved the
+bounded 3B design and authorized only 3C static frontend work on 2026-12-05;
+see [ADR-0003](docs/decisions/ADR-0003-frontend-and-local-identity-conventions.md).
+All 17 OPEN identifiers remain, with limited local decisions recorded separately.
+Historical checkpoint authorization statements remain in their original reports.
+Authentication, identity setup, database operations, 3D-3G and production work
+are not authorized. Supplier, worker packaging and release choices stay open.
 
 ## Change workflow
 
 1. Define the objective, milestone, scope, acceptance criteria, and non-goals.
    Use reviewed feature/API/data/acceptance specifications when implementation begins.
-2. Check the actual tree and authorized branch. Milestone 2 work uses
-   `feat/milestone-2-api-database`; do not switch branches, commit, push, or open a
-   PR during this task. Historical foundation evidence names its earlier branch.
+2. Check the actual tree and authorized branch. Current 3C work uses
+   `feat/milestone-3-frontend-identity`, created from the owner's verified main
+   baseline. Do not stage, commit, push or open a PR. Historical checkpoint
+   reports name their original branches and remain unchanged.
 3. Preserve the modular monorepo and approved component boundaries. Surface
    contradictions and `OPEN` decisions before making choices that depend on them.
 4. Implement only authorized work, with meaningful tests for behavior and

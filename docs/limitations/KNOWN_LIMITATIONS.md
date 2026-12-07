@@ -1,7 +1,7 @@
 # Known limitations and open decisions
 
 Source: [Foundation Specification v1.0](../product-requirements/TRAVEL_CONCIERGE_PROJECT_FOUNDATION_SPEC_v1.0.md),
-especially sections 1.5, 7, 9-11, and 14-16. Updated: 2026-12-01.
+especially sections 1.5, 7, 9-11, and 14-16. Updated: 2026-12-05.
 
 ## Current capability limits
 
@@ -12,8 +12,15 @@ verified SQL connectivity; see the [2C log](../engineering-log/MILESTONE_2C_BASE
 Checkpoints 2A-2D are accepted for progression. Authorized 2D adds only synthetic
 trip-draft persistence, one revision and real connectivity/schema readiness;
 see the preserved [2D log](../engineering-log/MILESTONE_2D_BASELINE.md).
-Development is deliberately unmigrated and remains not ready. Next.js, agents,
-identity/delegation, tools/suppliers, booking,
+Milestone 2 subsequently merged through PR #2; its original reports retain their
+historical restrictions. [ADR-0003](../decisions/ADR-0003-frontend-and-local-identity-conventions.md)
+records approved local 3B direction. [3C](../engineering-log/MILESTONE_3C_BASELINE.md)
+implements only a static Next.js shell, offline tooling and an inert installable
+security package. No account, session, API forwarding or trip operation exists
+in the frontend. The detail route renders a shell for any segment; it does not
+validate an identifier, retrieve a draft or enforce ownership. The loading
+component is presentation only. Development remains deliberately unmigrated.
+Agents, identity/delegation, tools/suppliers, booking,
 payment/refunds, monitoring and notifications remain planned.
 No capability is `production_ready`.
 
@@ -22,7 +29,8 @@ and wheel verification and offline results are scoped in the
 [2B engineering log](../engineering-log/MILESTONE_2B_BASELINE.md). Local Docker/SQL
 checks are recorded separately for 2C. The [2E log](../engineering-log/MILESTONE_2E_BASELINE.md)
 records independent-connection/recreated-app commit proof, injected rollback,
-constraints, faults and two fresh reversed-order suites, pending review. One
+constraints, faults and two fresh reversed-order suites, later accepted through
+the unchanged [2F report](../engineering-log/MILESTONE_2F_VERIFICATION_DRAFT.md). One
 undefined-table 500/503 mismatch was diagnosed before a narrow handler correction.
 No supplier, evaluation, CI/deployment or
 production test is claimed.
@@ -59,7 +67,7 @@ authorized. General web results must never be presented as live bookable invento
 | ID | Decision / dependency | Preserved disposition |
 | --- | --- | --- |
 | OPEN-01 | Exact model provider(s), model routing and cost budget | Not selected |
-| OPEN-02 | Identity provider (Cognito/Auth0/Keycloak), precise role/permission model | Not selected |
+| OPEN-02 | Identity provider (Cognito/Auth0/Keycloak), precise role/permission model | Local Milestone 3 Keycloak direction accepted in ADR-0003; no setup yet; production provider/roles remain open, with Clerk also considered |
 | OPEN-03 | Flight inventory and ticketing partner, eligibility, settlements | Supplier candidates only |
 | OPEN-04 | Hotel inventory/booking partner, coverage and commercial permission | Supplier candidates only |
 | OPEN-05 | Payment provider(s), M-Pesa support, settlement and refund model | Not selected |
@@ -71,9 +79,9 @@ authorized. General web results must never be presented as live bookable invento
 | OPEN-11 | Specific observability backend and privacy settings | Candidate stack only |
 | OPEN-12 | Initial scope of RAG, embeddings and any vector storage | Add only if justified |
 | OPEN-13 | Public repository timing, license and disclosure review | Private initially; revisit |
-| OPEN-14 | Precise project package/import layout and build system conventions | Partially decided: Python API/database conventions accepted for Milestone 2 in ADR-0002; frontend, worker and other packaging concerns remain open |
-| OPEN-15 | Scope of first customer-facing MVP and exact acceptance metrics | Determine in product specification stage |
-| OPEN-16 | Exact handling of permission expiry, family invitations and payer authorization | Detailed security design pending |
+| OPEN-14 | Precise project package/import layout and build system conventions | Partially decided: ADR-0002 Python API/database plus ADR-0003 local customer npm workspace/security mapping; worker/other packaging remains open |
+| OPEN-15 | Scope of first customer-facing MVP and exact acceptance metrics | Local synthetic create/list/view direction accepted; only static presentation in 3C; complete customer MVP/metrics remain open |
+| OPEN-16 | Exact handling of permission expiry, family invitations and payer authorization | Local short encrypted session policy accepted, not implemented; production expiry, family invitations and payer authority remain open |
 | OPEN-17 | CI/CD gating and manual production approval policy | Define before release automation |
 
 The Foundation Specification's register is preserved as historical baseline
@@ -88,8 +96,10 @@ must not be treated as finalized implementation choices.
    discrepancy is resolved by the owner's
    [2026-11-10 approval](../decisions/2026-11-10-foundation-approval.md) of the initial
    product and engineering baseline. Subsequent Milestone 2 approval partially
-   decides OPEN-14. After independent acceptance of 2D, the current task authorizes
-   only 2E's tests and minimum corrections consistent with approved contracts.
+   decides OPEN-14. Historically, after independent acceptance of 2D, the 2E task
+   authorized only tests and minimum corrections consistent with approved contracts.
+   The current authorized implementation scope is limited to Milestone 3C's
+   static frontend foundation; checkpoints 3D-3G remain unauthorized.
    Supplier integrations, production security, infrastructure sizing, and
    transaction-specific approvals remain pending. Production
    operations and readiness are not authorized or established by baseline approval.

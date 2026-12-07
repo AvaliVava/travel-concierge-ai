@@ -13,14 +13,24 @@ feature specifications, code, and local evidence. This file applies repository-w
   see the [approval record](docs/decisions/2026-11-10-foundation-approval.md).
   The owner also approved ADR-0002 and the revised Milestone 2 specification on
   2026-11-10. OPEN-14's Python API/database portion is decided for Milestone 2;
-  frontend/worker and other packaging concerns keep OPEN-14 open. The other 16
-  decisions remain unresolved. Checkpoints 2A-2D are accepted for progression.
-  The current owner task authorizes only 2E's tests and minimum corrections to
-  approved behavior; 2F remains pending. Preserve development and both original
-  2D allocations/evidence; use fresh recorded databases for live suites. Downgrades
+  worker and other packaging concerns keep OPEN-14 open. Milestone 2 is merged
+  through PR #2 at `395b1d972813ea949c5dd4fd4f6a1d61577b4919`. On 2026-12-05
+  the owner approved the bounded 3B design and authorized **3C static frontend
+  foundation only**, including bounded installs, offline checks and documentation.
+  See [ADR-0003](docs/decisions/ADR-0003-frontend-and-local-identity-conventions.md)
+  and the [3C baseline](docs/engineering-log/MILESTONE_3C_BASELINE.md).
+  Local Keycloak direction and short encrypted sessions are design decisions,
+  not implemented authentication or authorization to provision identity services.
+  All 17 OPEN identifiers remain; production identity and delegation stay open.
+  Work on `feat/milestone-3-frontend-identity`; no staging/commit/push/PR.
+  Do not run database/Docker operations or implement 3D-3G. Preserve the owner's
+  environment, Python lock, historical 2B-2F reports and all database evidence.
+  Historical 2E scope restrictions are retained in its unchanged report; this
+  later owner task supersedes their use as current authorization.
+  For a later separately authorized database task, downgrades
   require a recorded disposable allocation with verified identity/ownership;
   never downgrade development or infer deletion authority from a name prefix.
-  See the [2E baseline](docs/engineering-log/MILESTONE_2E_BASELINE.md).
+  See the historical [2E baseline](docs/engineering-log/MILESTONE_2E_BASELINE.md).
   Supplier integrations, production
   security/sizing and financial operations remain separately gated.
 - Work within the current authorized task, branch, and acceptance criteria. Avoid

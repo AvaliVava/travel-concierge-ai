@@ -3,8 +3,11 @@
 Source: [Foundation Specification v1.0](../product-requirements/TRAVEL_CONCIERGE_PROJECT_FOUNDATION_SPEC_v1.0.md),
 sections 3-8 and 10-11. This is the intended architecture. Checkpoint 2B implements
 the API foundation/offline checks, 2C adds the local database environment, and
-2D adds only synthetic draft persistence/migrations. Other product capabilities
-remain `planned`. The owner
+2D adds only synthetic draft persistence/migrations. Milestone 2 merged via PR #2;
+3C adds a static customer shell and inert security-package preparation only.
+Authentication, API integration and other product capabilities remain `planned`.
+See [ADR-0003](../decisions/ADR-0003-frontend-and-local-identity-conventions.md)
+and the [3C baseline](../engineering-log/MILESTONE_3C_BASELINE.md). The owner
 [approved the initial foundation on 2026-11-10](../decisions/2026-11-10-foundation-approval.md).
 [ADR-0002](../decisions/ADR-0002-python-api-database-conventions.md) and the revised
 Milestone 2 specification were also approved on 2026-11-10. OPEN-14 is partially
@@ -18,7 +21,9 @@ the [2D checkpoint](../engineering-log/MILESTONE_2D_BASELINE.md) supplies
 schema/readiness/persistence evidence. Authorized
 [2E verification](../engineering-log/MILESTONE_2E_BASELINE.md) adds isolated
 commit, rollback and failure tests plus a narrow missing-table 503 correction,
-pending independent review. No boundary/schema/endpoint is added by 2E.
+subsequently accepted with the final 2F evidence. No boundary/schema/endpoint is
+added by 2E. Prior reports retain historical status statements; no 3C database,
+identity-provider or later-checkpoint operation is authorized.
 
 ## Boundaries and flow
 
@@ -112,7 +117,7 @@ requests are scoped domain actions. No tool result confers permissions.
 
 | Technology | Disposition; current implementation |
 | --- | --- |
-| Next.js, React, TypeScript | Agreed direction; no frontend implementation |
+| Next.js, React, TypeScript | Static 3C customer frontend and npm workspace; no business integration or identity |
 | Python, FastAPI, Pydantic | Factory/settings/probes/errors; 2D adds only synthetic draft POST/GET without authentication/ownership |
 | LangGraph | Agreed direction; no project orchestration configured |
 | MCP SDK/adapters and internal APIs | Agreed direction; no tools implemented |
@@ -126,10 +131,10 @@ requests are scoped domain actions. No tool result confers permissions.
 | IAM, KMS, Secrets Manager, WAF | Proposed AWS security setup |
 | Redis | Optional only if needed |
 | PostgreSQL full-text, pgvector, reranking | Deferred until retrieval need justified (OPEN-12) |
-| OIDC via Cognito/Auth0/Keycloak | Identity approach; provider open (OPEN-02) |
+| OIDC identity | Local Keycloak direction accepted in ADR-0003; no setup/authentication in 3C; production provider remains OPEN-02 |
 | App roles/policies; optional OPA/Cedar | Authorization design required; engines only if justified |
 | Langfuse or LangSmith | Candidates; privacy review required (OPEN-11) |
-| pytest and JS/TS testing; AI evaluation harness | Python 2B offline tests implemented; JS/TS tooling and AI datasets remain unconfigured |
+| pytest and JS/TS testing; AI evaluation harness | Python offline and frontend component/build checks; AI datasets remain unconfigured |
 | Secure payment provider | Open (OPEN-05); no real transactions |
 
 Flights (Duffel/Amadeus), hotels (Booking.com Demand/Expedia Rapid), weather
