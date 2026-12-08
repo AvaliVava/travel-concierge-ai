@@ -43,11 +43,15 @@ async def validation_error_handler(request: Request, exc: RequestValidationError
 
 async def http_error_handler(request: Request, exc: HTTPException) -> JSONResponse:
     code, message = {
+        401: ("authentication_required", "Authentication required."),
+        403: ("permission_denied", "Permission denied."),
         404: ("not_found", "Resource not found."),
         405: ("method_not_allowed", "Method not allowed."),
         503: ("database_unavailable", "Service unavailable."),
     }.get(exc.status_code, ("internal_error", "Request failed."))
     headers = {"Allow": exc.headers["Allow"]} if exc.headers and "Allow" in exc.headers else None
+    if exc.status_code == 401:
+        headers = {"WWW-Authenticate": "Bearer"}
     return error_response(request, exc.status_code, code, message, headers=headers)
 
 

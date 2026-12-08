@@ -1,1 +1,1 @@
-"""Installable security boundary only; identity and policy behavior are deferred."""
+"""Security boundary; offline identity is explicit, accounts/policies are deferred."""
