@@ -33,6 +33,11 @@ at `395b1d972813ea949c5dd4fd4f6a1d61577b4919`. The unchanged
 final 194 offline and 28 fresh PostgreSQL passes; its negative stale-lock checks
 remain inconclusive. The owner authorized 3C static frontend foundation only;
 see the [3C baseline](docs/engineering-log/MILESTONE_3C_BASELINE.md).
+Subsequent owner authorization adds only the offline 3D.1 JWT identity boundary;
+see its [contract](docs/development/API_IDENTITY_BOUNDARY.md) and
+[verification baseline](docs/engineering-log/MILESTONE_3D1_BASELINE.md).
+It is not applied to the existing synthetic trip routes and does not implement
+customer sign-in, accounts or ownership.
 Historical checkpoint task restrictions remain in their original reports.
 
 | Area | Lifecycle status | Evidence / limitation |
@@ -42,10 +47,10 @@ Historical checkpoint task restrictions remain in their original reports.
 | Local PostgreSQL environment | `implemented`; C1 connectivity verified | Existing owned loopback-only container/volume and roles retained |
 | Synthetic draft persistence and migrations | `implemented`; D1-D5 locally verified | One three-field table, explicit grants and POST/GET; only allocated test databases migrated, development remains unmigrated/503 |
 | Customer frontend shell | `implemented`; 3C verification recorded separately | Static navigation/pages only; no sign-in, live account, trip lookup or mutation |
-| Security package | `implemented` packaging only | Explicit installable root with inert initialization; no identity/policy behavior |
+| Security package | `implemented`; offline 3D.1 checks | Inert initialization plus explicit RS256 identity/scope verification; no real provider, account or ownership integration |
 | Admin app, agents, tools and identity | `planned` | No authentication/ownership enforcement or provider setup |
 | Supplier integrations, approvals, booking, payment, refunds | `planned` | No credentials, provider contracts, or working integrations established |
-| Offline verification | 3C: 198 Python tests and 16 frontend component tests pass | Historical 2F PostgreSQL results remain separate; no live database tests run during 3C |
+| Offline verification | 3D.1: 340 Python passes; 3C: 16 frontend passes | Frontend results are historical; no live database tests or real OIDC integration run during 3D.1 |
 | AI evaluations, CI/CD and cloud deployment | `planned` | No evaluation datasets, running workflows or cloud configuration |
 | Production capabilities | No `production_ready` capabilities | Release, operational, commercial, and security gates remain outstanding |
 
