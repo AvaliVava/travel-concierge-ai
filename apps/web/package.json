@@ -7,14 +7,18 @@
     "dev": "next dev --hostname 127.0.0.1",
     "typecheck": "next typegen && tsc --noEmit",
     "lint": "eslint . --max-warnings 0",
-    "test": "vitest run",
+    "test": "npm run test:components && npm run test:server",
     "build": "next build",
-    "start": "next start --hostname 127.0.0.1"
+    "start": "next start --hostname 127.0.0.1",
+    "test:components": "vitest run --config vitest.config.ts",
+    "test:server": "vitest run --config vitest.server.config.ts"
   },
   "dependencies": {
     "next": "16.5.0",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "jose": "6.3.1",
+    "server-only": "0.0.1"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
