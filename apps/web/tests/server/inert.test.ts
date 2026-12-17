@@ -10,7 +10,7 @@ it("imports fresh server modules without application environment, file, network 
   const base = resolve("../../node_modules/.cache/d2a-import-checks");
   mkdirSync(base, { recursive: true });
   const directory = mkdtempSync(join(base, "run-"));
-  const modules = ["config.server", "session.server", "cookies.server"];
+  const modules = ["config.server", "session.server", "cookies.server", "transaction-store.server", "transactions.server", "transaction-cookies.server"];
   for (const name of modules) {
     const source = readFileSync(resolve(`src/lib/auth/${name}.ts`), "utf8")
       .replace(/from "\.\/([^"]+)"/g, 'from "./$1.mjs"');
@@ -62,11 +62,14 @@ it("imports fresh server modules without application environment, file, network 
     assert.equal(typeof imported[0].createAuthConfiguration, 'function');
     assert.equal(typeof imported[1].createSessionCodec, 'function');
     assert.equal(typeof imported[2].sessionCookiePolicy, 'function');
+    assert.equal(typeof imported[3].createTransactionStore, 'function');
+    assert.equal(typeof imported[4].createTransactionManager, 'function');
+    assert.equal(typeof imported[5].transactionCookiePolicy, 'function');
     assert.throws(() => process.env.BFF_SESSION_KEY, /Blocked/);
     assert.throws(() => fs.readFileSync('.env'), /Blocked/);
     assert.throws(() => fetch('https://not-contacted.invalid'), /Blocked/);
     globalThis.process = originalProcess;
-    console.log(JSON.stringify({ guardedImports: 3, guardsDemonstrated: true }));
+    console.log(JSON.stringify({ guardedImports: 6, guardsDemonstrated: true }));
   `;
   const file = join(directory, "check.mjs");
   writeFileSync(file, runner);
@@ -76,7 +79,7 @@ it("imports fresh server modules without application environment, file, network 
     },
   });
   expect(result.status, result.stderr).toBe(0);
-  expect(JSON.parse(result.stdout)).toEqual({ guardedImports: 3, guardsDemonstrated: true });
+  expect(JSON.parse(result.stdout)).toEqual({ guardedImports: 6, guardsDemonstrated: true });
 });
 
 it("retains the real server-only poison entry outside the react-server condition", () => {
