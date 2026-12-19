@@ -10,7 +10,8 @@ it("imports fresh server modules without application environment, file, network 
   const base = resolve("../../node_modules/.cache/d2a-import-checks");
   mkdirSync(base, { recursive: true });
   const directory = mkdtempSync(join(base, "run-"));
-  const modules = ["config.server", "session.server", "cookies.server", "transaction-store.server", "transactions.server", "transaction-cookies.server"];
+  const modules = ["config.server", "session.server", "cookies.server", "transaction-store.server", "transactions.server", "transaction-cookies.server",
+    "oidc-config.server", "oidc-client.server", "auth-http.server", "auth-runtime.server", "auth-handlers.server"];
   for (const name of modules) {
     const source = readFileSync(resolve(`src/lib/auth/${name}.ts`), "utf8")
       .replace(/from "\.\/([^"]+)"/g, 'from "./$1.mjs"');
@@ -20,7 +21,7 @@ it("imports fresh server modules without application environment, file, network 
     writeFileSync(join(directory, `${name}.mjs`), compiled.outputText);
   }
   const modulePaths = modules.map((name) => join(directory, `${name}.mjs`));
-  const dependencyPaths = ["jose", "server-only"].flatMap((name) => {
+  const dependencyPaths = ["jose", "server-only", "openid-client", "oauth4webapi"].flatMap((name) => {
     const packageRoot = resolve(`../../node_modules/${name}`);
     return ["package.json", ...globSync("**/*.js", { cwd: packageRoot })].map((file) => join(packageRoot, file));
   });
@@ -65,11 +66,16 @@ it("imports fresh server modules without application environment, file, network 
     assert.equal(typeof imported[3].createTransactionStore, 'function');
     assert.equal(typeof imported[4].createTransactionManager, 'function');
     assert.equal(typeof imported[5].transactionCookiePolicy, 'function');
+    assert.equal(typeof imported[6].createOidcConfiguration, 'function');
+    assert.equal(typeof imported[7].createOidcClient, 'function');
+    assert.equal(typeof imported[8].callbackParameters, 'function');
+    assert.equal(typeof imported[9].createAuthRuntime, 'function');
+    assert.equal(typeof imported[10].createAuthenticationHandlers, 'function');
     assert.throws(() => process.env.BFF_SESSION_KEY, /Blocked/);
     assert.throws(() => fs.readFileSync('.env'), /Blocked/);
     assert.throws(() => fetch('https://not-contacted.invalid'), /Blocked/);
     globalThis.process = originalProcess;
-    console.log(JSON.stringify({ guardedImports: 6, guardsDemonstrated: true }));
+    console.log(JSON.stringify({ guardedImports: 11, guardsDemonstrated: true }));
   `;
   const file = join(directory, "check.mjs");
   writeFileSync(file, runner);
@@ -79,7 +85,7 @@ it("imports fresh server modules without application environment, file, network 
     },
   });
   expect(result.status, result.stderr).toBe(0);
-  expect(JSON.parse(result.stdout)).toEqual({ guardedImports: 6, guardsDemonstrated: true });
+  expect(JSON.parse(result.stdout)).toEqual({ guardedImports: 11, guardsDemonstrated: true });
 });
 
 it("retains the real server-only poison entry outside the react-server condition", () => {
