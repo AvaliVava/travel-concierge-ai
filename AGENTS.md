@@ -75,6 +75,11 @@ feature specifications, code, and local evidence. This file applies repository-w
 
 ## Verification and documentation
 
+- Future Codex audit and verification tasks must follow the
+  [evidence-preservation policy](docs/development/EVIDENCE_PRESERVATION.md):
+  plan retained locations before consequential verification, keep historical and
+  newly reproduced evidence distinct, verify manifests/copies, and report any
+  pending independent backup before claiming preservation complete.
 - Provide appropriate tests for implemented behavior, including meaningful failure
   cases. For foundation-only edits use static checks; do not create fake product
   tests or workflows claiming unimplemented suites passed.

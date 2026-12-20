@@ -11,7 +11,8 @@ it("imports fresh server modules without application environment, file, network 
   mkdirSync(base, { recursive: true });
   const directory = mkdtempSync(join(base, "run-"));
   const modules = ["config.server", "session.server", "cookies.server", "transaction-store.server", "transactions.server", "transaction-cookies.server",
-    "oidc-config.server", "oidc-client.server", "auth-http.server", "auth-runtime.server", "auth-handlers.server"];
+    "oidc-config.server", "oidc-client.server", "auth-http.server", "auth-runtime.server", "auth-handlers.server",
+    "local-route-adapter.server", "local-route-entry.server"];
   for (const name of modules) {
     const source = readFileSync(resolve(`src/lib/auth/${name}.ts`), "utf8")
       .replace(/from "\.\/([^"]+)"/g, 'from "./$1.mjs"');
@@ -75,7 +76,9 @@ it("imports fresh server modules without application environment, file, network 
     assert.throws(() => fs.readFileSync('.env'), /Blocked/);
     assert.throws(() => fetch('https://not-contacted.invalid'), /Blocked/);
     globalThis.process = originalProcess;
-    console.log(JSON.stringify({ guardedImports: 11, guardsDemonstrated: true }));
+    assert.equal(typeof imported[11].createLocalRouteAdapter, 'function');
+    assert.equal(typeof imported[12].localAuthRoute, 'function');
+    console.log(JSON.stringify({ guardedImports: 13, guardsDemonstrated: true }));
   `;
   const file = join(directory, "check.mjs");
   writeFileSync(file, runner);
@@ -85,7 +88,7 @@ it("imports fresh server modules without application environment, file, network 
     },
   });
   expect(result.status, result.stderr).toBe(0);
-  expect(JSON.parse(result.stdout)).toEqual({ guardedImports: 11, guardsDemonstrated: true });
+  expect(JSON.parse(result.stdout)).toEqual({ guardedImports: 13, guardsDemonstrated: true });
 });
 
 it("retains the real server-only poison entry outside the react-server condition", () => {
