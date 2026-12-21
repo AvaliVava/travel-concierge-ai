@@ -7,6 +7,13 @@ feature specifications, code, and local evidence. This file applies repository-w
 
 ## Authority and scope
 
+- Read [project continuity](docs/development/CODEX_PROJECT_CONTINUITY.md) for the
+  current checkpoint, recovered sources, decision status and Git workflow. Maintain
+  the relevant continuity, decisions, verification and limitations after future
+  authorized checkpoints; do not rely on past ChatGPT conversations. Historical
+  task restrictions below do not override later explicit owner authorization.
+  Consequential Git approvals are operation-specific; the owner personally creates
+  and merges GitHub PRs. Continuity records and proposals never authorize work.
 - Later explicit owner decisions take precedence over the foundation; report
   conflicts rather than silently choosing requirements. Preserve `OPEN` items.
 - The owner approved the initial product and engineering foundation on 2026-11-10;
@@ -42,6 +49,31 @@ feature specifications, code, and local evidence. This file applies repository-w
 - Require explicit owner authorization before production infrastructure or any
   financial operation, including purchases, capture, settlement, refunds, or
   cost-incurring cloud changes. Do not infer it from the product vision.
+
+## Environment readiness and genuine manual intervention
+
+- Before each implementation checkpoint, independently inspect its required tools,
+  versions, services, configuration, permissions and external dependencies. Include
+  Docker Desktop, PostgreSQL, credentials, identity providers and cloud resources
+  only as applicable to the authorized scope. Check configuration availability
+  without exposing secrets; do not assume a prerequisite is missing or healthy.
+- Perform operations yourself when capable and currently authorized. Do not ask
+  the owner to perform routine work that Codex can safely complete within scope.
+- When owner intervention is genuinely necessary, proactively provide all five:
+  **Action required** (exact owner action), **Reason** (checkpoint dependency),
+  **Instructions** (clear Windows steps), **Verification** (how Codex will confirm
+  completion), and **Impact** (what other authorized work can continue).
+- Never request secrets in chat or bypass a missing prerequisite. Do not install
+  software, modify protected databases, provision infrastructure, incur charges or
+  perform other consequential operations beyond the current authorization.
+- After the owner satisfies a prerequisite, verify it independently and resume
+  authorized work without asking for the same configuration or permission again.
+  Completed prerequisites do not grant authority for a different operation.
+- Maintain actual readiness, blockers, satisfied prerequisites and current scope
+  in [project continuity](docs/development/CODEX_PROJECT_CONTINUITY.md) and the
+  relevant checkpoint records, without recording credential values. Historical
+  tool/service evidence is not proof of current health. This permanent rule does
+  not itself authorize implementation, service activation or Git publication.
 
 ## Architectural boundaries
 
