@@ -1,0 +1,25 @@
+{
+  "package_generated_utc": "2026-12-20",
+  "source_kind": "Earlier user-supplied Codex text reports recovered from ChatGPT library",
+  "sources": [
+    {
+      "original_uploaded_filename": "Pasted text(20261203-172351).txt",
+      "original_raw_sha256": "1fe9d8614a0349fc54709adde8f37581caca57f58dd7938dfc9acf29fdb76a74",
+      "extracted_filename": "historical_3b/Milestone_3B_Proposed_Design_2026-12-03.md",
+      "extracted_sha256": "b759156e51712306141eecf0b00daf48f5faf21d89fed91123924ce2a68f727e",
+      "extraction_rule": "exact substring from first report Markdown heading through original file end; prefix Codex terminal transcript excluded; content under heading unaltered"
+    },
+    {
+      "original_uploaded_filename": "Pasted text(20261204-231027).txt",
+      "original_raw_sha256": "fa6afc5100c26dd0995ce142f0750e58abe0cd02e384d20b392731dfe72f8b15",
+      "extracted_filename": "historical_3b/Milestone_3B_Final_Design_Addendum_2026-12-04.md",
+      "extracted_sha256": "c3d7d29685d5cc69fed2bfdc64c637135f1f3fa684a9da16a1ed5dad147d0c00",
+      "extraction_rule": "exact substring from first report Markdown heading through original file end; prefix Codex terminal transcript excluded; content under heading unaltered"
+    }
+  ],
+  "caveats": [
+    "Source full text was copied from the first Markdown heading through end of each archived report; command-log prefix excluded.",
+    "Dec 3 and Dec 4 reports were proposals at creation; later ADR-0003 documents accepted local direction without making every original field/endpoint proposal approved.",
+    "Current local 3E draft is not in this package and must be read from the user local repo."
+  ]
+}
