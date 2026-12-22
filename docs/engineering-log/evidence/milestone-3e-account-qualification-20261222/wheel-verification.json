@@ -1,0 +1,16 @@
+{
+  "command": [
+    "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\qualification-20261222\\wheel-check\\Scripts\\python.exe",
+    "-I",
+    "-B",
+    "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\automation\\validation\\verify_python_package.py",
+    "--wheel",
+    "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\qualification-20261222\\dist\\travel_concierge_backend-0.1.0-py3-none-any.whl",
+    "--require-wheel-install",
+    "--smoke"
+  ],
+  "cwd": "C:\\Users\\VaVa\\AppData\\Local\\Temp\\vscode-agent-codex-sandbox-ygZWjV\\3e-qualification-20261222",
+  "exit_code": 0,
+  "stdout_stderr_sha256": "2f342fdc4b9e8a6f84032e57c485a686e49e87efd09270e0e44faabac57de903",
+  "recorded_utc": "2026-12-21T22:31:38.561703+00:00"
+}

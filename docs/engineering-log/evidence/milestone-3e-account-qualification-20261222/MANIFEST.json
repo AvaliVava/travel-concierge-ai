@@ -1,0 +1,574 @@
+{
+  "created_utc": "2026-12-21T22:39:42.302604+00:00",
+  "entries": [
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/.gitattributes",
+      "retained_path": ".gitattributes",
+      "size": 75,
+      "sha256": "7f8742c5035ac61579db14ac0986ce65b229b435a38dbc3492b38b1cdc4d8147",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/PRESERVATION_PLAN.md",
+      "retained_path": "PRESERVATION_PLAN.md",
+      "size": 1254,
+      "sha256": "affc3e9ec29aec8e5ac95dbdb795743e907560b811128be0c4b95ce832536445",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/database-after.json",
+      "retained_path": "database-after.json",
+      "size": 82,
+      "sha256": "9b934468ab53d7c52cc6374c7a672cb51d006aeebfd7ca732584f6f7503a372a",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/database-before.json",
+      "retained_path": "database-before.json",
+      "size": 16702,
+      "sha256": "6b0210a44a09ac2a6a12c2c8f611e4691d4b59d5f88bb81cf831ec1bd0ee0a85",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/dependency-health.json",
+      "retained_path": "dependency-health.json",
+      "size": 521,
+      "sha256": "a46db9766f8bb32592d0cf150796277947a6ee6eb830bdf30ff2b37b6e75b86b",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/dependency-health.txt",
+      "retained_path": "dependency-health.txt",
+      "size": 163,
+      "sha256": "1a5e6dfa937144d399a859c20279e46a781c71b8328401451f7a238740380757",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/editable-verification.json",
+      "retained_path": "editable-verification.json",
+      "size": 556,
+      "sha256": "bed64da89b83a5d49d0f4c5582ebb460ad6cfb04fbb420a845e4c811a0cd2dad",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/editable-verification.txt",
+      "retained_path": "editable-verification.txt",
+      "size": 327,
+      "sha256": "baf7c6b7f122420e76e9b3477118f7198f19331057c5f7a5d315a720fbcb2b7c",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/environment-readiness.json",
+      "retained_path": "environment-readiness.json",
+      "size": 568,
+      "sha256": "589bc10c5955adb14cd2200b357736868d00c5f20d05c8881385537c6b127caf",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/final-checks.json",
+      "retained_path": "final-checks.json",
+      "size": 1236,
+      "sha256": "57a56579633e4cca67553dc67aacbf6e859dd6f0763f5e42036e98448b5e2d26",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/focused-after-correction.json",
+      "retained_path": "focused-after-correction.json",
+      "size": 858,
+      "sha256": "6d785c753c5892e96fa524ee58fd25676ac79b9d5de447b6b6afb3cbe241b347",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/focused-after-correction.txt",
+      "retained_path": "focused-after-correction.txt",
+      "size": 633,
+      "sha256": "720c6497e02514197318d31a3b457938ed72d295306ffac9164e885baac93b59",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/foundation.json",
+      "retained_path": "foundation.json",
+      "size": 407,
+      "sha256": "d9c158eaaf2e23e24558a8b9cfabe75682d9f3020ebba9ad4f64b37861589b1d",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/foundation.txt",
+      "retained_path": "foundation.txt",
+      "size": 349,
+      "sha256": "a363d1aa30484c9550a8f204485b6f2bd3fd6edd4fe7db5f67010d3a99a579e9",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/fresh-postgresql-run.json",
+      "retained_path": "fresh-postgresql-run.json",
+      "size": 798,
+      "sha256": "0ccc1a36e41c593cc41822f1c1c8ee6c0a2efb1b96e41a3607fa3512f7b3f576",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/fresh-postgresql-run.txt",
+      "retained_path": "fresh-postgresql-run.txt",
+      "size": 725,
+      "sha256": "339e7e7f4c9961d58840a2f74d861a7e2e7468f5d7177aa304c4e4aa49e18974",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/git-cached-whitespace.json",
+      "retained_path": "git-cached-whitespace.json",
+      "size": 300,
+      "sha256": "1f53ad9e3dce9efafbd2dae154003d659c88efcf91ef3fa57dc9bf1beed33fb6",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/git-cached-whitespace.txt",
+      "retained_path": "git-cached-whitespace.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/git-whitespace.json",
+      "retained_path": "git-whitespace.json",
+      "size": 284,
+      "sha256": "bf6462755570dc1e771ab210e03fb35d2ccfd35737103c0bd7bc9b0b215ed31d",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/git-whitespace.txt",
+      "retained_path": "git-whitespace.txt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/live-run/allocations.json",
+      "retained_path": "live-run/allocations.json",
+      "size": 1439,
+      "sha256": "812c29c1dbac5d219ec7332c3a15088c8720d0a60f571cedc94ab25b3537cb31",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/live-run/application-proof.json",
+      "retained_path": "live-run/application-proof.json",
+      "size": 1288,
+      "sha256": "5ad6028ed1522ab2f1005446bf50c651cca631cd22e335728550f6583cb55d61",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/live-run/cluster-preflight.json",
+      "retained_path": "live-run/cluster-preflight.json",
+      "size": 954,
+      "sha256": "a7dbe8b57c38b8d57cbe02e49fe605d6c1d09058420b0bd51e9355d0534a15e4",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/live-run/pytest-output.txt",
+      "retained_path": "live-run/pytest-output.txt",
+      "size": 664,
+      "sha256": "630b42f6d6cd3e1c3d4374101e477f571d9a7a91efe47004a153044ef5f3a5bd",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/live-run/results.json",
+      "retained_path": "live-run/results.json",
+      "size": 8753,
+      "sha256": "020607a2128837c365d4d9a97de97efbf195210cf65aa3e1f60e5a982291e83d",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/live-runner-provenance.json",
+      "retained_path": "live-runner-provenance.json",
+      "size": 474,
+      "sha256": "9ffa45443b67c552c0d7c7fd02bc475aacca59bdc328e4558c793178d9054de2",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/lock-consistency.json",
+      "retained_path": "lock-consistency.json",
+      "size": 386,
+      "sha256": "41909af4a9cfe405b56439a87eb7fb47faff4959612933415a6536c9c69bac6b",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/lock-consistency.txt",
+      "retained_path": "lock-consistency.txt",
+      "size": 28,
+      "sha256": "cae9e33b76adc28a325126c1d317d90a931ba982fe70fae82f1812378389817e",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/mutation-control.json",
+      "retained_path": "mutation-control.json",
+      "size": 937,
+      "sha256": "07ca7d33f8e2b2f0cea123e77e418a9f696c29814732f9471ffc7a2bf5ee03a5",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/mutation-control.txt",
+      "retained_path": "mutation-control.txt",
+      "size": 113,
+      "sha256": "7c8d367d75e671dc1fa3451b089bc81d4fcb1a940c406b7b033302015e10d1a6",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/mutation-r1-both-removed.json",
+      "retained_path": "mutation-r1-both-removed.json",
+      "size": 953,
+      "sha256": "9f9ada1cdeb633fdd96a3727ef8ad4b81f920a412c8986f0e16a18d566a19eaa",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/mutation-r1-both-removed.txt",
+      "retained_path": "mutation-r1-both-removed.txt",
+      "size": 6845,
+      "sha256": "ed7542078581118ccf390a94271f915f81997a46e028816b0abb8341d47489cd",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/mutation-r1-foreign-key-removed.json",
+      "retained_path": "mutation-r1-foreign-key-removed.json",
+      "size": 983,
+      "sha256": "bdb72756d31a2972b876a786f8671c4520e6dee39215c059c693638b614f9cc6",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/mutation-r1-foreign-key-removed.txt",
+      "retained_path": "mutation-r1-foreign-key-removed.txt",
+      "size": 1090,
+      "sha256": "18adcdf7a4f6dd3b72d2222d28ee32de5e171d153087c3ae58cd88e5f4eda8df",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/mutation-r1-index-policy-removed.json",
+      "retained_path": "mutation-r1-index-policy-removed.json",
+      "size": 989,
+      "sha256": "00468384e75fd915ae2af7a03a5bf9f2727af13ac4b2972a049133a21d7cc343",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/mutation-r1-index-policy-removed.txt",
+      "retained_path": "mutation-r1-index-policy-removed.txt",
+      "size": 6091,
+      "sha256": "81d79ff91322429cd8959d4b3305f27d847a598a2ca0ee6da295acfbc9edbd06",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/mutation-r2-issuer-normalized.json",
+      "retained_path": "mutation-r2-issuer-normalized.json",
+      "size": 982,
+      "sha256": "4613be354880b904a9281aeea44ead03274cc8e255390c54afb9815d1cca9238",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/mutation-r2-issuer-normalized.txt",
+      "retained_path": "mutation-r2-issuer-normalized.txt",
+      "size": 1100,
+      "sha256": "9f58d32b7fcaa993a2c165f02d5f32a4585c56e4197127dcfe2e6ed1094b9f10",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/mutation-r2-subject-lowercased.json",
+      "retained_path": "mutation-r2-subject-lowercased.json",
+      "size": 984,
+      "sha256": "d9f0946a14dc8a4bba194ad3cf82bc1e22c1bd8e9c28010b99b7678960af33ca",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/mutation-r2-subject-lowercased.txt",
+      "retained_path": "mutation-r2-subject-lowercased.txt",
+      "size": 1753,
+      "sha256": "a40e41aefd56848d1c63a7c29a4b56fb4de37b0031b29c9fdf1e8ca9bcd908c4",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/mutations.json",
+      "retained_path": "mutations.json",
+      "size": 1968,
+      "sha256": "f783decf79cdf13339f61970a79cd63073720400500d40edc7f68db14d3b5c18",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/offline-final-corrected.json",
+      "retained_path": "offline-final-corrected.json",
+      "size": 818,
+      "sha256": "46585463fe95a5a31570fcb6c1d97ba693c5efa0a67eecd3ab56ee90c83df747",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/offline-final-corrected.txt",
+      "retained_path": "offline-final-corrected.txt",
+      "size": 1101,
+      "sha256": "0f2a962846125e23a9e387f2e0ba6ab1c85159318c15183920b21237b2879a57",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/offline-final.json",
+      "retained_path": "offline-final.json",
+      "size": 828,
+      "sha256": "5979c2ed81671e83944dadee3ee277566e379ace0b0f68a9043a849a53b30f99",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/offline-final.txt",
+      "retained_path": "offline-final.txt",
+      "size": 2290,
+      "sha256": "7a0766ebe70b8f7544f614b11f7d616d2b3a64e63d2f79c722e36a1ffa2b3e68",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/packaging-summary.json",
+      "retained_path": "packaging-summary.json",
+      "size": 320,
+      "sha256": "619ef5d672c8c4734bc01ec2f706b9670aa10bbb638790490c7a4dd7f9085419",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/preflight.json",
+      "retained_path": "preflight.json",
+      "size": 43670,
+      "sha256": "2eab4017603910a4730ba05f742968f63b4d0e41b1325179a4c6921b677f805c",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/protected-after.json",
+      "retained_path": "protected-after.json",
+      "size": 67,
+      "sha256": "6eabdc425db4e1af2b405bd7a9a3534ee54ac53b6f75ebc34c33d08195211721",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/protected-before.json",
+      "retained_path": "protected-before.json",
+      "size": 1302,
+      "sha256": "4813fadb7e469595f7d2b97394b0def01f4558b6a94ba31e79180bae03d0ce1c",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/r1-before-correction.json",
+      "retained_path": "r1-before-correction.json",
+      "size": 815,
+      "sha256": "ba009a495951911129193f54c68596ff25362f8d98eb197cfa265dac807bce82",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/r1-before-correction.txt",
+      "retained_path": "r1-before-correction.txt",
+      "size": 6309,
+      "sha256": "0e24e3207442fa6a80228479af1206a7a305edeb9b0116bfd84ab696684d61de",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/source-preservation.json",
+      "retained_path": "source-preservation.json",
+      "size": 43909,
+      "sha256": "0f3f7e3b4aced7648cc693636928adce4d7ed621014e245eeb3a6975f5b74e23",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/wheel-build.json",
+      "retained_path": "wheel-build.json",
+      "size": 745,
+      "sha256": "c9a43d481b7c3e49926c38d8acf64c50434bc2f1c729e12639fbb14013325a77",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/wheel-build.txt",
+      "retained_path": "wheel-build.txt",
+      "size": 13994,
+      "sha256": "8c782e6df58c448f3072920d9cea01d8f5a01cb71a146cbd362ffab55c7cc10b",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/wheel-environment-recovery.json",
+      "retained_path": "wheel-environment-recovery.json",
+      "size": 1336,
+      "sha256": "a4c063d365dc8167487a2651cee6c67a5fefc35452952b742e3fa82206baa125",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/wheel-environment.json",
+      "retained_path": "wheel-environment.json",
+      "size": 623,
+      "sha256": "05aa646ef230bbbceb9fa1f9e830d16cae85a94861456e4e76d59eb1fa09e217",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/wheel-environment.txt",
+      "retained_path": "wheel-environment.txt",
+      "size": 284,
+      "sha256": "29330d1a11cd924a88968dff47d851dcc7898a91ec9ea0fe4e9162c7ac661797",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/wheel-locked-install.json",
+      "retained_path": "wheel-locked-install.json",
+      "size": 673,
+      "sha256": "03dbaf1a29a36da0ea4dd9f1786af064dd181b9768b30697aab6efce4711dab7",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/wheel-locked-install.txt",
+      "retained_path": "wheel-locked-install.txt",
+      "size": 465,
+      "sha256": "8518c582239e30d71fd5c3cdff54785366cbf9211833d4f6a2e2195b28c8b5f0",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/wheel-project-install.json",
+      "retained_path": "wheel-project-install.json",
+      "size": 717,
+      "sha256": "ce95845b22e7784e881caa551695b14f02d291bb57a87427221d38c1b1cc98e7",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/wheel-project-install.txt",
+      "retained_path": "wheel-project-install.txt",
+      "size": 373,
+      "sha256": "0ae28dbf4bd48734148f675b7918ea6bfe850ab9f0365332c14628690ea83871",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/wheel-verification.json",
+      "retained_path": "wheel-verification.json",
+      "size": 783,
+      "sha256": "7a4a24ae8845b0ac61b391a6154ffe724f6a5b38b984971afb08d3375654b3bb",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-qualification-20261222/wheel-verification.txt",
+      "retained_path": "wheel-verification.txt",
+      "size": 390,
+      "sha256": "2f342fdc4b9e8a6f84032e57c485a686e49e87efd09270e0e44faabac57de903",
+      "category": "current-account-foundation-qualification-verification",
+      "provenance": "Current implementation qualification closure; not independent review or recovered historical audit evidence.",
+      "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5"
+    }
+  ],
+  "source_snapshot": "source-preservation.json",
+  "backup": "pending authorization"
+}

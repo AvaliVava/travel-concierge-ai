@@ -1,0 +1,5 @@
+Using Python 3.11.9 environment at: tmp\milestone-3e-accounts\qualification-20261222\wheel-check
+Resolved 1 package in 17ms
+Prepared 1 package in 55ms
+Installed 1 package in 31ms
+ + travel-concierge-backend==0.1.0 (from file:///C:/Users/VaVa/Desktop/travel-concierge-ai/tmp/milestone-3e-accounts/qualification-20261222/dist/travel_concierge_backend-0.1.0-py3-none-any.whl)

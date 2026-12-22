@@ -1,0 +1,41 @@
+{
+  "container_id": "a4dcc88542a01f3a7daba799c279a9f110a5d0d8d264eb6a96bafbb932ad2d4b",
+  "image": "postgres:18.7-trixie@sha256:32f5fdbf4d27ebe0d4552313126a593400f40b21bff207e43617b2305838bce3",
+  "volume": "travel-concierge-ai-local-pg18-data",
+  "roles": {
+    "api": {
+      "database": "travel_concierge_dev",
+      "user": "tc_api",
+      "privileges": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "migration": {
+      "database": "travel_concierge_dev",
+      "user": "tc_migration",
+      "privileges": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "allocator": {
+      "database": "travel_concierge_test_admin",
+      "user": "tc_test_allocator",
+      "privileges": [
+        false,
+        true,
+        false,
+        false,
+        false
+      ]
+    }
+  },
+  "system_identifier": "7714354641624707115"
+}

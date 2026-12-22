@@ -1,0 +1,21 @@
+{
+  "command": [
+    "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\editable-check\\Scripts\\python.exe",
+    "-I",
+    "-B",
+    "-m",
+    "pytest",
+    "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tests\\unit",
+    "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tests\\contract",
+    "-q",
+    "--tb=short",
+    "--show-capture=no",
+    "-p",
+    "no:cacheprovider",
+    "--basetemp",
+    "C:\\Users\\VaVa\\AppData\\Local\\Temp\\vscode-agent-codex-sandbox-dn09Me\\3e-offline-003"
+  ],
+  "exit_code": 0,
+  "cwd": "C:\\Users\\VaVa\\AppData\\Local\\Temp\\vscode-agent-codex-sandbox-dn09Me",
+  "note": "Final source after correcting only allocator/migration introductory documentation."
+}

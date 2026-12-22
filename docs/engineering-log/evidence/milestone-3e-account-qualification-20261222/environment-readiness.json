@@ -1,0 +1,15 @@
+{
+  "docker_initially_unavailable": true,
+  "checked_inside_and_outside_sandbox": true,
+  "desktop_status": "not running",
+  "supported_desktop_start_exit": 0,
+  "original_container_inspected_before_start": true,
+  "container_start_exit": 0,
+  "original_cluster_verified_before_allocation": true,
+  "databases_recreated_or_deleted": false,
+  "cache_install_initial_exit": 1,
+  "cache_install_outside_sandbox_exit": 1,
+  "unavailable_cached_distribution": "markupsafe==3.0.4",
+  "no_network_dependency_download": true,
+  "independent_backup": "pending authorization"
+}

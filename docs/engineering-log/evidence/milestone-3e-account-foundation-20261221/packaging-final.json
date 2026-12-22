@@ -1,0 +1,35 @@
+{
+  "command": [
+    "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\wheel-check\\Scripts\\python.exe",
+    "-I",
+    "-B",
+    "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\automation\\validation\\verify_python_package.py",
+    "--wheel",
+    "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\dist-final\\travel_concierge_backend-0.1.0-py3-none-any.whl",
+    "--require-wheel-install",
+    "--smoke"
+  ],
+  "exit_code": 0,
+  "result": {
+    "import_configuration_reads": 0,
+    "import_database_resources": 0,
+    "import_network_activity": 0,
+    "imported_modules": 36,
+    "installed_migration_assets": 5,
+    "isolated_python": true,
+    "migration_head": "20261221_0002",
+    "outside_checkout": true,
+    "runtime_smoke": {
+      "cleanup": true,
+      "liveness": 200,
+      "readiness": 503,
+      "startup": true
+    },
+    "wheel_entries": 45,
+    "wheel_install_locations_verified": true
+  },
+  "wheel_sha256": "de94bee2a0cb93edbf98be86b27317cb2860b6e00741e97844658c8d2cd3cbfb",
+  "matching_source_payloads": 41,
+  "migration_executable_ast_identical_to_live_tested_version": true,
+  "note": "Final wheel follows module-introduction wording corrections. Earlier packaging records remain authentic intermediate results."
+}

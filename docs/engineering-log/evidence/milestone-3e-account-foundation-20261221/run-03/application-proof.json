@@ -1,0 +1,16 @@
+{
+  "independent_commit": {
+    "id": "77f8e878-b07a-4330-8eb8-fa88ba833e31",
+    "independent_engine": true,
+    "recreated_application": true
+  },
+  "race": {
+    "requests": 4,
+    "creators": 1,
+    "bindings": 1
+  },
+  "rollback": {
+    "failed_row_absent_independently": true,
+    "next_request": 201
+  }
+}

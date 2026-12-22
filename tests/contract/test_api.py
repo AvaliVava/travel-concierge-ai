@@ -166,10 +166,11 @@ def test_logs_omit_query_paths_headers_and_exception_values(settings, resources,
     assert sentinel not in json.dumps(records)
 
 
-def test_openapi_routes_have_only_approved_2d_scope(settings, resources):
+def test_openapi_routes_have_only_approved_account_foundation_scope(settings, resources):
     app = make_app(settings, resources)
     schema = app.openapi()
-    assert set(schema["paths"]) == {"/health/live", "/health/ready", "/api/v1/trips", "/api/v1/trips/{trip_id}"}
+    assert set(schema["paths"]) == {"/health/live", "/health/ready", "/api/v1/trips", "/api/v1/trips/{trip_id}",
+                                    "/api/v1/accounts", "/api/v1/me"}
     assert "ErrorResponse" in schema["components"]["schemas"]
     for route in ("/health/live", "/health/ready"):
         assert "503" in schema["paths"][route]["get"]["responses"]

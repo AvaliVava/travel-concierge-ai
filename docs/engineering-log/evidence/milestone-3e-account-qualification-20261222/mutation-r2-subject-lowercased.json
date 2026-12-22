@@ -1,0 +1,22 @@
+{
+  "command": [
+    "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\editable-check\\Scripts\\python.exe",
+    "-I",
+    "-B",
+    "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\qualification-20261222\\mutations\\r2-subject-lowercased\\run.py",
+    "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tests\\unit\\test_accounts.py",
+    "-k",
+    "repository_read_preserves_exact_identity_values",
+    "-q",
+    "--tb=short",
+    "--show-capture=no",
+    "-p",
+    "no:cacheprovider",
+    "--basetemp",
+    "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\qualification-20261222\\mutations\\r2-subject-lowercased\\pytest"
+  ],
+  "cwd": "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\qualification-20261222",
+  "exit_code": 1,
+  "stdout_stderr_sha256": "a40e41aefd56848d1c63a7c29a4b56fb4de37b0031b29c9fdf1e8ca9bcd908c4",
+  "recorded_utc": "2026-12-21T22:26:14.862370+00:00"
+}

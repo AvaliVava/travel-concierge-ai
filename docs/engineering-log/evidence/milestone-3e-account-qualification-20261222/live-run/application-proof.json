@@ -1,0 +1,56 @@
+{
+  "independent_commit": {
+    "id": "a81ccb2f-c2dd-4b9a-a14f-407459f89fb5",
+    "independent_engine": true,
+    "recreated_application": true
+  },
+  "race": {
+    "requests": 4,
+    "creators": 1,
+    "bindings": 1
+  },
+  "exact_identity_reads": {
+    "subject_case": {
+      "distinct_accounts": true,
+      "each_verified_identity_reads_own_id": true,
+      "recreated_application": true,
+      "independent_database_bindings": true
+    },
+    "issuer": {
+      "distinct_accounts": true,
+      "each_verified_identity_reads_own_id": true,
+      "recreated_application": true,
+      "independent_database_bindings": true
+    }
+  },
+  "rollback": {
+    "failed_row_absent_independently": true,
+    "next_request": 201
+  },
+  "schema_drift_rejections": [
+    {
+      "object": "foreign_key",
+      "baseline": 200,
+      "drifted": 503,
+      "liveness": 200,
+      "restored": 200,
+      "account_rows": 0
+    },
+    {
+      "object": "unique_index",
+      "baseline": 200,
+      "drifted": 503,
+      "liveness": 200,
+      "restored": 200,
+      "account_rows": 0
+    },
+    {
+      "object": "index",
+      "baseline": 200,
+      "drifted": 503,
+      "liveness": 200,
+      "restored": 200,
+      "account_rows": 0
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+FFFFFFF                                                                  [100%]
+================================== FAILURES ===================================
+_ test_account_readiness_rejects_unapproved_relations_and_indexes[standalone_unique] _
+..\..\..\tests\unit\test_accounts.py:135: in test_account_readiness_rejects_unapproved_relations_and_indexes
+    assert readiness.account_schema_matches(connection) is False
+E   AssertionError: assert True is False
+E    +  where True = <function account_schema_matches at 0x00000290F2F9E980>(<Mock id='2821670993040'>)
+E    +    where <function account_schema_matches at 0x00000290F2F9E980> = <module 'travel_concierge_database.readiness' from 'C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\qualification-20261222\\mutations\\r1-index-policy-removed\\module.py'>.account_schema_matches
+_ test_account_readiness_rejects_unapproved_relations_and_indexes[standalone_nonunique] _
+..\..\..\tests\unit\test_accounts.py:135: in test_account_readiness_rejects_unapproved_relations_and_indexes
+    assert readiness.account_schema_matches(connection) is False
+E   AssertionError: assert True is False
+E    +  where True = <function account_schema_matches at 0x00000290F2F9E980>(<Mock id='2821666206608'>)
+E    +    where <function account_schema_matches at 0x00000290F2F9E980> = <module 'travel_concierge_database.readiness' from 'C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\qualification-20261222\\mutations\\r1-index-policy-removed\\module.py'>.account_schema_matches
+_ test_account_readiness_rejects_unapproved_relations_and_indexes[missing_backing_index] _
+..\..\..\tests\unit\test_accounts.py:135: in test_account_readiness_rejects_unapproved_relations_and_indexes
+    assert readiness.account_schema_matches(connection) is False
+E   AssertionError: assert True is False
+E    +  where True = <function account_schema_matches at 0x00000290F2F9E980>(<Mock id='2821671009040'>)
+E    +    where <function account_schema_matches at 0x00000290F2F9E980> = <module 'travel_concierge_database.readiness' from 'C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\qualification-20261222\\mutations\\r1-index-policy-removed\\module.py'>.account_schema_matches
+_ test_account_readiness_rejects_unapproved_relations_and_indexes[wrong_index_columns] _
+..\..\..\tests\unit\test_accounts.py:135: in test_account_readiness_rejects_unapproved_relations_and_indexes
+    assert readiness.account_schema_matches(connection) is False
+E   AssertionError: assert True is False
+E    +  where True = <function account_schema_matches at 0x00000290F2F9E980>(<Mock id='2821671142544'>)
+E    +    where <function account_schema_matches at 0x00000290F2F9E980> = <module 'travel_concierge_database.readiness' from 'C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\qualification-20261222\\mutations\\r1-index-policy-removed\\module.py'>.account_schema_matches
+_ test_account_readiness_rejects_unapproved_relations_and_indexes[wrong_index_name] _
+..\..\..\tests\unit\test_accounts.py:135: in test_account_readiness_rejects_unapproved_relations_and_indexes
+    assert readiness.account_schema_matches(connection) is False
+E   AssertionError: assert True is False
+E    +  where True = <function account_schema_matches at 0x00000290F2F9E980>(<Mock id='2821666576784'>)
+E    +    where <function account_schema_matches at 0x00000290F2F9E980> = <module 'travel_concierge_database.readiness' from 'C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\qualification-20261222\\mutations\\r1-index-policy-removed\\module.py'>.account_schema_matches
+_ test_account_readiness_rejects_unapproved_relations_and_indexes[nonunique_backing] _
+..\..\..\tests\unit\test_accounts.py:135: in test_account_readiness_rejects_unapproved_relations_and_indexes
+    assert readiness.account_schema_matches(connection) is False
+E   AssertionError: assert True is False
+E    +  where True = <function account_schema_matches at 0x00000290F2F9E980>(<Mock id='2821671833040'>)
+E    +    where <function account_schema_matches at 0x00000290F2F9E980> = <module 'travel_concierge_database.readiness' from 'C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\qualification-20261222\\mutations\\r1-index-policy-removed\\module.py'>.account_schema_matches
+_ test_account_readiness_rejects_unapproved_relations_and_indexes[unbound_index] _
+..\..\..\tests\unit\test_accounts.py:135: in test_account_readiness_rejects_unapproved_relations_and_indexes
+    assert readiness.account_schema_matches(connection) is False
+E   AssertionError: assert True is False
+E    +  where True = <function account_schema_matches at 0x00000290F2F9E980>(<Mock id='2821671838736'>)
+E    +    where <function account_schema_matches at 0x00000290F2F9E980> = <module 'travel_concierge_database.readiness' from 'C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\qualification-20261222\\mutations\\r1-index-policy-removed\\module.py'>.account_schema_matches
+=========================== short test summary info ===========================
+FAILED ..\..\..\tests\unit\test_accounts.py::test_account_readiness_rejects_unapproved_relations_and_indexes[standalone_unique]
+FAILED ..\..\..\tests\unit\test_accounts.py::test_account_readiness_rejects_unapproved_relations_and_indexes[standalone_nonunique]
+FAILED ..\..\..\tests\unit\test_accounts.py::test_account_readiness_rejects_unapproved_relations_and_indexes[missing_backing_index]
+FAILED ..\..\..\tests\unit\test_accounts.py::test_account_readiness_rejects_unapproved_relations_and_indexes[wrong_index_columns]
+FAILED ..\..\..\tests\unit\test_accounts.py::test_account_readiness_rejects_unapproved_relations_and_indexes[wrong_index_name]
+FAILED ..\..\..\tests\unit\test_accounts.py::test_account_readiness_rejects_unapproved_relations_and_indexes[nonunique_backing]
+FAILED ..\..\..\tests\unit\test_accounts.py::test_account_readiness_rejects_unapproved_relations_and_indexes[unbound_index]
+7 failed, 30 deselected in 0.23s

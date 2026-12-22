@@ -266,6 +266,30 @@ def connection_failure_matches(error: Exception, expected_state: str) -> bool:
     return state == expected_state or (state is None and category in str(error).lower())
 
 
+def verify_existing(config: LocalConfig) -> dict:
+    """Read-only current-cluster verification; never assumes application tables are empty."""
+    preflight(config)
+    own = [c for c in containers() if labels_match(c["Config"].get("Labels") or {}, config)]
+    require(len(own) == 1 and own[0]["State"].get("Health", {}).get("Status") == "healthy", "database_not_healthy")
+    report = {"container_id": own[0]["Id"], "image": own[0]["Config"]["Image"], "volume": VOLUME, "roles": {}}
+    for role, target in config.targets.items():
+        with connect(target) as connection:
+            connection.execute("SET default_transaction_read_only=on")
+            actual = connection.execute("SELECT current_database(), current_user, current_setting('server_version_num')::int").fetchone()
+            require(actual[:2] == (target.database, target.username) and 180000 <= actual[2] < 190000, "unexpected_server_identity")
+            flags = connection.execute("SELECT rolsuper, rolcreatedb, rolcreaterole, rolreplication, rolbypassrls FROM pg_roles WHERE rolname=current_user").fetchone()
+            require(flags == (False, role == "allocator", False, False, False), "unexpected_role_privileges")
+            require(connection.execute("SELECT count(*) FROM pg_auth_members WHERE member=(SELECT oid FROM pg_roles WHERE rolname=current_user)").fetchone()[0] == 0, "unexpected_role_membership")
+            report["roles"][role] = {"database": actual[0], "user": actual[1], "privileges": flags}
+    bootstrap = config.targets["api"].set(username="tc_local_admin", password=config.passwords["bootstrap"], database="postgres")
+    with connect(bootstrap) as connection:
+        connection.execute("SET default_transaction_read_only=on")
+        directory, system = connection.execute("SELECT current_setting('data_directory'), system_identifier::text FROM pg_control_system()").fetchone()
+        require(directory == "/var/lib/postgresql/18/docker", "server_data_directory_mismatch")
+        report["system_identifier"] = system
+    return report
+
+
 def verify(config: LocalConfig) -> dict:
     preflight(config)
     own = [c for c in containers() if labels_match(c["Config"].get("Labels") or {}, config)]

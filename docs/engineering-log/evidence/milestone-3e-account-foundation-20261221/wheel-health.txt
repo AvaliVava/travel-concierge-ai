@@ -1,0 +1,3 @@
+Using Python 3.11.9 environment at: C:\Users\VaVa\Desktop\travel-concierge-ai\tmp\milestone-3e-accounts\wheel-check
+Checked 38 packages in 2ms
+All installed packages are compatible

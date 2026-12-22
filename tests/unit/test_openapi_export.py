@@ -24,6 +24,7 @@ def test_export_preserves_existing_routes_and_label_contract():
     document = exporter().export_document()
     assert set(document["paths"]) == {
         "/health/live", "/health/ready", "/api/v1/trips", "/api/v1/trips/{trip_id}",
+        "/api/v1/accounts", "/api/v1/me",
     }
     label = document["components"]["schemas"]["TripDraftCreate"]["properties"]["label"]
     assert label["maxLength"] == 120

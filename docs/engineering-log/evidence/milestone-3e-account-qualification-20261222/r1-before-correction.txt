@@ -1,0 +1,60 @@
+FFFFFFFF                                                                 [100%]
+================================== FAILURES ===================================
+_ test_account_readiness_rejects_unapproved_relations_and_indexes[foreign_key] _
+..\..\..\tests\unit\test_accounts.py:135: in test_account_readiness_rejects_unapproved_relations_and_indexes
+    assert readiness.account_schema_matches(connection) is False
+E   AssertionError: assert True is False
+E    +  where True = <function account_schema_matches at 0x00000270275314E0>(<Mock id='2680719521680'>)
+E    +    where <function account_schema_matches at 0x00000270275314E0> = <module 'travel_concierge_database.readiness' from 'C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\database\\readiness.py'>.account_schema_matches
+_ test_account_readiness_rejects_unapproved_relations_and_indexes[standalone_unique] _
+..\..\..\tests\unit\test_accounts.py:135: in test_account_readiness_rejects_unapproved_relations_and_indexes
+    assert readiness.account_schema_matches(connection) is False
+E   AssertionError: assert True is False
+E    +  where True = <function account_schema_matches at 0x00000270275314E0>(<Mock id='2680713366544'>)
+E    +    where <function account_schema_matches at 0x00000270275314E0> = <module 'travel_concierge_database.readiness' from 'C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\database\\readiness.py'>.account_schema_matches
+_ test_account_readiness_rejects_unapproved_relations_and_indexes[standalone_nonunique] _
+..\..\..\tests\unit\test_accounts.py:135: in test_account_readiness_rejects_unapproved_relations_and_indexes
+    assert readiness.account_schema_matches(connection) is False
+E   AssertionError: assert True is False
+E    +  where True = <function account_schema_matches at 0x00000270275314E0>(<Mock id='2680720651728'>)
+E    +    where <function account_schema_matches at 0x00000270275314E0> = <module 'travel_concierge_database.readiness' from 'C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\database\\readiness.py'>.account_schema_matches
+_ test_account_readiness_rejects_unapproved_relations_and_indexes[missing_backing_index] _
+..\..\..\tests\unit\test_accounts.py:135: in test_account_readiness_rejects_unapproved_relations_and_indexes
+    assert readiness.account_schema_matches(connection) is False
+E   AssertionError: assert True is False
+E    +  where True = <function account_schema_matches at 0x00000270275314E0>(<Mock id='2680720608336'>)
+E    +    where <function account_schema_matches at 0x00000270275314E0> = <module 'travel_concierge_database.readiness' from 'C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\database\\readiness.py'>.account_schema_matches
+_ test_account_readiness_rejects_unapproved_relations_and_indexes[wrong_index_columns] _
+..\..\..\tests\unit\test_accounts.py:135: in test_account_readiness_rejects_unapproved_relations_and_indexes
+    assert readiness.account_schema_matches(connection) is False
+E   AssertionError: assert True is False
+E    +  where True = <function account_schema_matches at 0x00000270275314E0>(<Mock id='2680720299536'>)
+E    +    where <function account_schema_matches at 0x00000270275314E0> = <module 'travel_concierge_database.readiness' from 'C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\database\\readiness.py'>.account_schema_matches
+_ test_account_readiness_rejects_unapproved_relations_and_indexes[wrong_index_name] _
+..\..\..\tests\unit\test_accounts.py:135: in test_account_readiness_rejects_unapproved_relations_and_indexes
+    assert readiness.account_schema_matches(connection) is False
+E   AssertionError: assert True is False
+E    +  where True = <function account_schema_matches at 0x00000270275314E0>(<Mock id='2680720690000'>)
+E    +    where <function account_schema_matches at 0x00000270275314E0> = <module 'travel_concierge_database.readiness' from 'C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\database\\readiness.py'>.account_schema_matches
+_ test_account_readiness_rejects_unapproved_relations_and_indexes[nonunique_backing] _
+..\..\..\tests\unit\test_accounts.py:135: in test_account_readiness_rejects_unapproved_relations_and_indexes
+    assert readiness.account_schema_matches(connection) is False
+E   AssertionError: assert True is False
+E    +  where True = <function account_schema_matches at 0x00000270275314E0>(<Mock id='2680720618384'>)
+E    +    where <function account_schema_matches at 0x00000270275314E0> = <module 'travel_concierge_database.readiness' from 'C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\database\\readiness.py'>.account_schema_matches
+_ test_account_readiness_rejects_unapproved_relations_and_indexes[unbound_index] _
+..\..\..\tests\unit\test_accounts.py:135: in test_account_readiness_rejects_unapproved_relations_and_indexes
+    assert readiness.account_schema_matches(connection) is False
+E   AssertionError: assert True is False
+E    +  where True = <function account_schema_matches at 0x00000270275314E0>(<Mock id='2680720303824'>)
+E    +    where <function account_schema_matches at 0x00000270275314E0> = <module 'travel_concierge_database.readiness' from 'C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\database\\readiness.py'>.account_schema_matches
+=========================== short test summary info ===========================
+FAILED ..\..\..\tests\unit\test_accounts.py::test_account_readiness_rejects_unapproved_relations_and_indexes[foreign_key]
+FAILED ..\..\..\tests\unit\test_accounts.py::test_account_readiness_rejects_unapproved_relations_and_indexes[standalone_unique]
+FAILED ..\..\..\tests\unit\test_accounts.py::test_account_readiness_rejects_unapproved_relations_and_indexes[standalone_nonunique]
+FAILED ..\..\..\tests\unit\test_accounts.py::test_account_readiness_rejects_unapproved_relations_and_indexes[missing_backing_index]
+FAILED ..\..\..\tests\unit\test_accounts.py::test_account_readiness_rejects_unapproved_relations_and_indexes[wrong_index_columns]
+FAILED ..\..\..\tests\unit\test_accounts.py::test_account_readiness_rejects_unapproved_relations_and_indexes[wrong_index_name]
+FAILED ..\..\..\tests\unit\test_accounts.py::test_account_readiness_rejects_unapproved_relations_and_indexes[nonunique_backing]
+FAILED ..\..\..\tests\unit\test_accounts.py::test_account_readiness_rejects_unapproved_relations_and_indexes[unbound_index]
+8 failed, 29 deselected in 0.51s

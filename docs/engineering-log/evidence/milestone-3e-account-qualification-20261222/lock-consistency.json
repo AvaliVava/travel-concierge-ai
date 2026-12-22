@@ -1,0 +1,12 @@
+{
+  "command": [
+    "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-2b\\tools\\Scripts\\uv.exe",
+    "lock",
+    "--check",
+    "--offline"
+  ],
+  "cwd": "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai",
+  "exit_code": 0,
+  "stdout_stderr_sha256": "cae9e33b76adc28a325126c1d317d90a931ba982fe70fae82f1812378389817e",
+  "recorded_utc": "2026-12-21T22:31:42.721855+00:00"
+}

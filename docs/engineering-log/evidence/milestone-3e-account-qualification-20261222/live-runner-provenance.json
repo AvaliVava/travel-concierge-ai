@@ -1,0 +1,10 @@
+{
+  "original_source": "automation/validation/run_account_tests.py",
+  "original_sha256": "7222340f18df24d3265c2a32235aaabb4ce701244e1048a5ce9f40e7341d2dc0",
+  "adapted_sha256": "8eeaa3595c6503852df97ced0dd4be89b6d763f15729df88eae385ebb13f92e6",
+  "adaptations": [
+    "Explicit unchanged repository root for disposable script location",
+    "New qualification retained evidence root; sealed collection unchanged"
+  ],
+  "allocation_migration_safety_logic_changed": false
+}

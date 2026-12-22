@@ -1,0 +1,20 @@
+{
+  "command": [
+    "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\editable-check\\Scripts\\python.exe",
+    "-I",
+    "-B",
+    "-m",
+    "pytest",
+    "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tests\\unit",
+    "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tests\\contract",
+    "-q",
+    "--tb=short",
+    "--show-capture=no",
+    "-p",
+    "no:cacheprovider",
+    "--basetemp",
+    "C:/Users/VaVa/AppData/Local/Temp/vscode-agent-codex-sandbox-dn09Me/3e-offline-004"
+  ],
+  "exit_code": 0,
+  "reason": "Final explicit API-test-target guard and five offline isolation cases; no application behavior change."
+}

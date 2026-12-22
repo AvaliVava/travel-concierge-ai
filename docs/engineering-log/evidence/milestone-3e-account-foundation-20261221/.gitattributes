@@ -1,0 +1,2 @@
+# Preserve exact retained evidence bytes and their manifest hashes across Git checkouts.
+* -text

@@ -30,7 +30,7 @@ def test_domain_trims_and_counts_unicode_codepoints(value):
 
 
 def test_metadata_is_only_the_approved_table_and_named_constraints():
-    assert set(Base.metadata.tables) == {"public.trip_drafts"}
+    assert set(Base.metadata.tables) == {"public.trip_drafts", "public.accounts"}
     table = TripDraft.__table__
     assert list(table.c.keys()) == ["id", "label", "created_at"]
     assert all(not c.nullable for c in table.c)
@@ -43,8 +43,8 @@ def test_metadata_is_only_the_approved_table_and_named_constraints():
 
 
 def test_packaged_revision_chain_and_offline_sql_need_no_configuration():
-    assert supported_head() == "20261201_0001"
-    assert run_migration("heads") == "20261201_0001"
+    assert supported_head() == "20261221_0002"
+    assert run_migration("heads") == "20261221_0002"
     assert "20261201_0001" in run_migration("history")
     sql = run_migration("sql")
     for statement in ("CREATE TABLE public.trip_drafts", "VARCHAR(120)", "TIMESTAMP WITH TIME ZONE", "CURRENT_TIMESTAMP",
@@ -126,8 +126,9 @@ def test_readiness_checks_schema_and_releases_own_connection(resources, schema_v
     connection = resources.engine.connect.return_value.__enter__.return_value
     connection.execute.return_value.scalar_one.return_value = 1
     with patch.object(readiness.MigrationContext, "configure") as context, patch.object(readiness, "schema_matches", return_value=schema_valid):
-        context.return_value.get_current_heads.return_value = ("20261201_0001",)
-        assert readiness.database_ready(resources) is schema_valid
+        context.return_value.get_current_heads.return_value = ("20261221_0002",)
+        with patch.object(readiness, "runtime_access_matches", return_value=True):
+            assert readiness.database_ready(resources) is schema_valid
     resources.engine.connect.return_value.__exit__.assert_called_once()
 
 

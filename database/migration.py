@@ -1,7 +1,8 @@
 """Packaged, local-only migration commands; no configuration/I/O at import.
 
-Checkpoint 2D online commands intentionally require a recorded disposable target.
-No development upgrade/downgrade or arbitrary revision/stamp command is exposed.
+Online commands require a recorded disposable target. The accounts head requires
+its new allocation purpose; account downgrades are refused. No development DDL,
+arbitrary revision selection or stamp command is exposed.
 """
 import argparse
 from dataclasses import dataclass
@@ -36,6 +37,7 @@ class Allocation:
     host: str
     port: int
     system_identifier: str
+    purpose: str = "checkpoint-2d"
 
     @classmethod
     def read(cls, path: Path) -> "Allocation":
@@ -48,6 +50,7 @@ class Allocation:
                 or result.owner != "tc_migration" or result.host != "127.0.0.1"
                 or type(result.port) is not int or not 1024 <= result.port <= 65535
                 or re.fullmatch(r"[0-9]{10,}", result.system_identifier) is None
+                or result.purpose not in {"checkpoint-2d", "milestone-3e-accounts"}
             ):
                 raise ValueError
             return result
@@ -56,7 +59,7 @@ class Allocation:
 
     @property
     def marker(self) -> str:
-        return "travel-concierge-ai:checkpoint-2d:" + self.allocation_id
+        return "travel-concierge-ai:" + self.purpose + ":" + self.allocation_id
 
 
 class MigrationSettings(BaseSettings):
@@ -88,6 +91,10 @@ def verify_allocation(connection: Connection, allocation: Allocation) -> None:
         allocation.owner, allocation.marker,
     ) or not 180000 <= actual[5] < 190000:
         raise MigrationError("Disposable database identity or ownership verification failed.")
+    if allocation.purpose == "milestone-3e-accounts":
+        system = connection.execute(text("SELECT system_identifier::text FROM pg_control_system()")).scalar_one()
+        if system != allocation.system_identifier:
+            raise MigrationError("Disposable cluster identity verification failed.")
 
 
 def alembic_config(*, output: io.StringIO | None = None) -> Config:
@@ -103,10 +110,12 @@ def supported_head() -> str:
 
 
 def run_migration(action: str, *, value: str | None = None,
-                  allocation: Allocation | None = None) -> str:
+                  allocation: Allocation | None = None, revision: str = "head") -> str:
     output = io.StringIO()
     config = alembic_config(output=output)
     try:
+        if revision not in {"head", "20261201_0001"} or (revision != "head" and action != "upgrade"):
+            raise MigrationError("Unsupported migration revision selection.")
         if action == "heads":
             return supported_head()
         if action == "history":
@@ -117,6 +126,11 @@ def run_migration(action: str, *, value: str | None = None,
             if value is None or allocation is None:
                 raise MigrationError("Explicit migration settings and an allocation are required.")
             target = validate_migration_target(value, allocation)
+            if allocation.purpose == "milestone-3e-accounts" and action == "downgrade":
+                raise MigrationError("Account allocations are forward-only.")
+            if (action in {"upgrade", "check"} and revision == "head"
+                    and allocation.purpose != "milestone-3e-accounts"):
+                raise MigrationError("The account head requires a newly purpose-bound account allocation.")
             engine = create_engine(
                 target, poolclass=NullPool, echo=False, hide_parameters=True,
                 connect_args={"connect_timeout": 2, "options": "-c statement_timeout=1000 -c timezone=UTC"},
@@ -129,7 +143,7 @@ def run_migration(action: str, *, value: str | None = None,
                     if action == "check":
                         command.check(config)
                     elif action == "upgrade":
-                        command.upgrade(config, "head")
+                        command.upgrade(config, revision)
                     else:
                         command.downgrade(config, "base")
             finally:
@@ -146,6 +160,7 @@ def main() -> int:
     parser.add_argument("action", choices=["heads", "history", "sql", "upgrade", "downgrade", "check"])
     parser.add_argument("--env-file", type=Path)
     parser.add_argument("--allocation", type=Path)
+    parser.add_argument("--revision", choices=["head", "20261201_0001"], default="head")
     args = parser.parse_args()
     try:
         kwargs = {}
@@ -155,7 +170,7 @@ def main() -> int:
             settings = MigrationSettings(_env_file=args.env_file)
             kwargs = dict(value=settings.migration_database_url.get_secret_value(),
                           allocation=Allocation.read(args.allocation))
-        result = run_migration(args.action, **kwargs)
+        result = run_migration(args.action, revision=args.revision, **kwargs)
         print(result.strip() or "Migration command completed.")
         return 0
     except Exception:

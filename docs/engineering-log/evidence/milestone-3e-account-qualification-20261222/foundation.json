@@ -1,0 +1,12 @@
+{
+  "command": [
+    "powershell.exe",
+    "-NoProfile",
+    "-File",
+    "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\automation\\validation\\Test-RepositoryFoundation.ps1"
+  ],
+  "cwd": "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai",
+  "exit_code": 0,
+  "stdout_stderr_sha256": "a363d1aa30484c9550a8f204485b6f2bd3fd6edd4fe7db5f67010d3a99a579e9",
+  "recorded_utc": "2026-12-21T22:36:37.701174+00:00"
+}

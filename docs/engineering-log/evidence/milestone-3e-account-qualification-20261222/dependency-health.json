@@ -1,0 +1,13 @@
+{
+  "command": [
+    "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-2b\\tools\\Scripts\\uv.exe",
+    "pip",
+    "check",
+    "--python",
+    "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\qualification-20261222\\wheel-check\\Scripts\\python.exe"
+  ],
+  "cwd": "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai",
+  "exit_code": 0,
+  "stdout_stderr_sha256": "1a5e6dfa937144d399a859c20279e46a781c71b8328401451f7a238740380757",
+  "recorded_utc": "2026-12-21T22:31:42.671722+00:00"
+}

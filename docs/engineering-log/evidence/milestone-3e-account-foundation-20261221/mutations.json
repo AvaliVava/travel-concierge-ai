@@ -1,0 +1,178 @@
+{
+  "isolated_workspace": "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\mutations",
+  "production_unchanged": true,
+  "copy_restored": true,
+  "results": [
+    {
+      "variant": "control",
+      "exit_code": 0,
+      "test_count": 44,
+      "failures": [],
+      "source_path": null,
+      "removed": null,
+      "replacement": null,
+      "command": [
+        "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\mutations\\environment\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-m",
+        "pytest",
+        "tests/unit/test_accounts.py",
+        "tests/contract/test_accounts.py",
+        "-q",
+        "--tb=no",
+        "--show-capture=no",
+        "-p",
+        "no:cacheprovider",
+        "--basetemp",
+        "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\mutations\\control-pytest",
+        "--junitxml",
+        "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\mutations\\control.xml"
+      ]
+    },
+    {
+      "variant": "bootstrap-disabled",
+      "exit_code": 1,
+      "test_count": 44,
+      "failures": [
+        {
+          "test": "tests.unit.test_accounts::test_disabled_account_never_reactivates[bootstrap_account]",
+          "type": ""
+        },
+        {
+          "test": "tests.contract.test_accounts::test_missing_account_read_and_disabled_account",
+          "type": ""
+        }
+      ],
+      "source_path": "packages/domain/accounts.py",
+      "removed": "if not result.account.active:",
+      "replacement": "if False:",
+      "command": [
+        "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\mutations\\environment\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-m",
+        "pytest",
+        "tests/unit/test_accounts.py",
+        "tests/contract/test_accounts.py",
+        "-q",
+        "--tb=no",
+        "--show-capture=no",
+        "-p",
+        "no:cacheprovider",
+        "--basetemp",
+        "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\mutations\\bootstrap-disabled-pytest",
+        "--junitxml",
+        "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\mutations\\bootstrap-disabled.xml"
+      ],
+      "mutated_source_sha256": "9df38693e27a424cc4914d4d2ff8df3bb2aee400979a7046207661f90fd8da3c"
+    },
+    {
+      "variant": "read-disabled",
+      "exit_code": 1,
+      "test_count": 44,
+      "failures": [
+        {
+          "test": "tests.unit.test_accounts::test_disabled_account_never_reactivates[read_account]",
+          "type": ""
+        },
+        {
+          "test": "tests.contract.test_accounts::test_missing_account_read_and_disabled_account",
+          "type": ""
+        }
+      ],
+      "source_path": "packages/domain/accounts.py",
+      "removed": "if not account.active:",
+      "replacement": "if False:",
+      "command": [
+        "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\mutations\\environment\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-m",
+        "pytest",
+        "tests/unit/test_accounts.py",
+        "tests/contract/test_accounts.py",
+        "-q",
+        "--tb=no",
+        "--show-capture=no",
+        "-p",
+        "no:cacheprovider",
+        "--basetemp",
+        "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\mutations\\read-disabled-pytest",
+        "--junitxml",
+        "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\mutations\\read-disabled.xml"
+      ],
+      "mutated_source_sha256": "83939a10d8bc870c5a1da1cdc21368f4ec9c7a18acd5d1aed7d4b2a8cec0c2da"
+    },
+    {
+      "variant": "subject-predicate",
+      "exit_code": 1,
+      "test_count": 44,
+      "failures": [
+        {
+          "test": "tests.unit.test_accounts::test_postgresql_repository_uses_unique_conflict_target_and_no_commit[False]",
+          "type": ""
+        }
+      ],
+      "source_path": "database/repositories/accounts.py",
+      "removed": "Account.issuer == issuer, Account.subject == subject,",
+      "replacement": "Account.issuer == issuer, True,",
+      "command": [
+        "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\mutations\\environment\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-m",
+        "pytest",
+        "tests/unit/test_accounts.py",
+        "tests/contract/test_accounts.py",
+        "-q",
+        "--tb=no",
+        "--show-capture=no",
+        "-p",
+        "no:cacheprovider",
+        "--basetemp",
+        "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\mutations\\subject-predicate-pytest",
+        "--junitxml",
+        "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\mutations\\subject-predicate.xml"
+      ],
+      "mutated_source_sha256": "01b051ad3a717e856a0f26c789358ec02b26dad4c299d66c9050c504771420f2"
+    },
+    {
+      "variant": "bootstrap-scope",
+      "exit_code": 1,
+      "test_count": 44,
+      "failures": [
+        {
+          "test": "tests.contract.test_accounts::test_authentication_and_exact_scope_before_data_access[scope-/api/v1/accounts-post-account:bootstrap]",
+          "type": ""
+        },
+        {
+          "test": "tests.contract.test_accounts::test_authentication_and_exact_scope_before_data_access[similar_scope-/api/v1/accounts-post-account:bootstrap]",
+          "type": ""
+        }
+      ],
+      "source_path": "services/api/app/api/v1/accounts.py",
+      "removed": "Depends(require_permission(\"account:bootstrap\"))",
+      "replacement": "Depends(get_verified_principal)",
+      "command": [
+        "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\mutations\\environment\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "-m",
+        "pytest",
+        "tests/unit/test_accounts.py",
+        "tests/contract/test_accounts.py",
+        "-q",
+        "--tb=no",
+        "--show-capture=no",
+        "-p",
+        "no:cacheprovider",
+        "--basetemp",
+        "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\mutations\\bootstrap-scope-pytest",
+        "--junitxml",
+        "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\mutations\\bootstrap-scope.xml"
+      ],
+      "mutated_source_sha256": "6cf70ecef42d91063a7bb0e8b85315fa27b621339714faa08d22b593f17635a7"
+    }
+  ]
+}

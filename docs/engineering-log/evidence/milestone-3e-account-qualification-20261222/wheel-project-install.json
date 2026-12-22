@@ -1,0 +1,16 @@
+{
+  "command": [
+    "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-2b\\tools\\Scripts\\uv.exe",
+    "pip",
+    "install",
+    "--offline",
+    "--no-deps",
+    "--python",
+    "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\qualification-20261222\\wheel-check\\Scripts\\python.exe",
+    "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\qualification-20261222\\dist\\travel_concierge_backend-0.1.0-py3-none-any.whl"
+  ],
+  "cwd": "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai",
+  "exit_code": 0,
+  "stdout_stderr_sha256": "0ae28dbf4bd48734148f675b7918ea6bfe850ab9f0365332c14628690ea83871",
+  "recorded_utc": "2026-12-21T22:31:26.890595+00:00"
+}
