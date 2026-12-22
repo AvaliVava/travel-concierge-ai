@@ -5,6 +5,7 @@ import pytest
 
 
 def pytest_addoption(parser):
+    parser.addoption("--account-foundation-manifest", type=Path)
     parser.addoption("--checkpoint-2d-allocation", type=Path)
     parser.addoption("--checkpoint-2d-env-file", type=Path)
     parser.addoption("--checkpoint-2e-manifest", type=Path)

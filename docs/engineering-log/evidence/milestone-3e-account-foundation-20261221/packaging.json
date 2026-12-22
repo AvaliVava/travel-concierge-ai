@@ -1,0 +1,48 @@
+{
+  "checks": [
+    {
+      "check": "editable-package",
+      "command": [
+        "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\editable-check\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\automation\\validation\\verify_python_package.py",
+        "--smoke"
+      ],
+      "cwd": "C:\\Users\\VaVa\\AppData\\Local\\Temp\\vscode-agent-codex-sandbox-dn09Me",
+      "exit_code": 0,
+      "output": "editable-package.txt"
+    },
+    {
+      "check": "wheel-package",
+      "command": [
+        "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\wheel-check\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\automation\\validation\\verify_python_package.py",
+        "--wheel",
+        "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\dist\\travel_concierge_backend-0.1.0-py3-none-any.whl",
+        "--require-wheel-install",
+        "--smoke"
+      ],
+      "cwd": "C:\\Users\\VaVa\\AppData\\Local\\Temp\\vscode-agent-codex-sandbox-dn09Me",
+      "exit_code": 0,
+      "output": "wheel-package.txt"
+    },
+    {
+      "check": "wheel-health",
+      "command": [
+        "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-2b\\tools\\Scripts\\uv.exe",
+        "pip",
+        "check",
+        "--python",
+        "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\wheel-check\\Scripts\\python.exe"
+      ],
+      "cwd": "C:\\Users\\VaVa\\AppData\\Local\\Temp\\vscode-agent-codex-sandbox-dn09Me",
+      "exit_code": 0,
+      "output": "wheel-health.txt"
+    }
+  ],
+  "wheel_sha256": "d1be5b0d0fca2284adcc23da9d435ec0717e61b3d9dee22d51cd3df2d537964c",
+  "dependency_source": "Existing locked cache only; no version changes or network package resolution."
+}

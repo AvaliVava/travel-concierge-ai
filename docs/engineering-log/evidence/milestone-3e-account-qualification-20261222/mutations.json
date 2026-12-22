@@ -1,0 +1,54 @@
+{
+  "variants": [
+    {
+      "name": "control",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "mutated_module_sha256": "7c780c75762c567a3e2223887d9d55091cd31359b288c3f792054f1e2532f3a0",
+      "selector": "readiness_rejects_unapproved",
+      "production_modified": false
+    },
+    {
+      "name": "r1-foreign-key-removed",
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "mutated_module_sha256": "7579db229fcb5c67b9c5ae77d88d75d007f2d5edd0595238e8a389615c0e86d4",
+      "selector": "readiness_rejects_unapproved and foreign_key",
+      "production_modified": false
+    },
+    {
+      "name": "r1-index-policy-removed",
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "mutated_module_sha256": "efe7da6eb598a0dc4a8b1509b1ce74db2a3126cdf198d65944f6deca319a143e",
+      "selector": "readiness_rejects_unapproved and not foreign_key",
+      "production_modified": false
+    },
+    {
+      "name": "r1-both-removed",
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "mutated_module_sha256": "e87d127dc24f7e0d435ef48dfb537d88ad9a929c702e1e92fd5f7d8ca44385a8",
+      "selector": "readiness_rejects_unapproved",
+      "production_modified": false
+    },
+    {
+      "name": "r2-subject-lowercased",
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "mutated_module_sha256": "56eead207ac6c3ff7dcadccd7fd5c14b531f8abebb5eb4e3a439268d6192c016",
+      "selector": "repository_read_preserves_exact_identity_values",
+      "production_modified": false
+    },
+    {
+      "name": "r2-issuer-normalized",
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "mutated_module_sha256": "e72a88490fd36cb2bb7c0549e12e7c90e25ebbeb4390f68ebb4d10d8aaf2d7c2",
+      "selector": "repository_read_preserves_exact_identity_values",
+      "production_modified": false
+    }
+  ],
+  "real_source_untouched": true,
+  "limitation": "Application schema/SQL-query policy tests only; not cryptographic protection research or real-provider interoperability."
+}

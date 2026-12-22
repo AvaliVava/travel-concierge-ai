@@ -1,42 +1,57 @@
 # Travel Concierge AI: permanent Codex project continuity
 
-Updated: **2026-12-21**. Purpose: repository-grounded continuity and accurate owner
+Updated: **2026-12-22**. Purpose: repository-grounded continuity and accurate owner
 authorization records, not independent authority for implementation, providers,
 production or Git publication. Future sessions should use these
 linked records rather than require old ChatGPT conversations as a context relay.
+
+**Latest account-evidence backup status (2026-12-22):** local integrity/readback
+verification of the owner's reported off-device round trip passed; see section 10.
+Earlier pending-backup statements below retain their historical checkpoint status.
+Independent security review/owner acceptance and separate Git authority remain
+distinct; no staging, commit, push or new implementation is authorized here.
 
 ## 1. Start here: checkpoint and actual authority
 
 - Repository: `AvaliVava/travel-concierge-ai`; local checkout
   `C:/Users/VaVa/Desktop/travel-concierge-ai`.
-- Accepted merged baseline: PR #8, main merge
-  `21a348ff314f5aca5d0cfce5092fd7ffb5601198`; parents
-  `7b37e487b147536db017ce02505f760fb566e5b1` and
-  `07b3f570b3e4bfdfbdd28913fe17d6d275f73665`. Local main synchronization was
-  verified; this is a dated baseline, not a claim that a future checkout matches.
-- Current documentation branch: `docs/milestone-3e-account-ownership-contracts`,
-  based on that merge. After the six-path documentation reconciliation, the owner
-  explicitly approved the reconciled 3E backend contracts, backend-first two-revision
-  sequence and browser-custody deferral on **2026-12-21**. The subsequent permanent
-  readiness-rule task authorizes finalizing, staging, committing and pushing only
-  the six documentation paths listed below on this existing branch. The owner
-  personally creates and merges the documentation PR.
-- Next: the backend account-foundation slice in the
+- Accepted merged baseline: documentation PR **#9**, main merge
+  `db62f333a393c3832c1161cf5cf3ce21e08da6e5`; parents
+  `21a348ff314f5aca5d0cfce5092fd7ffb5601198` (previous PR #8 main) and
+  `1dd27cfca50b7dea50f183e4d9cb478e43c451ad` (six-file documentation commit).
+  Local main was fast-forwarded to origin/main and verified on 2026-12-21.
+- Previous documentation branch: `docs/milestone-3e-account-ownership-contracts`.
+  The owner created/merged its PR. Accepted 3E backend contracts, two-revision
+  sequence and browser-custody deferral remain unchanged; historical sources
+  were not promoted wholesale to approved contracts.
+- Current implementation branch: `feat/milestone-3e-account-foundation`, created
+  clean from the synchronized PR #9 merge. Account foundation is implemented and
+  locally verified, **awaiting independent review; no staging/commit/push/PR**.
+  See the [implementation baseline](../engineering-log/MILESTONE_3E_ACCOUNT_FOUNDATION_BASELINE.md)
+  and [account contract](ACCOUNT_FOUNDATION.md). No new implementation commit exists.
+- The backend account-foundation slice in the
   [accepted 3E specification](../../specs/features/MILESTONE_3E_ACCOUNTS_OWNERSHIP_SPEC_DRAFT.md),
-  section 7, is **conditionally authorized, not started**: wait for the owner's
-  confirmation that the documentation PR is merged and the repository synchronized,
-  independently verify that resulting baseline/readiness, then use an appropriately
-  scoped new implementation branch. Do not create or switch branches in this task.
-  Do not ask again for the already accepted contract/sequence choices or repeat the
-  conditional implementation-authorization request after its conditions are met.
+  section 7, was explicitly activated by the owner's **Synchronize Main and Begin
+  Milestone 3E** task after documentation merge. That task authorized only account
+  persistence, the first migration, bootstrap/read, required controls and isolated
+  tests/evidence. Those conditions are satisfied, not pending repeated approval.
+  Ownership implementation, browser forwarding, real Keycloak and payments remain
+  excluded. Next is independent review and a separate Git decision, not automatic
+  ownership implementation or publication.
   No approved scope for “3D.2d” was established.
 
-### Latest owner authorization — 2026-12-21
+### Authorization history — 2026-12-21
+
+The documentation publication below is completed through PR #9. The later
+**Synchronize Main and Begin Milestone 3E** task authorized the verified fast-forward,
+new account branch and bounded implementation described above; its Git boundary
+is **no staging, commit, push or PR**. Earlier six-file publication authority
+cannot be reused for backend changes.
 
 The owner's **Next-Step Authorization and Permanent Environment Readiness Rule**
 supersedes earlier design-only task wording within this exact scope:
 
-1. **Current publication:** finalize and publish only these six documentation files:
+1. **Completed documentation publication:** finalize and publish only these six documentation files:
    [AGENTS.md](../../AGENTS.md),
    [December 3 report](../decisions/historical-3b/Milestone_3B_Proposed_Design_2026-12-03.md),
    [December 4 addendum](../decisions/historical-3b/Milestone_3B_Final_Design_Addendum_2026-12-04.md),
@@ -107,7 +122,8 @@ This continuity file itself cannot authorize broader work or confer approval.
 | 3D.2b | Same-store OIDC transactions, including A1/A2 closure; [contract](OIDC_TRANSACTION_SECURITY.md), [baseline](../engineering-log/MILESTONE_3D2B_BASELINE.md) | Process-local guarantees, not distributed replay protection |
 | 3D.2c offline | Protocol/controllers and A1/A2/A3 closure; [contract](OIDC_AUTHENTICATION_ROUTES.md), [baseline](../engineering-log/MILESTONE_3D2C_BASELINE.md) | Older route-disabled text describes the offline phase, not the subsequent integration |
 | 3D.2c route integration | Local Next handlers, logging controls and demonstrated owner topology; [contract](LOCAL_AUTH_ROUTE_INTEGRATION.md), [baseline](../engineering-log/MILESTONE_3D2C_ROUTE_INTEGRATION_BASELINE.md) | Synthetic loopback provider only; no real Keycloak/browser/TLS or production acceptance |
-| 3E | Backend account/ownership design and two-revision sequence accepted 2026-12-21; browser token custody explicitly deferred | Account foundation conditionally authorized after documentation merge/synchronization; no account tables, bootstrap, ownership enforcement or business forwarding implemented |
+| 3E account foundation | Accounts revision 20261221_0002, bootstrap/read, narrow grants/readiness; 405 offline and 27 final fresh PostgreSQL tests locally passed | Awaiting independent review; only new disposable targets migrated, no ownership/list or browser forwarding; separate Git authority and evidence backup pending |
+| Remaining 3E | Ownership sequence/design accepted; browser token custody deferred | Ownership implementation and browser integration have not begun and need their separately bounded authority |
 | 3F / 3G | Existing planned provider/browser acceptance and combined review gates | Not started/verified by these documentation tasks |
 
 The latest route-integration record reports 389 server, 16 component and 353
@@ -221,13 +237,14 @@ This new 3E decision does not approve every historical 3B proposal.
    `trip_id`, offset 1–50/recent-first; existing accepted auth error codes, new
    `account_required` for unprovisioned callers and the specified framework-native
    mixed-invalid request behavior. The first draft's extra timestamp/limits/keyset
-   alternatives remain unselected. None of these future routes is implemented.
+   alternatives remain unselected. Account bootstrap/read are locally implemented
+   and verified; owned-trip create/list/get remain future work.
 2. **Accepted backend-first sequence:** independently bounded
    accounts-only then association/ownership work, each with exact head/schema/
    grant/readiness rules and fresh targets. This two-revision choice departs from
    the original proposal; the owner selected it, not an inference from “one head.”
-   Account-foundation execution now has the conditional authorization in section 1;
-   ownership execution remains separately unauthorized. Both need independent review.
+   Account-foundation execution was authorized and is now awaiting independent
+   review; ownership execution remains separately unauthorized.
 3. **Explicitly deferred browser/API handoff:** no forwarding during backend-only work. Separate server-private
    bounded token custody is a candidate, not a selected design. Any adoption needs
    trusted session/token identity binding, lifetime/capacity/cleanup/runtime policy
@@ -236,16 +253,13 @@ This new 3E decision does not approve every historical 3B proposal.
 Owner selection of production identity is not a prerequisite for the bounded
 offline backend design. Real realm/client/audience/scopes, API trusted-key source,
 rotation/outage handling and browser acceptance remain separately gated in 3F.
-The next conditionally authorized execution covers only the backend account
-foundation: accounts/explicit bootstrap/read, the first forward revision and its
-grants/readiness/tests. It excludes ownership, browser forwarding, provider
-activation and a token store. Record and verify exact fresh disposable database
-allocations within that authority; establish authorized retained/independent-backup
-evidence destinations before consequential live verification (E-DEC-05). Do not
-reuse a protected database or evidence collection. If an actual destination or
-permission is missing, apply the intervention procedure in section 8 rather than
-assuming availability or asking the owner to repeat an already satisfied setup.
-The current documentation publication performs none of those implementation operations.
+The account-only execution is now complete locally. It excluded ownership, browser
+forwarding, provider activation and a token store. Nine new purpose/OID/owner/marker/
+cluster-bound targets were used across three recorded runs; old targets were never
+advanced. The stable [new primary evidence collection](../engineering-log/evidence/milestone-3e-account-foundation-20261221/)
+was planned before testing; its independent off-device backup is still pending
+separate authorization. E-DEC-05's prior-target preservation and evidence handling
+requirements remain binding. No old collection was reused or overwritten.
 
 All 17 OPEN identifiers remain. OPEN-02 is narrowed only locally; OPEN-14 only
 for accepted Python/customer conventions; OPEN-15 only for bounded synthetic
@@ -291,8 +305,9 @@ because their paths are documented. Report absent/failed/unrun evidence honestly
   No inferred cleanup, force push, reset, rebase, branch deletion or publication.
 - **The owner personally creates and merges GitHub pull requests.** Do not invoke
   a PR-creation/merge tool unless a later explicit owner instruction changes that
-  workflow. The current task authorizes staging, one commit and a normal push of
-  the six documentation paths only; PR creation and merge remain owner actions.
+  workflow. The earlier six-file documentation commit/push was merged as PR #9.
+  The current backend implementation task authorizes no staging, commit, push
+  or PR. Its independent review and Git authorization are still pending.
 - After future authorized checkpoints, update this reference's dated checkpoint,
   accepted decision links, implementation/verification status, pending choices
   and limitations as part of normal documentation work. Preserve historical
@@ -334,13 +349,86 @@ in the relevant checkpoint record and update this continuity reference after eac
 authorized checkpoint. Record no credential values. Follow the
 [evidence-preservation policy](EVIDENCE_PRESERVATION.md) before consequential tests.
 
-**Current readiness boundary:** this documentation task verified Git/PowerShell and
-used the existing isolated Python tooling for static checks; it does not establish
-current Docker, PostgreSQL, credential or identity-provider readiness. No such
-service check or activation is needed for the six-file documentation publication.
-The future backend checkpoint must inspect its actual prerequisites after the
-merge/synchronization gate; do not ask the owner to start services speculatively.
+**Last readiness evidence (2026-12-21 account checkpoint):** Git/PowerShell,
+Python 3.11.9 and local uv 0.13.8 were verified. Docker's Linux engine initially
+was unavailable; a supported Desktop startup request reported already running,
+then the engine became reachable. The exact original stopped PostgreSQL container
+was inspected and started, becoming healthy with the preserved image/volume and
+cluster identity. Private configuration was validated without printing values.
+The 38-package locked graph was reused offline in new isolated verification
+environments; no dependency versions or protected environment installs changed.
+No manual action was needed. This dated evidence is not proof of future readiness;
+recheck applicable prerequisites before the next authorized implementation task.
 
-This update records the owner's 3E design acceptance, conditional account-foundation
-authority and permanent readiness rule. It does not implement accounts/ownership
-or advance to 3F/3G. Production identity and integration/custody decisions stay open.
+This update records completed local account-foundation execution, not completion
+of ownership or the Milestone 3 customer gate. No 3F/3G work is authorized by this
+record. Production identity and integration/custody decisions stay open.
+
+## 9. Account-foundation qualification closure — 2026-12-22
+
+Following the completed implementation, a second-pass source/evidence review
+identified two Low qualifications: R1, omitted account foreign-key/index drift
+checks, and R2, insufficient regression coverage for exact identity reads. This
+was a follow-up review by the implementation session, not a separate independent
+auditor or a new execution of the original suites. The owner then said "ok proceed"
+to the bounded corrections. No ownership, provider, dependency-version or Git
+publication authority was added.
+
+R1 now checks account foreign keys and approved reflected indexes. R2 now asserts
+exact SELECT parameters and successful separate-identity readback/recreated-app
+behavior. Current local verification: **416 offline tests and 30 fresh PostgreSQL
+tests passed**, with five intended policy mutations detected in disposable module
+copies. The original implementation's 405/27 results above remain historical,
+not overwritten. The [baseline's appended closure](../engineering-log/MILESTONE_3E_ACCOUNT_FOUNDATION_BASELINE.md#qualification-closure--2026-12-22)
+records commands, failed controls, environment recovery, packaging and limits.
+
+The separate [qualification evidence](../engineering-log/evidence/milestone-3e-account-qualification-20261222/)
+does not alter the sealed 20261221 collection. New allocations 40970/40971/40972
+are retained; no previous allocation was advanced. Independent backup for both
+account collections remains pending separate authorization. The branch is still
+`feat/milestone-3e-account-foundation` at the PR #9 parent; all changes remain
+unstaged/uncommitted. Technical closure is proposed for owner review, not a claim
+of independent acceptance, production readiness or full Milestone 3E completion.
+
+## 10. Account-evidence backup verification — 2026-12-22
+
+The owner authorized the local sanitized bundle and reported encrypting,
+uploading to private Google Drive, downloading and extracting it. Codex's
+read-only local comparison passed; the owner's subsequent "PROCEED" authorizes
+recording that result in this document and the
+[baseline's backup section](../engineering-log/MILESTONE_3E_ACCOUNT_FOUNDATION_BASELINE.md#account-evidence-backup-verification--2026-12-22),
+not staging or publication. Earlier pending-backup notes are historical; the
+current result is **verified local content integrity of the owner-reported
+off-device round trip**, with the limits below.
+
+- Original encrypted archive:
+  `C:/Users/VaVa/Documents/TravelConcierge_3E_AccountEvidence_20261222.7z`.
+- Downloaded archive:
+  `C:/Users/VaVa/Downloads/TravelConcierge_3E_AccountEvidence_20261222.7z`.
+  Both are 122,256 bytes with SHA-256
+  `c1164174baa1a58da29c4c934a58a01cd48ba0be987d1e08235dd582a60ba95e`.
+- Restored outer folder: `C:/Users/VaVa/Downloads/TC3E/HANDOFF`, 4/4 files matched.
+  Its 155,687-byte inner ZIP has SHA-256
+  `b7e1dc78b5d5ff92534dcd14d3c4bd47614d2d1ba4e46d765818c8bb9676c5fe`.
+- All 111 ZIP members were read/decompressed and verified in memory: 108 original
+  evidence files plus three packaging records. Bundle manifest: 108/108;
+  checksums: 110/110; zero missing, extra or mismatched files. No separate inner
+  disk extraction was performed during downloaded-backup verification. Earlier
+  local packaging did verify a 111-file disk restore of the identical inner ZIP.
+- The 43-file implementation and 65-file qualification collections, their
+  manifests and checksum anchors remain unchanged. The baseline records the
+  complete anchors and verification scope; no sealed evidence was rewritten.
+
+Cloud upload/download and private placement remain owner-reported; Codex did not
+access Google Drive or inspect remote permissions/retention or archive encryption
+settings. No password was requested/read/stored. The historical 78-record gap
+remains unrecovered. This verifies the evidence bytes, not a source-checkout
+backup, independent security audit or production/deployment readiness.
+
+The current documentation addendum postdates the verified archive and intentionally
+changes only this reference and the engineering baseline relative to the sealed
+qualification source snapshot. Preserve that older snapshot as historical evidence;
+do not silently reseal it to conceal this expected documentation delta. Application,
+migration, dependency, test, OPEN-register and evidence files remain unchanged.
+The next Git decision needs explicit operation-specific authorization. No ownership,
+browser credential forwarding, Keycloak, 3F/3G or Git publication is started here.

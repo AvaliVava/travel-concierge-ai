@@ -1,0 +1,5 @@
+Checked blueprint directories: 143
+Checked required documents: 9; local Markdown links: 862
+Checked ignore protections: 25; environment example: empty placeholders
+Credential pattern scan: 369 Git-visible files; 6 pattern groups (limited coverage)
+PASS: static repository foundation checks. Application tests and external integrations were not run.

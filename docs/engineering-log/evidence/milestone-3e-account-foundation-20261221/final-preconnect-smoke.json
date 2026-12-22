@@ -1,0 +1,29 @@
+[
+  {
+    "test_role": "application",
+    "oid": 32994,
+    "purpose": "milestone-3e-accounts",
+    "api_and_migration_urls_match_before_connections": true,
+    "readiness": 200,
+    "liveness": 200,
+    "account_head_upgrade_noop": true
+  },
+  {
+    "test_role": "legacy",
+    "oid": 32995,
+    "purpose": "milestone-3e-accounts",
+    "api_and_migration_urls_match_before_connections": true,
+    "readiness": 200,
+    "liveness": 200,
+    "account_head_upgrade_noop": false
+  },
+  {
+    "test_role": "constraints",
+    "oid": 32996,
+    "purpose": "milestone-3e-accounts",
+    "api_and_migration_urls_match_before_connections": true,
+    "readiness": 200,
+    "liveness": 200,
+    "account_head_upgrade_noop": true
+  }
+]

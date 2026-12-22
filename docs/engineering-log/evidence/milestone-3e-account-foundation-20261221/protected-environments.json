@@ -1,0 +1,52 @@
+{
+  "environments": {
+    ".venv": {
+      "recorded_files": 1497,
+      "changed": [],
+      "missing": []
+    },
+    "tmp/milestone-2b/editable": {
+      "recorded_files": 3586,
+      "changed": [],
+      "missing": []
+    },
+    "tmp/milestone-2b/wheel": {
+      "recorded_files": 2219,
+      "changed": [],
+      "missing": []
+    },
+    "tmp/milestone-3c/editable": {
+      "recorded_files": 3267,
+      "changed": [],
+      "missing": []
+    },
+    "tmp/milestone-3c/wheel": {
+      "recorded_files": 1785,
+      "changed": [],
+      "missing": []
+    },
+    "tmp/milestone-3d1/editable": {
+      "recorded_files": 3660,
+      "changed": [],
+      "missing": []
+    },
+    "tmp/milestone-3d1/wheel": {
+      "recorded_files": 1979,
+      "changed": [],
+      "missing": []
+    }
+  },
+  "historical_implementation_and_closure": {
+    "tmp/milestone-3d2c": {
+      "recorded_files": 433,
+      "changed": [],
+      "missing": []
+    },
+    "tmp/milestone-3d2c-closure": {
+      "recorded_files": 19912,
+      "changed": [],
+      "missing": []
+    }
+  },
+  "limitations": "Compared authentic recorded file identities; not a claim that every cache or previously missing external audit file was recovered."
+}

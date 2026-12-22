@@ -1,0 +1,210 @@
+{
+  "command": [
+    "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\editable-check\\Scripts\\python.exe",
+    "-I",
+    "-B",
+    "-m",
+    "pytest",
+    "tests/integration/test_account_foundation.py",
+    "--account-foundation-manifest",
+    "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\qualification-20261222\\live-run\\account-suite.json",
+    "-q",
+    "--tb=no",
+    "--show-capture=no",
+    "-p",
+    "no:cacheprovider",
+    "--basetemp",
+    "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\qualification-20261222\\live-run\\pytest",
+    "--junitxml",
+    "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\qualification-20261222\\live-run\\results.xml"
+  ],
+  "exit_code": 0,
+  "tests": 30,
+  "passed": 30,
+  "cases": [
+    {
+      "test": "tests.integration.test_account_foundation::test_empty_upgrade_schema_readiness_grants_and_drift",
+      "outcome": "passed"
+    },
+    {
+      "test": "tests.integration.test_account_foundation::test_legacy_upgrade_preserves_exact_rows_and_requires_new_head",
+      "outcome": "passed"
+    },
+    {
+      "test": "tests.integration.test_account_foundation::test_committed_bootstrap_independent_connection_and_recreated_app",
+      "outcome": "passed"
+    },
+    {
+      "test": "tests.integration.test_account_foundation::test_concurrent_bootstrap_has_one_binding_and_one_creator",
+      "outcome": "passed"
+    },
+    {
+      "test": "tests.integration.test_account_foundation::test_identity_binding_is_exact_and_case_sensitive[subject_case]",
+      "outcome": "passed"
+    },
+    {
+      "test": "tests.integration.test_account_foundation::test_identity_binding_is_exact_and_case_sensitive[issuer]",
+      "outcome": "passed"
+    },
+    {
+      "test": "tests.integration.test_account_foundation::test_disabled_account_cannot_bootstrap_or_read_and_missing_read_is_passive",
+      "outcome": "passed"
+    },
+    {
+      "test": "tests.integration.test_account_foundation::test_exception_after_insert_rolls_back_and_next_request_succeeds",
+      "outcome": "passed"
+    },
+    {
+      "test": "tests.integration.test_account_foundation::test_database_constraints_reject_and_session_remains_usable[issuer-None-23502]",
+      "outcome": "passed"
+    },
+    {
+      "test": "tests.integration.test_account_foundation::test_database_constraints_reject_and_session_remains_usable[issuer--23514]",
+      "outcome": "passed"
+    },
+    {
+      "test": "tests.integration.test_account_foundation::test_database_constraints_reject_and_session_remains_usable[issuer-value2-22001]",
+      "outcome": "passed"
+    },
+    {
+      "test": "tests.integration.test_account_foundation::test_database_constraints_reject_and_session_remains_usable[subject-None-23502]",
+      "outcome": "passed"
+    },
+    {
+      "test": "tests.integration.test_account_foundation::test_database_constraints_reject_and_session_remains_usable[subject--23514]",
+      "outcome": "passed"
+    },
+    {
+      "test": "tests.integration.test_account_foundation::test_database_constraints_reject_and_session_remains_usable[subject-value5-22001]",
+      "outcome": "passed"
+    },
+    {
+      "test": "tests.integration.test_account_foundation::test_database_constraints_reject_and_session_remains_usable[subject-two words-23514]",
+      "outcome": "passed"
+    },
+    {
+      "test": "tests.integration.test_account_foundation::test_runtime_grants_are_narrow_and_denials_do_not_poison_session[CREATE TABLE public.denied_account_test (id int)]",
+      "outcome": "passed"
+    },
+    {
+      "test": "tests.integration.test_account_foundation::test_runtime_grants_are_narrow_and_denials_do_not_poison_session[ALTER TABLE public.accounts ADD COLUMN forbidden int]",
+      "outcome": "passed"
+    },
+    {
+      "test": "tests.integration.test_account_foundation::test_runtime_grants_are_narrow_and_denials_do_not_poison_session[UPDATE public.accounts SET active=true]",
+      "outcome": "passed"
+    },
+    {
+      "test": "tests.integration.test_account_foundation::test_runtime_grants_are_narrow_and_denials_do_not_poison_session[DELETE FROM public.accounts]",
+      "outcome": "passed"
+    },
+    {
+      "test": "tests.integration.test_account_foundation::test_runtime_grants_are_narrow_and_denials_do_not_poison_session[TRUNCATE public.accounts]",
+      "outcome": "passed"
+    },
+    {
+      "test": "tests.integration.test_account_foundation::test_runtime_grants_are_narrow_and_denials_do_not_poison_session[statement5]",
+      "outcome": "passed"
+    },
+    {
+      "test": "tests.integration.test_account_foundation::test_runtime_grants_are_narrow_and_denials_do_not_poison_session[statement6]",
+      "outcome": "passed"
+    },
+    {
+      "test": "tests.integration.test_account_foundation::test_required_and_excess_grants_readiness_failure_and_recovery[REVOKE SELECT ON public.accounts FROM tc_api-GRANT SELECT ON public.accounts TO tc_api]",
+      "outcome": "passed"
+    },
+    {
+      "test": "tests.integration.test_account_foundation::test_required_and_excess_grants_readiness_failure_and_recovery[GRANT UPDATE(active) ON public.accounts TO tc_api-REVOKE UPDATE(active) ON public.accounts FROM tc_api]",
+      "outcome": "passed"
+    },
+    {
+      "test": "tests.integration.test_account_foundation::test_required_and_excess_grants_readiness_failure_and_recovery[GRANT INSERT(active) ON public.accounts TO tc_api-REVOKE INSERT(active) ON public.accounts FROM tc_api]",
+      "outcome": "passed"
+    },
+    {
+      "test": "tests.integration.test_account_foundation::test_unapproved_account_schema_drift_fails_readiness_and_recovers[alter0-ALTER TABLE public.accounts DROP CONSTRAINT unexpected_account_fk]",
+      "outcome": "passed"
+    },
+    {
+      "test": "tests.integration.test_account_foundation::test_unapproved_account_schema_drift_fails_readiness_and_recovers[CREATE UNIQUE INDEX unexpected_account_index ON public.accounts(issuer)-DROP INDEX public.unexpected_account_index]",
+      "outcome": "passed"
+    },
+    {
+      "test": "tests.integration.test_account_foundation::test_unapproved_account_schema_drift_fails_readiness_and_recovers[CREATE INDEX unexpected_account_index ON public.accounts(subject)-DROP INDEX public.unexpected_account_index]",
+      "outcome": "passed"
+    },
+    {
+      "test": "tests.integration.test_account_foundation::test_forward_only_allocation_guard_leaves_data_and_revision_unchanged",
+      "outcome": "passed"
+    },
+    {
+      "test": "tests.integration.test_account_foundation::test_savepoint_tests_do_not_leave_application_rows",
+      "outcome": "passed"
+    }
+  ],
+  "retained_allocations": [
+    {
+      "test_role": "application",
+      "database": "travel_concierge_test_690e544950074741b919c8476ec8ccc3",
+      "allocation_id": "6fb4f735564045bf8a35937084e5efd4",
+      "database_oid": 40970,
+      "owner": "tc_migration",
+      "host": "127.0.0.1",
+      "port": 5432,
+      "system_identifier": "7714354641624707115",
+      "purpose": "milestone-3e-accounts",
+      "tables": [
+        "trip_drafts",
+        "alembic_version",
+        "accounts"
+      ],
+      "account_rows": 8,
+      "trip_rows": 0,
+      "revision": "20261221_0002"
+    },
+    {
+      "test_role": "legacy",
+      "database": "travel_concierge_test_40f34f9cc2614fe1917dc6ab0b85197d",
+      "allocation_id": "e6046d433269453cbf19ca25610e09c7",
+      "database_oid": 40971,
+      "owner": "tc_migration",
+      "host": "127.0.0.1",
+      "port": 5432,
+      "system_identifier": "7714354641624707115",
+      "purpose": "milestone-3e-accounts",
+      "tables": [
+        "trip_drafts",
+        "alembic_version",
+        "accounts"
+      ],
+      "account_rows": 0,
+      "trip_rows": 1,
+      "revision": "20261221_0002"
+    },
+    {
+      "test_role": "constraints",
+      "database": "travel_concierge_test_b9d3deaabf7c4694868d0d646cb9007a",
+      "allocation_id": "8ebea6daa69d4192bfcdd3182e3b6e28",
+      "database_oid": 40972,
+      "owner": "tc_migration",
+      "host": "127.0.0.1",
+      "port": 5432,
+      "system_identifier": "7714354641624707115",
+      "purpose": "milestone-3e-accounts",
+      "tables": [
+        "alembic_version",
+        "trip_drafts",
+        "accounts"
+      ],
+      "account_rows": 0,
+      "trip_rows": 0,
+      "revision": "20261221_0002"
+    }
+  ],
+  "final_connections": 0,
+  "limitations": [
+    "Synthetic identities; no real provider/browser interoperability.",
+    "Independent backup of this evidence collection is pending."
+  ]
+}

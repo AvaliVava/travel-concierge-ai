@@ -1,0 +1,187 @@
+{
+  "existing_openapi_paths_identical": [
+    "/health/live",
+    "/health/ready",
+    "/api/v1/trips",
+    "/api/v1/trips/{trip_id}"
+  ],
+  "existing_schemas_identical": [
+    "ErrorBody",
+    "ErrorDetail",
+    "ErrorResponse",
+    "LivenessResponse",
+    "ReadinessResponse",
+    "TripDraftCreate",
+    "TripDraftResponse"
+  ],
+  "added_paths": [
+    "/api/v1/accounts",
+    "/api/v1/me"
+  ],
+  "wheel_source_payloads": [
+    {
+      "wheel_path": "travel_concierge_api/__init__.py",
+      "sha256": "0e923420a464d5ac951be45a03d17ae08bfae942b3e26a3e90cc0d7cf9baa788"
+    },
+    {
+      "wheel_path": "travel_concierge_api/lifespan.py",
+      "sha256": "c2f97a3196c5de918b14e33ac7d12a67354a3ca03918885c57c3e414ebf0d8df"
+    },
+    {
+      "wheel_path": "travel_concierge_api/main.py",
+      "sha256": "ee15d873ba82b26780bce641797611bf7c8fbc5487a9a6ece3d1c66e817d16af"
+    },
+    {
+      "wheel_path": "travel_concierge_api/api/__init__.py",
+      "sha256": "5a9b4dc2ab94481c7b1ad07a55c92ba08461bad25cff6cda5971878ac32effcd"
+    },
+    {
+      "wheel_path": "travel_concierge_api/api/dependencies.py",
+      "sha256": "78d1f5bdb44823ded5803a45009d07be61ee54542cca7897258cafbbc7fe853d"
+    },
+    {
+      "wheel_path": "travel_concierge_api/api/health.py",
+      "sha256": "4e0d69b91b87306a5d71b3f850356117d8af578accb82643d43d1acfb357ddfd"
+    },
+    {
+      "wheel_path": "travel_concierge_api/api/v1/__init__.py",
+      "sha256": "018c6c6c9c55d6113bea18f19fc6915aebb463c27fa793da5ea1ad695b2e2c57"
+    },
+    {
+      "wheel_path": "travel_concierge_api/api/v1/accounts.py",
+      "sha256": "4167d6b7b2ca8ac3c0a9f6876e072deb854e717f5ab8f0dd7ae66f121353c554"
+    },
+    {
+      "wheel_path": "travel_concierge_api/api/v1/trips.py",
+      "sha256": "6aa4838be106c6f06559bef6558fc0a7013813365f887c71c43fbb97c83cd3d8"
+    },
+    {
+      "wheel_path": "travel_concierge_api/middleware/__init__.py",
+      "sha256": "d54d0243d9995d9a343a36949e52cb3a30ac18ab980c9366d5805f3074df897f"
+    },
+    {
+      "wheel_path": "travel_concierge_api/middleware/errors.py",
+      "sha256": "fb32b82b4fcfe64e587b27bb368563e7d07add52942d93559408c1fa12a6ded3"
+    },
+    {
+      "wheel_path": "travel_concierge_api/middleware/request_context.py",
+      "sha256": "dbe18508a12321a934b73d474c5efba015fbf3d97216ee327dea0dd199a2e532"
+    },
+    {
+      "wheel_path": "travel_concierge_database/__init__.py",
+      "sha256": "757b7bbbbdc012f33475680bae41eeefff89088a4422b46b770ecfea767d3708"
+    },
+    {
+      "wheel_path": "travel_concierge_database/migration.py",
+      "sha256": "942121ac52352479f1cf85ba6a67e9bc0107e657addd9c295d3b57f465052614"
+    },
+    {
+      "wheel_path": "travel_concierge_database/readiness.py",
+      "sha256": "e87d127dc24f7e0d435ef48dfb537d88ad9a929c702e1e92fd5f7d8ca44385a8"
+    },
+    {
+      "wheel_path": "travel_concierge_database/session.py",
+      "sha256": "78014b7b033689955bd592d2ef523f7d5d27765eb4245df62304006390ddd83d"
+    },
+    {
+      "wheel_path": "travel_concierge_database/migrations/alembic.ini",
+      "sha256": "dbe15b2592e7f323729e13b42a53736491730c9ef9878e13af753d852648730b"
+    },
+    {
+      "wheel_path": "travel_concierge_database/migrations/env.py",
+      "sha256": "283185c7107dcc2510456b77e882e10f059e062667e700609a72f3ca32ec726e"
+    },
+    {
+      "wheel_path": "travel_concierge_database/migrations/script.py.mako",
+      "sha256": "eabaac92767e74616e4ef138969e021f77916ae56da0bc8dfe770414330c4102"
+    },
+    {
+      "wheel_path": "travel_concierge_database/migrations/versions/20261201_0001_trip_drafts.py",
+      "sha256": "fd633dd24c661bfaabb7637891af2751fbfa4c8821f3be547879afc84b29c914"
+    },
+    {
+      "wheel_path": "travel_concierge_database/migrations/versions/20261221_0002_accounts.py",
+      "sha256": "ecc0776a9b49461526a8b2b831fb41191cc5a3ffb9bf8cc794ecf98ee00a6f3f"
+    },
+    {
+      "wheel_path": "travel_concierge_database/models/__init__.py",
+      "sha256": "c988dfac711e311e64349c315e634a5b3e55b97f65ed0b323ebc5b71f22ab2c5"
+    },
+    {
+      "wheel_path": "travel_concierge_database/models/accounts.py",
+      "sha256": "5b4c7731123e60b7fdba267d34db2a67f3575a284842a9742822c726041a8d4f"
+    },
+    {
+      "wheel_path": "travel_concierge_database/models/trips.py",
+      "sha256": "dd9db81edce9d193e486f3028005ca58e83f7630909a05754bb7ef4fc036c17e"
+    },
+    {
+      "wheel_path": "travel_concierge_database/repositories/__init__.py",
+      "sha256": "68ec01f39483b1880fb4be2cd187febc874a85fedcfb8b064b2b480bd6c95875"
+    },
+    {
+      "wheel_path": "travel_concierge_database/repositories/accounts.py",
+      "sha256": "9b73038ce654637419b573a031b0215c03b451e163e09a4cf1a53f5e1f967521"
+    },
+    {
+      "wheel_path": "travel_concierge_database/repositories/trips.py",
+      "sha256": "1a21aa571e726d49b0652d2e5bfe95703cf3bfa4977a4a3969f7e8568c0d47c5"
+    },
+    {
+      "wheel_path": "travel_concierge_domain/__init__.py",
+      "sha256": "6e6ff616800d48c92d7385970903d2cdf66e561eac293b47d12b022af307ad27"
+    },
+    {
+      "wheel_path": "travel_concierge_domain/accounts.py",
+      "sha256": "3fc77a70af4df07fe69aaa8a666ae01afd47821c2f1bf90ad6d6e11c1d6a5578"
+    },
+    {
+      "wheel_path": "travel_concierge_domain/trips/__init__.py",
+      "sha256": "9d06edec85f73d451541b0582ebd45af1cae57e493dbdec7ffb2f116b72d9eb7"
+    },
+    {
+      "wheel_path": "travel_concierge_security/__init__.py",
+      "sha256": "ba1980dca015dc5640916eabbe89817f023379b3a06250b39ffb748fdd14a1c8"
+    },
+    {
+      "wheel_path": "travel_concierge_security/identity.py",
+      "sha256": "6fc50882e8672c995ecf9ab9fd197f9f1d7006d924dc23398ca0f40a0edd71b8"
+    },
+    {
+      "wheel_path": "travel_concierge_shared/__init__.py",
+      "sha256": "3717d1a6a59240bd4882eab243ffb9611c4fe7f36b0f5f978177d051dc655b5c"
+    },
+    {
+      "wheel_path": "travel_concierge_shared/config.py",
+      "sha256": "ca6a593fef05e5c4ded80782b929f90255adc8adbfbd9c75c4cd1ea23d412d19"
+    },
+    {
+      "wheel_path": "travel_concierge_shared/database_targets.py",
+      "sha256": "0f88dc8a59ef3a4d4645ef5e2f56637938b128e120d5f6dfb06e726e4d656d0e"
+    },
+    {
+      "wheel_path": "travel_concierge_shared/exceptions.py",
+      "sha256": "6fde28cf46e7bdcf417c0ba38e52ed2600648c1f6d00d2222e6e890fd175bfce"
+    },
+    {
+      "wheel_path": "travel_concierge_shared/schemas/__init__.py",
+      "sha256": "ad996702e5508a492973b19f4aa8105a19f76bc2d6469fa54cd4a3a711e41ba4"
+    },
+    {
+      "wheel_path": "travel_concierge_shared/schemas/accounts.py",
+      "sha256": "3ab9d57354f5a1f3ae06e8ed0df984d6c3e806d54ba83ddd0c3f27f7f07ece9d"
+    },
+    {
+      "wheel_path": "travel_concierge_shared/schemas/errors.py",
+      "sha256": "af42bd4ebea130e7ed77330343e87e45ee9989d2950df4dd15a5eeb8339d3323"
+    },
+    {
+      "wheel_path": "travel_concierge_shared/schemas/health.py",
+      "sha256": "d708ed107a159e24f41470e7ef53b0e5ba09e429e0b66272a2f0b08a2b6de3f1"
+    },
+    {
+      "wheel_path": "travel_concierge_shared/schemas/trips.py",
+      "sha256": "941d07b3f8ebea06185ff3e1860fd1c7865294a280551ecfd89d4b5723fae2ad"
+    }
+  ]
+}

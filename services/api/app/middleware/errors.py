@@ -6,6 +6,7 @@ from starlette.exceptions import HTTPException
 from sqlalchemy.exc import DBAPIError, InterfaceError, OperationalError, SQLAlchemyError, TimeoutError
 
 from travel_concierge_shared.schemas.errors import ErrorBody, ErrorDetail, ErrorResponse
+from travel_concierge_domain.accounts import AccountDisabled, AccountRequired
 
 SAFE_LOCATIONS = {"body", "query", "path", "header", "cookie", "label", "trip_id"}
 SAFE_REASONS = {
@@ -63,3 +64,9 @@ async def database_error_handler(request: Request, exc: SQLAlchemyError) -> JSON
     ):
         return error_response(request, 503, "database_unavailable", "Database unavailable; write outcome may be unknown. Do not automatically retry.")
     return error_response(request, 500, "internal_error", "Internal server error.")
+
+
+async def account_error_handler(request: Request, exc: AccountRequired | AccountDisabled) -> JSONResponse:
+    if isinstance(exc, AccountRequired):
+        return error_response(request, 403, "account_required", "Account bootstrap required.")
+    return error_response(request, 403, "permission_denied", "Permission denied.")

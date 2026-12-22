@@ -1,0 +1,336 @@
+{
+  "created_utc": "2026-12-21T18:06:13.687200+00:00",
+  "source_revision": "db62f333a393c3832c1161cf5cf3ce21e08da6e5",
+  "uncommitted_source_snapshot": "source-preservation.json",
+  "scope": "All 41 payload/administration records except MANIFEST.json and CHECKSUMS.sha256; independent backup pending.",
+  "entries": [
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/.gitattributes",
+      "retained_path": ".gitattributes",
+      "size": 97,
+      "sha256": "47e27739a36a2dc4d3c3f821a898b3f7be47425863c9063fa3bb65a113076321",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/contract-and-wheel-source.json",
+      "retained_path": "contract-and-wheel-source.json",
+      "size": 7238,
+      "sha256": "2bdf6e5f8b19ebea0f4c4952a9329da53593f5f898c2580052ca606b08573396",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/database-preservation-final.json",
+      "retained_path": "database-preservation-final.json",
+      "size": 4777,
+      "sha256": "3fe364c72029e6888e9f5f51d18c5444c5ef009f4aaed1f2bb34e49d44703b99",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/database-preservation.json",
+      "retained_path": "database-preservation.json",
+      "size": 8048,
+      "sha256": "b081a34a090c40f097db535b50a70221550ff22a6336f4fe35002203227eb3a6",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/editable-package.txt",
+      "retained_path": "editable-package.txt",
+      "size": 328,
+      "sha256": "65feddecd4fa41093ef4ce83ec46e1d15dd424c99a0e3447f7f9d487a2918324",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/final-preconnect-smoke.json",
+      "retained_path": "final-preconnect-smoke.json",
+      "size": 749,
+      "sha256": "90c3d1598a36a75fb0e143e0dac5c78be336aecb9687b32ca58eb5bfc10bf2b9",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/final-static-checks.json",
+      "retained_path": "final-static-checks.json",
+      "size": 1124,
+      "sha256": "5c5b7efdb9676e1968615a11bdaa2fb53c8f1ef2c02402b82cccd355aef6cd04",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/mutation-diagnostics.json",
+      "retained_path": "mutation-diagnostics.json",
+      "size": 1279,
+      "sha256": "a96aa1004cc4508f02377318d737a781ac77278f238fbda932227645aca785e1",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/mutations.json",
+      "retained_path": "mutations.json",
+      "size": 6623,
+      "sha256": "098dc34e8c2249047c2078283ca89ab42636276a16ae466ba7f56bac38589e93",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/offline-final-01.json",
+      "retained_path": "offline-final-01.json",
+      "size": 647,
+      "sha256": "7b570d22245db9eff2a424f05748a5cb8c7f557698ba89082252327fd052bf52",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/offline-final-01.txt",
+      "retained_path": "offline-final-01.txt",
+      "size": 1111,
+      "sha256": "8e4336707e4c55ca0bb566c3c019a388953ff0f5fbf989f1ee90be907dd842f7",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/offline-final-02.json",
+      "retained_path": "offline-final-02.json",
+      "size": 739,
+      "sha256": "95f5663448f111857f243c339722be7fad754eb3059a6543426430bfecd00566",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/offline-final-02.txt",
+      "retained_path": "offline-final-02.txt",
+      "size": 1111,
+      "sha256": "de3a357e35b2efc55d866481f9130aba64000c233c8644b64916cd9b1dd369c4",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/offline-final-03.json",
+      "retained_path": "offline-final-03.json",
+      "size": 668,
+      "sha256": "36cb550673be77a7845aff9a4c7936a767f941d5d081ef7fed11a370c52a3cbb",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/offline-final-03.txt",
+      "retained_path": "offline-final-03.txt",
+      "size": 1111,
+      "sha256": "8cbf87993eb13695593b09ad7fdbdf87bd0c37ca81aaa0c904350e6fff1bada1",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/offline-final-04.json",
+      "retained_path": "offline-final-04.json",
+      "size": 648,
+      "sha256": "1c46caed40b2572f8ba8b94973481e54687d8afceed5158fad414346f3a556ed",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/offline-final-04.txt",
+      "retained_path": "offline-final-04.txt",
+      "size": 1111,
+      "sha256": "a018767c7b9f854ec3e7b00a23e30ef0746303a74243c79bcfb28a201f91b273",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/offline-first-run.json",
+      "retained_path": "offline-first-run.json",
+      "size": 988,
+      "sha256": "fb60396938b5329e68e9e45277f37b38249ee5b671dd0f3ffe72fdcc3121c9d4",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/packaging-final.json",
+      "retained_path": "packaging-final.json",
+      "size": 1323,
+      "sha256": "11c35cc7c458329d153d9f047525c149a53d2534358647a354686d3f5a60e4da",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/packaging.json",
+      "retained_path": "packaging.json",
+      "size": 1932,
+      "sha256": "ec55037a67aaf6e05e0d8003be275337434838db7b8185b4915fccb07e794c9d",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/preflight.json",
+      "retained_path": "preflight.json",
+      "size": 36610,
+      "sha256": "cac211839948ca726fd3adb93eee1f4380c8d40246f73fa42d685b3f4198d944",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/PRESERVATION_PLAN.md",
+      "retained_path": "PRESERVATION_PLAN.md",
+      "size": 1522,
+      "sha256": "ff4d50098f0ab417f697d78113ff2a151d2b8120e699bb9a52aefb180e8eab1f",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/protected-environments.json",
+      "retained_path": "protected-environments.json",
+      "size": 1261,
+      "sha256": "51b4e89a6e40152ea85050e9aaf65e2ea4df18e2085c6076cc194941931dea15",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/run-01/allocations.json",
+      "retained_path": "run-01/allocations.json",
+      "size": 1361,
+      "sha256": "cb112e3a0a7be5ba7845a85b2ea5b3464a135fa81d98c260978b0eba4e4a9a75",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/run-01/application-proof.json",
+      "retained_path": "run-01/application-proof.json",
+      "size": 327,
+      "sha256": "e8248568bf75dbcf3f19c8eae4ce323130ab4d829967592318630f26a812fc8c",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/run-01/cluster-preflight.json",
+      "retained_path": "run-01/cluster-preflight.json",
+      "size": 954,
+      "sha256": "a7dbe8b57c38b8d57cbe02e49fe605d6c1d09058420b0bd51e9355d0534a15e4",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/run-01/pytest-output.txt",
+      "retained_path": "run-01/pytest-output.txt",
+      "size": 636,
+      "sha256": "cf1f57721010134edf265b3c114a9770746931f08a7d0b169d322042130246e6",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/run-01/results.json",
+      "retained_path": "run-01/results.json",
+      "size": 7222,
+      "sha256": "a55fb28b64a68a79ce9dd8cd038c0fce98866ac9e36a13c7b3afffb9d0120b0c",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/run-02/allocations.json",
+      "retained_path": "run-02/allocations.json",
+      "size": 1361,
+      "sha256": "a515087c740f4ca53b8c64564fd51b1cc4d2b851b5c8571182fb1d215cba88db",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/run-02/application-proof.json",
+      "retained_path": "run-02/application-proof.json",
+      "size": 327,
+      "sha256": "35e03075cfe8d58fc8c691e8b724b108ab7b309b97da7bc564103e74e9896495",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/run-02/cluster-preflight.json",
+      "retained_path": "run-02/cluster-preflight.json",
+      "size": 954,
+      "sha256": "a7dbe8b57c38b8d57cbe02e49fe605d6c1d09058420b0bd51e9355d0534a15e4",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/run-02/pytest-output.txt",
+      "retained_path": "run-02/pytest-output.txt",
+      "size": 664,
+      "sha256": "c20a4bd82b0555f51d689bbd3f950e90aedd9abd6eb6061187c1dbfd8bb2802d",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/run-02/results.json",
+      "retained_path": "run-02/results.json",
+      "size": 7868,
+      "sha256": "55a4ddafd1d9b6496536f428e76ca8baf3c6fd79de7e55a73af039c11cf03c47",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/run-03/allocations.json",
+      "retained_path": "run-03/allocations.json",
+      "size": 1361,
+      "sha256": "eae48d84542370dcd689e5443a6a92acd1779ec613df182b752af4c2fc3576c5",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/run-03/application-proof.json",
+      "retained_path": "run-03/application-proof.json",
+      "size": 327,
+      "sha256": "2030d6b993ceca1f9eca047f309c573a674b7680e5f71d2b6e81fc7aedd4b67e",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/run-03/cluster-preflight.json",
+      "retained_path": "run-03/cluster-preflight.json",
+      "size": 954,
+      "sha256": "a7dbe8b57c38b8d57cbe02e49fe605d6c1d09058420b0bd51e9355d0534a15e4",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/run-03/pytest-output.txt",
+      "retained_path": "run-03/pytest-output.txt",
+      "size": 664,
+      "sha256": "ab0e93e195bf246ff13c731ca8f945b1b0fdf409615cedd5dbada9d8424a3374",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/run-03/results.json",
+      "retained_path": "run-03/results.json",
+      "size": 7868,
+      "sha256": "b307847927a9caca6b7088f9e37a3fe9d300ed77bb0649d69fb913e04fcbab4f",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/source-preservation.json",
+      "retained_path": "source-preservation.json",
+      "size": 36964,
+      "sha256": "5505a5fdb292552982195e047e4ae112d67905f504788ff7436149252455a77a",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/wheel-health.txt",
+      "retained_path": "wheel-health.txt",
+      "size": 184,
+      "sha256": "0755a6e36f0acaa98e44c198ae7f51a3e6d60c0e006ceb7c505f20dc9e9b4d8d",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    },
+    {
+      "source_path": "docs/engineering-log/evidence/milestone-3e-account-foundation-20261221/wheel-package.txt",
+      "retained_path": "wheel-package.txt",
+      "size": 391,
+      "sha256": "dd0f437a651873249319afea0337518f8d33d7d73bb2c99f836122d9cf2c9c6a",
+      "category": "implementation-verification-or-preservation-record",
+      "provenance": "Current account-foundation implementation verification, not an independent audit or recovered historical execution record."
+    }
+  ]
+}

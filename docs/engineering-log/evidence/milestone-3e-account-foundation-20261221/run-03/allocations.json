@@ -1,0 +1,35 @@
+[
+  {
+    "test_role": "application",
+    "allocation_id": "6d686a28b58341e881d7b926ec8910d2",
+    "allocation_record": "tmp\\milestone-3e-accounts\\run-03\\application\\allocation.json",
+    "database": "travel_concierge_test_652fc429c9db41e48e74c71505898e4b",
+    "database_oid": 32994,
+    "empty_database_verified": true,
+    "owner": "tc_migration",
+    "purpose": "milestone-3e-accounts",
+    "system_identifier": "7714354641624707115"
+  },
+  {
+    "test_role": "legacy",
+    "allocation_id": "be3dd9a706f54f36816079cc4ae50787",
+    "allocation_record": "tmp\\milestone-3e-accounts\\run-03\\legacy\\allocation.json",
+    "database": "travel_concierge_test_67e7071913864d5796cd71f40188c011",
+    "database_oid": 32995,
+    "empty_database_verified": true,
+    "owner": "tc_migration",
+    "purpose": "milestone-3e-accounts",
+    "system_identifier": "7714354641624707115"
+  },
+  {
+    "test_role": "constraints",
+    "allocation_id": "0c2a067905464753befd93eb413bd084",
+    "allocation_record": "tmp\\milestone-3e-accounts\\run-03\\constraints\\allocation.json",
+    "database": "travel_concierge_test_0d4f1cade2594d2fb339d3c89177c051",
+    "database_oid": 32996,
+    "empty_database_verified": true,
+    "owner": "tc_migration",
+    "purpose": "milestone-3e-accounts",
+    "system_identifier": "7714354641624707115"
+  }
+]

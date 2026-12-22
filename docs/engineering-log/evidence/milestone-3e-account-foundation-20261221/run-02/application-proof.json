@@ -1,0 +1,16 @@
+{
+  "independent_commit": {
+    "id": "cafe105d-27af-4465-b06f-b34635cd90a3",
+    "independent_engine": true,
+    "recreated_application": true
+  },
+  "race": {
+    "requests": 4,
+    "creators": 1,
+    "bindings": 1
+  },
+  "rollback": {
+    "failed_row_absent_independently": true,
+    "next_request": 201
+  }
+}

@@ -18,6 +18,19 @@ or separately gated. All 17 OPEN identifiers are preserved.
 
 ## Current status
 
+As of 2026-12-21, local authentication route integration is merged and the first
+Milestone 3E **backend account-foundation** slice is implemented and locally
+verified, awaiting independent review. It adds explicit bearer-authorized account
+bootstrap/read and a forward-only accounts migration on new disposable targets.
+See the [current continuity record](docs/development/CODEX_PROJECT_CONTINUITY.md),
+[account contract](docs/development/ACCOUNT_FOUNDATION.md) and
+[execution baseline](docs/engineering-log/MILESTONE_3E_ACCOUNT_FOUNDATION_BASELINE.md).
+Trip routes remain anonymous synthetic demonstrations; ownership, account UI/API
+forwarding, real Keycloak/browser acceptance and production deployment are not
+implemented by this slice. No retained database was advanced.
+
+### Earlier checkpoint summaries (historical through 3D.1)
+
 Checkpoint 2B was independently reviewed and accepted for progression; its
 evidence remains in the [2B baseline](docs/engineering-log/MILESTONE_2B_BASELINE.md).
 Checkpoint 2C's local PostgreSQL environment is accepted for progression; its

@@ -33,6 +33,7 @@ PACKAGES = ROOTS | {
 MIGRATION_ASSETS = {
     "travel_concierge_database/migrations/" + name for name in (
         "alembic.ini", "env.py", "script.py.mako", "versions/20261201_0001_trip_drafts.py",
+        "versions/20261221_0002_accounts.py",
     )
 }
 
@@ -130,10 +131,10 @@ def main() -> None:
         relative = name.split("/", 1)[1]
         assert files("travel_concierge_database").joinpath(relative).is_file()
     from travel_concierge_database.migration import run_migration
-    assert run_migration("heads") == "20261201_0001"
+    assert run_migration("heads") == "20261221_0002"
     assert "CREATE TABLE public.trip_drafts" in run_migration("sql")
     report["installed_migration_assets"] = len(MIGRATION_ASSETS)
-    report["migration_head"] = "20261201_0001"
+    report["migration_head"] = "20261221_0002"
     if args.require_wheel_install:
         report["wheel_install_locations_verified"] = True
 

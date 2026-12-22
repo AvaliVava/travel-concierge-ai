@@ -70,3 +70,25 @@ def settings(dsn_factory):
 @pytest.fixture
 def resources():
     return DatabaseResources(engine=Mock(), session_factory=Mock())
+
+
+@pytest.fixture(scope="session")
+def account_identity():
+    """Ephemeral signing key; no private key/token is written to evidence."""
+    import time
+    from types import SimpleNamespace
+    from cryptography.hazmat.primitives.asymmetric import rsa
+    import jwt
+    from travel_concierge_security.identity import AccessTokenVerifier, StaticVerificationKeys, TokenProfile
+    key = rsa.generate_private_key(public_exponent=65537, key_size=2048)
+    issuer = "https://accounts.example.invalid/realms/synthetic"
+    def verifier(trusted_issuer=issuer):
+        return AccessTokenVerifier(TokenProfile(trusted_issuer, "synthetic-api", "synthetic-client"),
+                                   StaticVerificationKeys({"account-key": key.public_key()}))
+    def token(subject="synthetic-account", scopes="account:bootstrap account:read", *, iss=issuer, **changes):
+        now = int(time.time())
+        claims = dict(iss=iss, sub=subject, aud="synthetic-api", azp="synthetic-client",
+                      typ="Bearer", iat=now - 1, exp=now + 180, scope=scopes)
+        claims.update(changes)
+        return jwt.encode(claims, key, algorithm="RS256", headers={"kid": "account-key"})
+    return SimpleNamespace(issuer=issuer, verifier=verifier, token=token)

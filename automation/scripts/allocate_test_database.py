@@ -1,4 +1,7 @@
-"""Explicit 2D allocation only. Never deletes a database or changes existing roles.
+"""Explicit purpose-bound allocation; legacy 2D or account-foundation targets only.
+
+Never deletes a database or changes existing roles. Historical purpose is the
+default; account targets require the explicit milestone-3e-accounts selection.
 
 The local allocator creates its own empty database. The existing bootstrap role
 performs a bounded ownership handoff because CREATEDB does not grant SET ROLE.
@@ -16,13 +19,14 @@ import local_postgres as local
 from travel_concierge_database.migration import Allocation
 
 
-def allocate(directory: Path) -> dict:
+def allocate(directory: Path, *, purpose: str = "checkpoint-2d") -> dict:
+    local.require(purpose in {"checkpoint-2d", "milestone-3e-accounts"}, "unsupported_allocation_purpose")
     directory = directory.resolve()
     local.require(directory.is_relative_to(local.ROOT / "tmp"), "allocation_must_be_in_ignored_tmp")
     local.ignored(directory / "allocation.json")
     local.require(not directory.exists(), "allocation_directory_already_exists")
     config = local.load_config()
-    baseline = local.verify(config)
+    baseline = local.verify_existing(config) if purpose == "milestone-3e-accounts" else local.verify(config)
     database = "travel_concierge_test_" + uuid.uuid4().hex
     allocation_id = uuid.uuid4().hex
     directory.mkdir(parents=True)
@@ -31,7 +35,7 @@ def allocate(directory: Path) -> dict:
     intent = directory / "allocation-intent.json"
     intent.write_text(json.dumps({"database": database, "allocation_id": allocation_id,
                                   "cluster_allocation": config.allocation,
-                                  "system_identifier": baseline["system_identifier"]}, indent=2), encoding="utf-8")
+                                  "system_identifier": baseline["system_identifier"], "purpose": purpose}, indent=2), encoding="utf-8")
     local.secure_acl(intent)
     with local.connect(config.targets["allocator"]) as connection:
         local.require(connection.execute("SELECT oid FROM pg_database WHERE datname = %s", (database,)).fetchone() is None,
@@ -43,7 +47,7 @@ def allocate(directory: Path) -> dict:
         ).fetchone()
         local.require(identity[1] == "tc_test_allocator", "new_database_owner_mismatch")
     allocation = Allocation(database, allocation_id, identity[0], "tc_migration", "127.0.0.1",
-                            config.port, baseline["system_identifier"])
+                            config.port, baseline["system_identifier"], purpose=purpose)
     bootstrap = config.targets["api"].set(username="tc_local_admin", password=config.passwords["bootstrap"], database="postgres")
     with local.connect(bootstrap) as connection:
         current = connection.execute(
@@ -76,6 +80,7 @@ def allocate(directory: Path) -> dict:
                            + "\nTEST_DATABASE_URL=" + api_url + "\n", encoding="utf-8")
     local.secure_acl(environment)
     return {"database": database, "database_oid": allocation.database_oid, "owner": allocation.owner,
+            "purpose": purpose,
             "allocation_id": allocation_id, "system_identifier": allocation.system_identifier,
             "allocation_record": str(record.relative_to(local.ROOT)), "empty_database_verified": True}
 
@@ -83,9 +88,10 @@ def allocate(directory: Path) -> dict:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--directory", type=Path, required=True)
+    parser.add_argument("--purpose", choices=["checkpoint-2d", "milestone-3e-accounts"], default="checkpoint-2d")
     args = parser.parse_args()
     try:
-        print(json.dumps(allocate(args.directory), sort_keys=True))
+        print(json.dumps(allocate(args.directory, purpose=args.purpose), sort_keys=True))
         return 0
     except Exception:
         print("Disposable allocation failed. Inspect the recorded intent privately; no cleanup or retry was attempted.")

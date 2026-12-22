@@ -1,0 +1,11 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+_ test_account_readiness_rejects_unapproved_relations_and_indexes[foreign_key] _
+..\..\..\tests\unit\test_accounts.py:135: in test_account_readiness_rejects_unapproved_relations_and_indexes
+    assert readiness.account_schema_matches(connection) is False
+E   AssertionError: assert True is False
+E    +  where True = <function account_schema_matches at 0x00000231D4FCE980>(<Mock id='2413143578640'>)
+E    +    where <function account_schema_matches at 0x00000231D4FCE980> = <module 'travel_concierge_database.readiness' from 'C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\qualification-20261222\\mutations\\r1-foreign-key-removed\\module.py'>.account_schema_matches
+=========================== short test summary info ===========================
+FAILED ..\..\..\tests\unit\test_accounts.py::test_account_readiness_rejects_unapproved_relations_and_indexes[foreign_key]
+1 failed, 36 deselected in 0.15s

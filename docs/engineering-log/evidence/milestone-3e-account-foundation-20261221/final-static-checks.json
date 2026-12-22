@@ -1,0 +1,41 @@
+{
+  "commands": [
+    {
+      "command": [
+        "powershell",
+        "-NoProfile",
+        "-File",
+        "automation/validation/Test-RepositoryFoundation.ps1"
+      ],
+      "exit_code": 0,
+      "stdout": "Checked blueprint directories: 143\nChecked required documents: 9; local Markdown links: 859\nChecked ignore protections: 25; environment example: empty placeholders\nCredential pattern scan: 311 Git-visible files; 6 pattern groups (limited coverage)\nPASS: static repository foundation checks. Application tests and external integrations were not run.\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--cached",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "limited_credential_scan": "passed; limited evidence only",
+  "new_source_whitespace_and_ast": "passed",
+  "evidence_git_clean_filter_preserves_bytes": true,
+  "index_empty": true,
+  "conflicts": 0
+}

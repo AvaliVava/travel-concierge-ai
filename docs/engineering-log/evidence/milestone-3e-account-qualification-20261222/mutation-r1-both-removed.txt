@@ -1,0 +1,60 @@
+FFFFFFFF                                                                 [100%]
+================================== FAILURES ===================================
+_ test_account_readiness_rejects_unapproved_relations_and_indexes[foreign_key] _
+..\..\..\tests\unit\test_accounts.py:135: in test_account_readiness_rejects_unapproved_relations_and_indexes
+    assert readiness.account_schema_matches(connection) is False
+E   AssertionError: assert True is False
+E    +  where True = <function account_schema_matches at 0x00000150BE4BE980>(<Mock id='1446398296464'>)
+E    +    where <function account_schema_matches at 0x00000150BE4BE980> = <module 'travel_concierge_database.readiness' from 'C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\qualification-20261222\\mutations\\r1-both-removed\\module.py'>.account_schema_matches
+_ test_account_readiness_rejects_unapproved_relations_and_indexes[standalone_unique] _
+..\..\..\tests\unit\test_accounts.py:135: in test_account_readiness_rejects_unapproved_relations_and_indexes
+    assert readiness.account_schema_matches(connection) is False
+E   AssertionError: assert True is False
+E    +  where True = <function account_schema_matches at 0x00000150BE4BE980>(<Mock id='1446398358864'>)
+E    +    where <function account_schema_matches at 0x00000150BE4BE980> = <module 'travel_concierge_database.readiness' from 'C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\qualification-20261222\\mutations\\r1-both-removed\\module.py'>.account_schema_matches
+_ test_account_readiness_rejects_unapproved_relations_and_indexes[standalone_nonunique] _
+..\..\..\tests\unit\test_accounts.py:135: in test_account_readiness_rejects_unapproved_relations_and_indexes
+    assert readiness.account_schema_matches(connection) is False
+E   AssertionError: assert True is False
+E    +  where True = <function account_schema_matches at 0x00000150BE4BE980>(<Mock id='1446398325072'>)
+E    +    where <function account_schema_matches at 0x00000150BE4BE980> = <module 'travel_concierge_database.readiness' from 'C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\qualification-20261222\\mutations\\r1-both-removed\\module.py'>.account_schema_matches
+_ test_account_readiness_rejects_unapproved_relations_and_indexes[missing_backing_index] _
+..\..\..\tests\unit\test_accounts.py:135: in test_account_readiness_rejects_unapproved_relations_and_indexes
+    assert readiness.account_schema_matches(connection) is False
+E   AssertionError: assert True is False
+E    +  where True = <function account_schema_matches at 0x00000150BE4BE980>(<Mock id='1446397886096'>)
+E    +    where <function account_schema_matches at 0x00000150BE4BE980> = <module 'travel_concierge_database.readiness' from 'C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\qualification-20261222\\mutations\\r1-both-removed\\module.py'>.account_schema_matches
+_ test_account_readiness_rejects_unapproved_relations_and_indexes[wrong_index_columns] _
+..\..\..\tests\unit\test_accounts.py:135: in test_account_readiness_rejects_unapproved_relations_and_indexes
+    assert readiness.account_schema_matches(connection) is False
+E   AssertionError: assert True is False
+E    +  where True = <function account_schema_matches at 0x00000150BE4BE980>(<Mock id='1446395057552'>)
+E    +    where <function account_schema_matches at 0x00000150BE4BE980> = <module 'travel_concierge_database.readiness' from 'C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\qualification-20261222\\mutations\\r1-both-removed\\module.py'>.account_schema_matches
+_ test_account_readiness_rejects_unapproved_relations_and_indexes[wrong_index_name] _
+..\..\..\tests\unit\test_accounts.py:135: in test_account_readiness_rejects_unapproved_relations_and_indexes
+    assert readiness.account_schema_matches(connection) is False
+E   AssertionError: assert True is False
+E    +  where True = <function account_schema_matches at 0x00000150BE4BE980>(<Mock id='1446398314512'>)
+E    +    where <function account_schema_matches at 0x00000150BE4BE980> = <module 'travel_concierge_database.readiness' from 'C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\qualification-20261222\\mutations\\r1-both-removed\\module.py'>.account_schema_matches
+_ test_account_readiness_rejects_unapproved_relations_and_indexes[nonunique_backing] _
+..\..\..\tests\unit\test_accounts.py:135: in test_account_readiness_rejects_unapproved_relations_and_indexes
+    assert readiness.account_schema_matches(connection) is False
+E   AssertionError: assert True is False
+E    +  where True = <function account_schema_matches at 0x00000150BE4BE980>(<Mock id='1446395110416'>)
+E    +    where <function account_schema_matches at 0x00000150BE4BE980> = <module 'travel_concierge_database.readiness' from 'C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\qualification-20261222\\mutations\\r1-both-removed\\module.py'>.account_schema_matches
+_ test_account_readiness_rejects_unapproved_relations_and_indexes[unbound_index] _
+..\..\..\tests\unit\test_accounts.py:135: in test_account_readiness_rejects_unapproved_relations_and_indexes
+    assert readiness.account_schema_matches(connection) is False
+E   AssertionError: assert True is False
+E    +  where True = <function account_schema_matches at 0x00000150BE4BE980>(<Mock id='1446398439760'>)
+E    +    where <function account_schema_matches at 0x00000150BE4BE980> = <module 'travel_concierge_database.readiness' from 'C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\qualification-20261222\\mutations\\r1-both-removed\\module.py'>.account_schema_matches
+=========================== short test summary info ===========================
+FAILED ..\..\..\tests\unit\test_accounts.py::test_account_readiness_rejects_unapproved_relations_and_indexes[foreign_key]
+FAILED ..\..\..\tests\unit\test_accounts.py::test_account_readiness_rejects_unapproved_relations_and_indexes[standalone_unique]
+FAILED ..\..\..\tests\unit\test_accounts.py::test_account_readiness_rejects_unapproved_relations_and_indexes[standalone_nonunique]
+FAILED ..\..\..\tests\unit\test_accounts.py::test_account_readiness_rejects_unapproved_relations_and_indexes[missing_backing_index]
+FAILED ..\..\..\tests\unit\test_accounts.py::test_account_readiness_rejects_unapproved_relations_and_indexes[wrong_index_columns]
+FAILED ..\..\..\tests\unit\test_accounts.py::test_account_readiness_rejects_unapproved_relations_and_indexes[wrong_index_name]
+FAILED ..\..\..\tests\unit\test_accounts.py::test_account_readiness_rejects_unapproved_relations_and_indexes[nonunique_backing]
+FAILED ..\..\..\tests\unit\test_accounts.py::test_account_readiness_rejects_unapproved_relations_and_indexes[unbound_index]
+8 failed, 29 deselected in 0.27s

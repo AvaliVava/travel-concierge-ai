@@ -493,6 +493,7 @@ def test_verifier_construction_and_production_routes_remain_unconfigured_by_defa
     assert app.state.dependencies.access_token_verifier is None
     assert set(app.openapi()["paths"]) == {
         "/health/live", "/health/ready", "/api/v1/trips", "/api/v1/trips/{trip_id}",
+        "/api/v1/accounts", "/api/v1/me",
     }
     assert "securitySchemes" not in app.openapi().get("components", {})
 

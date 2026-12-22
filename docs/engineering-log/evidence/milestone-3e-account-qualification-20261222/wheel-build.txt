@@ -1,0 +1,183 @@
+Building wheel...
+running bdist_wheel
+running build
+running build_py
+creating build\lib\travel_concierge_api
+copying services\api\app\lifespan.py -> build\lib\travel_concierge_api
+copying services\api\app\main.py -> build\lib\travel_concierge_api
+copying services\api\app\__init__.py -> build\lib\travel_concierge_api
+creating build\lib\travel_concierge_api\api
+copying services\api\app\api\dependencies.py -> build\lib\travel_concierge_api\api
+copying services\api\app\api\health.py -> build\lib\travel_concierge_api\api
+copying services\api\app\api\__init__.py -> build\lib\travel_concierge_api\api
+creating build\lib\travel_concierge_api\api\v1
+copying services\api\app\api\v1\accounts.py -> build\lib\travel_concierge_api\api\v1
+copying services\api\app\api\v1\trips.py -> build\lib\travel_concierge_api\api\v1
+copying services\api\app\api\v1\__init__.py -> build\lib\travel_concierge_api\api\v1
+creating build\lib\travel_concierge_api\middleware
+copying services\api\app\middleware\errors.py -> build\lib\travel_concierge_api\middleware
+copying services\api\app\middleware\request_context.py -> build\lib\travel_concierge_api\middleware
+copying services\api\app\middleware\__init__.py -> build\lib\travel_concierge_api\middleware
+creating build\lib\travel_concierge_database
+copying database\migration.py -> build\lib\travel_concierge_database
+copying database\readiness.py -> build\lib\travel_concierge_database
+copying database\session.py -> build\lib\travel_concierge_database
+copying database\__init__.py -> build\lib\travel_concierge_database
+creating build\lib\travel_concierge_database\models
+copying database\models\accounts.py -> build\lib\travel_concierge_database\models
+copying database\models\trips.py -> build\lib\travel_concierge_database\models
+copying database\models\__init__.py -> build\lib\travel_concierge_database\models
+creating build\lib\travel_concierge_database\repositories
+copying database\repositories\accounts.py -> build\lib\travel_concierge_database\repositories
+copying database\repositories\trips.py -> build\lib\travel_concierge_database\repositories
+copying database\repositories\__init__.py -> build\lib\travel_concierge_database\repositories
+creating build\lib\travel_concierge_domain
+copying packages\domain\accounts.py -> build\lib\travel_concierge_domain
+copying packages\domain\__init__.py -> build\lib\travel_concierge_domain
+creating build\lib\travel_concierge_domain\trips
+copying packages\domain\trips\__init__.py -> build\lib\travel_concierge_domain\trips
+creating build\lib\travel_concierge_shared
+copying packages\shared\config.py -> build\lib\travel_concierge_shared
+copying packages\shared\database_targets.py -> build\lib\travel_concierge_shared
+copying packages\shared\exceptions.py -> build\lib\travel_concierge_shared
+copying packages\shared\__init__.py -> build\lib\travel_concierge_shared
+creating build\lib\travel_concierge_shared\schemas
+copying packages\shared\schemas\accounts.py -> build\lib\travel_concierge_shared\schemas
+copying packages\shared\schemas\errors.py -> build\lib\travel_concierge_shared\schemas
+copying packages\shared\schemas\health.py -> build\lib\travel_concierge_shared\schemas
+copying packages\shared\schemas\trips.py -> build\lib\travel_concierge_shared\schemas
+copying packages\shared\schemas\__init__.py -> build\lib\travel_concierge_shared\schemas
+creating build\lib\travel_concierge_security
+copying packages\security\identity.py -> build\lib\travel_concierge_security
+copying packages\security\__init__.py -> build\lib\travel_concierge_security
+creating build\lib\travel_concierge_database\migrations
+copying database\migrations\alembic.ini -> build\lib\travel_concierge_database\migrations
+copying database\migrations\script.py.mako -> build\lib\travel_concierge_database\migrations
+copying database\migrations\env.py -> build\lib\travel_concierge_database\migrations
+creating build\lib\travel_concierge_database\migrations\versions
+copying database\migrations\versions\20261201_0001_trip_drafts.py -> build\lib\travel_concierge_database\migrations\versions
+copying database\migrations\versions\20261221_0002_accounts.py -> build\lib\travel_concierge_database\migrations\versions
+warning: build_py: byte-compiling is disabled, skipping.
+
+installing to build\bdist.win-amd64\wheel
+running install
+running install_lib
+creating build\bdist.win-amd64\wheel
+creating build\bdist.win-amd64\wheel\travel_concierge_api
+creating build\bdist.win-amd64\wheel\travel_concierge_api\api
+copying build\lib\travel_concierge_api\api\dependencies.py -> build\bdist.win-amd64\wheel\.\travel_concierge_api\api
+copying build\lib\travel_concierge_api\api\health.py -> build\bdist.win-amd64\wheel\.\travel_concierge_api\api
+creating build\bdist.win-amd64\wheel\travel_concierge_api\api\v1
+copying build\lib\travel_concierge_api\api\v1\accounts.py -> build\bdist.win-amd64\wheel\.\travel_concierge_api\api\v1
+copying build\lib\travel_concierge_api\api\v1\trips.py -> build\bdist.win-amd64\wheel\.\travel_concierge_api\api\v1
+copying build\lib\travel_concierge_api\api\v1\__init__.py -> build\bdist.win-amd64\wheel\.\travel_concierge_api\api\v1
+copying build\lib\travel_concierge_api\api\__init__.py -> build\bdist.win-amd64\wheel\.\travel_concierge_api\api
+copying build\lib\travel_concierge_api\lifespan.py -> build\bdist.win-amd64\wheel\.\travel_concierge_api
+copying build\lib\travel_concierge_api\main.py -> build\bdist.win-amd64\wheel\.\travel_concierge_api
+creating build\bdist.win-amd64\wheel\travel_concierge_api\middleware
+copying build\lib\travel_concierge_api\middleware\errors.py -> build\bdist.win-amd64\wheel\.\travel_concierge_api\middleware
+copying build\lib\travel_concierge_api\middleware\request_context.py -> build\bdist.win-amd64\wheel\.\travel_concierge_api\middleware
+copying build\lib\travel_concierge_api\middleware\__init__.py -> build\bdist.win-amd64\wheel\.\travel_concierge_api\middleware
+copying build\lib\travel_concierge_api\__init__.py -> build\bdist.win-amd64\wheel\.\travel_concierge_api
+creating build\bdist.win-amd64\wheel\travel_concierge_database
+copying build\lib\travel_concierge_database\migration.py -> build\bdist.win-amd64\wheel\.\travel_concierge_database
+creating build\bdist.win-amd64\wheel\travel_concierge_database\migrations
+copying build\lib\travel_concierge_database\migrations\alembic.ini -> build\bdist.win-amd64\wheel\.\travel_concierge_database\migrations
+copying build\lib\travel_concierge_database\migrations\env.py -> build\bdist.win-amd64\wheel\.\travel_concierge_database\migrations
+copying build\lib\travel_concierge_database\migrations\script.py.mako -> build\bdist.win-amd64\wheel\.\travel_concierge_database\migrations
+creating build\bdist.win-amd64\wheel\travel_concierge_database\migrations\versions
+copying build\lib\travel_concierge_database\migrations\versions\20261201_0001_trip_drafts.py -> build\bdist.win-amd64\wheel\.\travel_concierge_database\migrations\versions
+copying build\lib\travel_concierge_database\migrations\versions\20261221_0002_accounts.py -> build\bdist.win-amd64\wheel\.\travel_concierge_database\migrations\versions
+creating build\bdist.win-amd64\wheel\travel_concierge_database\models
+copying build\lib\travel_concierge_database\models\accounts.py -> build\bdist.win-amd64\wheel\.\travel_concierge_database\models
+copying build\lib\travel_concierge_database\models\trips.py -> build\bdist.win-amd64\wheel\.\travel_concierge_database\models
+copying build\lib\travel_concierge_database\models\__init__.py -> build\bdist.win-amd64\wheel\.\travel_concierge_database\models
+copying build\lib\travel_concierge_database\readiness.py -> build\bdist.win-amd64\wheel\.\travel_concierge_database
+creating build\bdist.win-amd64\wheel\travel_concierge_database\repositories
+copying build\lib\travel_concierge_database\repositories\accounts.py -> build\bdist.win-amd64\wheel\.\travel_concierge_database\repositories
+copying build\lib\travel_concierge_database\repositories\trips.py -> build\bdist.win-amd64\wheel\.\travel_concierge_database\repositories
+copying build\lib\travel_concierge_database\repositories\__init__.py -> build\bdist.win-amd64\wheel\.\travel_concierge_database\repositories
+copying build\lib\travel_concierge_database\session.py -> build\bdist.win-amd64\wheel\.\travel_concierge_database
+copying build\lib\travel_concierge_database\__init__.py -> build\bdist.win-amd64\wheel\.\travel_concierge_database
+creating build\bdist.win-amd64\wheel\travel_concierge_domain
+copying build\lib\travel_concierge_domain\accounts.py -> build\bdist.win-amd64\wheel\.\travel_concierge_domain
+creating build\bdist.win-amd64\wheel\travel_concierge_domain\trips
+copying build\lib\travel_concierge_domain\trips\__init__.py -> build\bdist.win-amd64\wheel\.\travel_concierge_domain\trips
+copying build\lib\travel_concierge_domain\__init__.py -> build\bdist.win-amd64\wheel\.\travel_concierge_domain
+creating build\bdist.win-amd64\wheel\travel_concierge_security
+copying build\lib\travel_concierge_security\identity.py -> build\bdist.win-amd64\wheel\.\travel_concierge_security
+copying build\lib\travel_concierge_security\__init__.py -> build\bdist.win-amd64\wheel\.\travel_concierge_security
+creating build\bdist.win-amd64\wheel\travel_concierge_shared
+copying build\lib\travel_concierge_shared\config.py -> build\bdist.win-amd64\wheel\.\travel_concierge_shared
+copying build\lib\travel_concierge_shared\database_targets.py -> build\bdist.win-amd64\wheel\.\travel_concierge_shared
+copying build\lib\travel_concierge_shared\exceptions.py -> build\bdist.win-amd64\wheel\.\travel_concierge_shared
+creating build\bdist.win-amd64\wheel\travel_concierge_shared\schemas
+copying build\lib\travel_concierge_shared\schemas\accounts.py -> build\bdist.win-amd64\wheel\.\travel_concierge_shared\schemas
+copying build\lib\travel_concierge_shared\schemas\errors.py -> build\bdist.win-amd64\wheel\.\travel_concierge_shared\schemas
+copying build\lib\travel_concierge_shared\schemas\health.py -> build\bdist.win-amd64\wheel\.\travel_concierge_shared\schemas
+copying build\lib\travel_concierge_shared\schemas\trips.py -> build\bdist.win-amd64\wheel\.\travel_concierge_shared\schemas
+copying build\lib\travel_concierge_shared\schemas\__init__.py -> build\bdist.win-amd64\wheel\.\travel_concierge_shared\schemas
+copying build\lib\travel_concierge_shared\__init__.py -> build\bdist.win-amd64\wheel\.\travel_concierge_shared
+warning: install_lib: byte-compiling is disabled, skipping.
+
+running install_egg_info
+running egg_info
+creating travel_concierge_backend.egg-info
+writing travel_concierge_backend.egg-info\PKG-INFO
+writing dependency_links to travel_concierge_backend.egg-info\dependency_links.txt
+writing requirements to travel_concierge_backend.egg-info\requires.txt
+writing top-level names to travel_concierge_backend.egg-info\top_level.txt
+writing manifest file 'travel_concierge_backend.egg-info\SOURCES.txt'
+reading manifest file 'travel_concierge_backend.egg-info\SOURCES.txt'
+writing manifest file 'travel_concierge_backend.egg-info\SOURCES.txt'
+Copying travel_concierge_backend.egg-info to build\bdist.win-amd64\wheel\.\travel_concierge_backend-0.1.0-py3.11.egg-info
+running install_scripts
+creating build\bdist.win-amd64\wheel\travel_concierge_backend-0.1.0.dist-info\WHEEL
+creating 'C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\qualification-20261222\\dist\\.tmp-el7tqyjh\\travel_concierge_backend-0.1.0-py3-none-any.whl' and adding 'build\\bdist.win-amd64\\wheel' to it
+adding 'travel_concierge_api/__init__.py'
+adding 'travel_concierge_api/lifespan.py'
+adding 'travel_concierge_api/main.py'
+adding 'travel_concierge_api/api/__init__.py'
+adding 'travel_concierge_api/api/dependencies.py'
+adding 'travel_concierge_api/api/health.py'
+adding 'travel_concierge_api/api/v1/__init__.py'
+adding 'travel_concierge_api/api/v1/accounts.py'
+adding 'travel_concierge_api/api/v1/trips.py'
+adding 'travel_concierge_api/middleware/__init__.py'
+adding 'travel_concierge_api/middleware/errors.py'
+adding 'travel_concierge_api/middleware/request_context.py'
+adding 'travel_concierge_database/__init__.py'
+adding 'travel_concierge_database/migration.py'
+adding 'travel_concierge_database/readiness.py'
+adding 'travel_concierge_database/session.py'
+adding 'travel_concierge_database/migrations/alembic.ini'
+adding 'travel_concierge_database/migrations/env.py'
+adding 'travel_concierge_database/migrations/script.py.mako'
+adding 'travel_concierge_database/migrations/versions/20261201_0001_trip_drafts.py'
+adding 'travel_concierge_database/migrations/versions/20261221_0002_accounts.py'
+adding 'travel_concierge_database/models/__init__.py'
+adding 'travel_concierge_database/models/accounts.py'
+adding 'travel_concierge_database/models/trips.py'
+adding 'travel_concierge_database/repositories/__init__.py'
+adding 'travel_concierge_database/repositories/accounts.py'
+adding 'travel_concierge_database/repositories/trips.py'
+adding 'travel_concierge_domain/__init__.py'
+adding 'travel_concierge_domain/accounts.py'
+adding 'travel_concierge_domain/trips/__init__.py'
+adding 'travel_concierge_security/__init__.py'
+adding 'travel_concierge_security/identity.py'
+adding 'travel_concierge_shared/__init__.py'
+adding 'travel_concierge_shared/config.py'
+adding 'travel_concierge_shared/database_targets.py'
+adding 'travel_concierge_shared/exceptions.py'
+adding 'travel_concierge_shared/schemas/__init__.py'
+adding 'travel_concierge_shared/schemas/accounts.py'
+adding 'travel_concierge_shared/schemas/errors.py'
+adding 'travel_concierge_shared/schemas/health.py'
+adding 'travel_concierge_shared/schemas/trips.py'
+adding 'travel_concierge_backend-0.1.0.dist-info/METADATA'
+adding 'travel_concierge_backend-0.1.0.dist-info/WHEEL'
+adding 'travel_concierge_backend-0.1.0.dist-info/top_level.txt'
+adding 'travel_concierge_backend-0.1.0.dist-info/RECORD'
+removing build\bdist.win-amd64\wheel
+Successfully built C:\Users\VaVa\Desktop\travel-concierge-ai\tmp\milestone-3e-accounts\qualification-20261222\dist\travel_concierge_backend-0.1.0-py3-none-any.whl

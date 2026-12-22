@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-21",
+  "provenance": "Observed local tool output; compact summary, not a recovered raw log",
+  "command": "tmp/milestone-3d1/editable/Scripts/python.exe -I -B -m pytest tests/unit tests/contract -q --tb=short --show-capture=no -p no:cacheprovider --basetemp C:/Users/VaVa/AppData/Local/Temp/vscode-agent-codex-sandbox-dn09Me/3e-offline-001",
+  "exit_code": 1,
+  "passed": 396,
+  "failed": 1,
+  "failure": "tests/unit/test_identity.py::test_verifier_construction_and_production_routes_remain_unconfigured_by_default, line 494",
+  "root_cause": "The historical exact OpenAPI path-set assertion predates the two authorized account endpoints. Verifier-default and existing anonymous trip assertions must remain unchanged.",
+  "planned_correction": "Add only /api/v1/accounts and /api/v1/me to that test's expected path set; do not change the accepted verifier or its negative tests.",
+  "warning": "Existing Starlette/httpx deprecation; dependency versions unchanged."
+}

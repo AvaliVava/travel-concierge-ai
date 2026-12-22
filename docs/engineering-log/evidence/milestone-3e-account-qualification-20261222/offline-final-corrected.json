@@ -1,0 +1,22 @@
+{
+  "command": [
+    "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tmp\\milestone-3e-accounts\\editable-check\\Scripts\\python.exe",
+    "-I",
+    "-B",
+    "-m",
+    "pytest",
+    "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tests\\unit",
+    "C:\\Users\\VaVa\\Desktop\\travel-concierge-ai\\tests\\contract",
+    "-q",
+    "--tb=short",
+    "--show-capture=no",
+    "-p",
+    "no:cacheprovider",
+    "--basetemp",
+    "C:\\Users\\VaVa\\AppData\\Local\\Temp\\vscode-agent-codex-sandbox-ygZWjV\\3e-qualification-20261222\\pytest"
+  ],
+  "cwd": "C:\\Users\\VaVa\\AppData\\Local\\Temp\\vscode-agent-codex-sandbox-ygZWjV\\3e-qualification-20261222",
+  "exit_code": 0,
+  "stdout_stderr_sha256": "0f2a962846125e23a9e387f2e0ba6ab1c85159318c15183920b21237b2879a57",
+  "recorded_utc": "2026-12-21T22:27:07.506754+00:00"
+}

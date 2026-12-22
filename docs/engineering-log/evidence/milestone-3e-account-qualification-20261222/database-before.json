@@ -1,0 +1,541 @@
+{
+  "cluster": {
+    "container_id": "a4dcc88542a01f3a7daba799c279a9f110a5d0d8d264eb6a96bafbb932ad2d4b",
+    "image": "postgres:18.7-trixie@sha256:32f5fdbf4d27ebe0d4552313126a593400f40b21bff207e43617b2305838bce3",
+    "volume": "travel-concierge-ai-local-pg18-data",
+    "roles": {
+      "api": {
+        "database": "travel_concierge_dev",
+        "user": "tc_api",
+        "privileges": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "migration": {
+        "database": "travel_concierge_dev",
+        "user": "tc_migration",
+        "privileges": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "allocator": {
+        "database": "travel_concierge_test_admin",
+        "user": "tc_test_allocator",
+        "privileges": [
+          false,
+          true,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "system_identifier": "7714354641624707115"
+  },
+  "preserved_databases": {
+    "travel_concierge_dev": {
+      "oid": 16387,
+      "owner": "tc_migration",
+      "marker": null,
+      "tables": [],
+      "rows": {}
+    },
+    "travel_concierge_test_2a4a1dcd8a58435cb7f0b60f2c543e4b": {
+      "oid": 16529,
+      "owner": "tc_migration",
+      "marker": "travel-concierge-ai:checkpoint-2d:ac7003bb15b541f1b18f4435181031be",
+      "tables": [
+        "alembic_version",
+        "trip_drafts"
+      ],
+      "rows": {
+        "alembic_version": {
+          "count": 1,
+          "sha256": "e25aba3037f667edfb19edfa92b8d96446939316544ce7259cd551e777ed1804"
+        },
+        "trip_drafts": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      }
+    },
+    "travel_concierge_test_386914d24a614fdfbde35c4bc66618be": {
+      "oid": 16438,
+      "owner": "tc_migration",
+      "marker": "travel-concierge-ai:checkpoint-2d:26a30bfc4a174de580be3ec88c609832",
+      "tables": [
+        "alembic_version",
+        "trip_drafts"
+      ],
+      "rows": {
+        "alembic_version": {
+          "count": 1,
+          "sha256": "e25aba3037f667edfb19edfa92b8d96446939316544ce7259cd551e777ed1804"
+        },
+        "trip_drafts": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      }
+    },
+    "travel_concierge_test_461f62ffb8d74871b577d9ea76e73b27": {
+      "oid": 16394,
+      "owner": "tc_migration",
+      "marker": "travel-concierge-ai:checkpoint-2d:5bfd1349277b40fbbbbd817dabe1a42f",
+      "tables": [
+        "alembic_version",
+        "trip_drafts"
+      ],
+      "rows": {
+        "alembic_version": {
+          "count": 1,
+          "sha256": "e25aba3037f667edfb19edfa92b8d96446939316544ce7259cd551e777ed1804"
+        },
+        "trip_drafts": {
+          "count": 1,
+          "sha256": "746e496993b7e9c22361722eebb16b8e2bd5048e920726d3042847d71b89621c"
+        }
+      }
+    },
+    "travel_concierge_test_55998fc596f04f56a60b7a2cc1a17ce5": {
+      "oid": 24588,
+      "owner": "tc_migration",
+      "marker": "travel-concierge-ai:checkpoint-2d:aa3c8207662b42edaee91de3c4d2bff3",
+      "tables": [
+        "alembic_version",
+        "trip_drafts"
+      ],
+      "rows": {
+        "alembic_version": {
+          "count": 1,
+          "sha256": "e25aba3037f667edfb19edfa92b8d96446939316544ce7259cd551e777ed1804"
+        },
+        "trip_drafts": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      }
+    },
+    "travel_concierge_test_65dbae954b814a62a0f47d7a07232069": {
+      "oid": 16531,
+      "owner": "tc_migration",
+      "marker": "travel-concierge-ai:checkpoint-2d:5ef28d0c66064893919530f83f0e3334",
+      "tables": [
+        "alembic_version",
+        "trip_drafts"
+      ],
+      "rows": {
+        "alembic_version": {
+          "count": 1,
+          "sha256": "e25aba3037f667edfb19edfa92b8d96446939316544ce7259cd551e777ed1804"
+        },
+        "trip_drafts": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      }
+    },
+    "travel_concierge_test_6c0ca0e5d0bf4261a1f928715a23d4bf": {
+      "oid": 16440,
+      "owner": "tc_migration",
+      "marker": "travel-concierge-ai:checkpoint-2d:72c15d47886a4796b98f513dc39dcb53",
+      "tables": [
+        "alembic_version",
+        "trip_drafts"
+      ],
+      "rows": {
+        "alembic_version": {
+          "count": 1,
+          "sha256": "e25aba3037f667edfb19edfa92b8d96446939316544ce7259cd551e777ed1804"
+        },
+        "trip_drafts": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      }
+    },
+    "travel_concierge_test_7219fed1fb884528ae401ebcf1d35c81": {
+      "oid": 16439,
+      "owner": "tc_migration",
+      "marker": "travel-concierge-ai:checkpoint-2d:87596286fbc94ae295ec581d549346bb",
+      "tables": [
+        "alembic_version",
+        "trip_drafts"
+      ],
+      "rows": {
+        "alembic_version": {
+          "count": 1,
+          "sha256": "e25aba3037f667edfb19edfa92b8d96446939316544ce7259cd551e777ed1804"
+        },
+        "trip_drafts": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      }
+    },
+    "travel_concierge_test_93fd2a43280e4d5d86b2a58a630c93f6": {
+      "oid": 16411,
+      "owner": "tc_migration",
+      "marker": "travel-concierge-ai:checkpoint-2d:3c33a507a0ea4d4fa9c4075ff25b2d9e",
+      "tables": [
+        "alembic_version",
+        "trip_drafts"
+      ],
+      "rows": {
+        "alembic_version": {
+          "count": 1,
+          "sha256": "e25aba3037f667edfb19edfa92b8d96446939316544ce7259cd551e777ed1804"
+        },
+        "trip_drafts": {
+          "count": 1,
+          "sha256": "bd18b78c0908064571d1020c71384714ab010e7ec7c4a338b2d91c25ae8aa9dc"
+        }
+      }
+    },
+    "travel_concierge_test_9b4da27970284e7d9e0c0d0857bfc89d": {
+      "oid": 24587,
+      "owner": "tc_migration",
+      "marker": "travel-concierge-ai:checkpoint-2d:e9f66c0bcf2042c1aa49a62fafae3934",
+      "tables": [
+        "alembic_version",
+        "trip_drafts"
+      ],
+      "rows": {
+        "alembic_version": {
+          "count": 1,
+          "sha256": "e25aba3037f667edfb19edfa92b8d96446939316544ce7259cd551e777ed1804"
+        },
+        "trip_drafts": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      }
+    },
+    "travel_concierge_test_admin": {
+      "oid": 16388,
+      "owner": "tc_test_allocator",
+      "marker": null,
+      "tables": [],
+      "rows": {}
+    },
+    "travel_concierge_test_c5883e37d4d5486a9cf269f93c816ee0": {
+      "oid": 16610,
+      "owner": "tc_migration",
+      "marker": "travel-concierge-ai:checkpoint-2d:e1e03474fcca46f4b38036d09be1ec07",
+      "tables": [
+        "alembic_version",
+        "trip_drafts"
+      ],
+      "rows": {
+        "alembic_version": {
+          "count": 1,
+          "sha256": "e25aba3037f667edfb19edfa92b8d96446939316544ce7259cd551e777ed1804"
+        },
+        "trip_drafts": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      }
+    },
+    "travel_concierge_test_cd274977b1a740f592bf97e5585d47fb": {
+      "oid": 24586,
+      "owner": "tc_migration",
+      "marker": "travel-concierge-ai:checkpoint-2d:e3f84eaaadb34dcf9f37abc157c920ec",
+      "tables": [
+        "alembic_version",
+        "trip_drafts"
+      ],
+      "rows": {
+        "alembic_version": {
+          "count": 1,
+          "sha256": "e25aba3037f667edfb19edfa92b8d96446939316544ce7259cd551e777ed1804"
+        },
+        "trip_drafts": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      }
+    },
+    "travel_concierge_test_d6f6406b748b4c6c97a82c8d64d975a6": {
+      "oid": 16612,
+      "owner": "tc_migration",
+      "marker": "travel-concierge-ai:checkpoint-2d:a097e5bb45dd4d998c0ceb35e3def2d3",
+      "tables": [
+        "alembic_version",
+        "trip_drafts"
+      ],
+      "rows": {
+        "alembic_version": {
+          "count": 1,
+          "sha256": "e25aba3037f667edfb19edfa92b8d96446939316544ce7259cd551e777ed1804"
+        },
+        "trip_drafts": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      }
+    },
+    "travel_concierge_test_e334c1ef16c0415f895359f3d235a4a0": {
+      "oid": 16530,
+      "owner": "tc_migration",
+      "marker": "travel-concierge-ai:checkpoint-2d:a14e32c08351408a9dbc4500db251b13",
+      "tables": [
+        "alembic_version",
+        "trip_drafts"
+      ],
+      "rows": {
+        "alembic_version": {
+          "count": 1,
+          "sha256": "e25aba3037f667edfb19edfa92b8d96446939316544ce7259cd551e777ed1804"
+        },
+        "trip_drafts": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      }
+    },
+    "travel_concierge_test_f37d6d0070f3413b9d6cd1c3ba76c17e": {
+      "oid": 16611,
+      "owner": "tc_migration",
+      "marker": "travel-concierge-ai:checkpoint-2d:8e8dcdfbb0da435ca778c686484c54da",
+      "tables": [
+        "alembic_version",
+        "trip_drafts"
+      ],
+      "rows": {
+        "alembic_version": {
+          "count": 1,
+          "sha256": "e25aba3037f667edfb19edfa92b8d96446939316544ce7259cd551e777ed1804"
+        },
+        "trip_drafts": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      }
+    },
+    "travel_concierge_test_e3c745deb5f54c6b9f2a51c3d5fac928": {
+      "oid": 32778,
+      "owner": "tc_migration",
+      "marker": "travel-concierge-ai:milestone-3e-accounts:73c69f53dfb3442686aba78aa02112c3",
+      "tables": [
+        "accounts",
+        "alembic_version",
+        "trip_drafts"
+      ],
+      "rows": {
+        "accounts": {
+          "count": 6,
+          "sha256": "e5ad6f368b4f3d0385f285df9a31fdeb561960c7814d097c541e1df37d70dcaf"
+        },
+        "alembic_version": {
+          "count": 1,
+          "sha256": "be9ed24d1c224d119fc52866e0d0ac0f223c77fce3ce6bfc6be4cc92bb0bd33e"
+        },
+        "trip_drafts": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      }
+    },
+    "travel_concierge_test_46e3f0c78b24404ba797364377f16e98": {
+      "oid": 32779,
+      "owner": "tc_migration",
+      "marker": "travel-concierge-ai:milestone-3e-accounts:163378919fb745ecb7d636c8d5508a6a",
+      "tables": [
+        "accounts",
+        "alembic_version",
+        "trip_drafts"
+      ],
+      "rows": {
+        "accounts": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "alembic_version": {
+          "count": 1,
+          "sha256": "be9ed24d1c224d119fc52866e0d0ac0f223c77fce3ce6bfc6be4cc92bb0bd33e"
+        },
+        "trip_drafts": {
+          "count": 1,
+          "sha256": "3be129bf10625537308ce231e32973dcbbb30caa5b45c4bc79a5fff562047d01"
+        }
+      }
+    },
+    "travel_concierge_test_c9844558ea2647919f874675ddf28887": {
+      "oid": 32780,
+      "owner": "tc_migration",
+      "marker": "travel-concierge-ai:milestone-3e-accounts:94096251961d43ce9822a62a25d704b1",
+      "tables": [
+        "accounts",
+        "alembic_version",
+        "trip_drafts"
+      ],
+      "rows": {
+        "accounts": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "alembic_version": {
+          "count": 1,
+          "sha256": "be9ed24d1c224d119fc52866e0d0ac0f223c77fce3ce6bfc6be4cc92bb0bd33e"
+        },
+        "trip_drafts": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      }
+    },
+    "travel_concierge_test_682f9ea8945a44f4b8e33ca6c20b229c": {
+      "oid": 32886,
+      "owner": "tc_migration",
+      "marker": "travel-concierge-ai:milestone-3e-accounts:841a31555b5e4ba681c5a2409449cfb5",
+      "tables": [
+        "accounts",
+        "alembic_version",
+        "trip_drafts"
+      ],
+      "rows": {
+        "accounts": {
+          "count": 6,
+          "sha256": "be3ba79cc841d1ae962cf2f233d327c832f961504bb6d28f5cfe875f917613b7"
+        },
+        "alembic_version": {
+          "count": 1,
+          "sha256": "be9ed24d1c224d119fc52866e0d0ac0f223c77fce3ce6bfc6be4cc92bb0bd33e"
+        },
+        "trip_drafts": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      }
+    },
+    "travel_concierge_test_01201297010f41a0823c83a9dc480f54": {
+      "oid": 32887,
+      "owner": "tc_migration",
+      "marker": "travel-concierge-ai:milestone-3e-accounts:e4219040a9e44894a06319d6f1b4d2b6",
+      "tables": [
+        "accounts",
+        "alembic_version",
+        "trip_drafts"
+      ],
+      "rows": {
+        "accounts": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "alembic_version": {
+          "count": 1,
+          "sha256": "be9ed24d1c224d119fc52866e0d0ac0f223c77fce3ce6bfc6be4cc92bb0bd33e"
+        },
+        "trip_drafts": {
+          "count": 1,
+          "sha256": "b2699b00ae3085a59cdc65f908e6f7539c1a9e367efa349d3ec330a358016d36"
+        }
+      }
+    },
+    "travel_concierge_test_8f4c51466ace442e8208caf289cba92b": {
+      "oid": 32888,
+      "owner": "tc_migration",
+      "marker": "travel-concierge-ai:milestone-3e-accounts:df9a68b13c414180809370e496ddd48d",
+      "tables": [
+        "accounts",
+        "alembic_version",
+        "trip_drafts"
+      ],
+      "rows": {
+        "accounts": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "alembic_version": {
+          "count": 1,
+          "sha256": "be9ed24d1c224d119fc52866e0d0ac0f223c77fce3ce6bfc6be4cc92bb0bd33e"
+        },
+        "trip_drafts": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      }
+    },
+    "travel_concierge_test_652fc429c9db41e48e74c71505898e4b": {
+      "oid": 32994,
+      "owner": "tc_migration",
+      "marker": "travel-concierge-ai:milestone-3e-accounts:6d686a28b58341e881d7b926ec8910d2",
+      "tables": [
+        "accounts",
+        "alembic_version",
+        "trip_drafts"
+      ],
+      "rows": {
+        "accounts": {
+          "count": 6,
+          "sha256": "fa5f59cf3c0f1a32824f5d9ee446574bbe2a211c5943d2737159993a91ebdfbe"
+        },
+        "alembic_version": {
+          "count": 1,
+          "sha256": "be9ed24d1c224d119fc52866e0d0ac0f223c77fce3ce6bfc6be4cc92bb0bd33e"
+        },
+        "trip_drafts": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      }
+    },
+    "travel_concierge_test_67e7071913864d5796cd71f40188c011": {
+      "oid": 32995,
+      "owner": "tc_migration",
+      "marker": "travel-concierge-ai:milestone-3e-accounts:be3dd9a706f54f36816079cc4ae50787",
+      "tables": [
+        "accounts",
+        "alembic_version",
+        "trip_drafts"
+      ],
+      "rows": {
+        "accounts": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "alembic_version": {
+          "count": 1,
+          "sha256": "be9ed24d1c224d119fc52866e0d0ac0f223c77fce3ce6bfc6be4cc92bb0bd33e"
+        },
+        "trip_drafts": {
+          "count": 1,
+          "sha256": "5cf746119ef4bc1f72086e8cb3eed161ecca990e13bd55436a0332ffc44a982f"
+        }
+      }
+    },
+    "travel_concierge_test_0d4f1cade2594d2fb339d3c89177c051": {
+      "oid": 32996,
+      "owner": "tc_migration",
+      "marker": "travel-concierge-ai:milestone-3e-accounts:0c2a067905464753befd93eb413bd084",
+      "tables": [
+        "accounts",
+        "alembic_version",
+        "trip_drafts"
+      ],
+      "rows": {
+        "accounts": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "alembic_version": {
+          "count": 1,
+          "sha256": "be9ed24d1c224d119fc52866e0d0ac0f223c77fce3ce6bfc6be4cc92bb0bd33e"
+        },
+        "trip_drafts": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      }
+    }
+  }
+}

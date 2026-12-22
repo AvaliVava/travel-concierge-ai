@@ -1,0 +1,14 @@
+..F                                                                      [100%]
+================================== FAILURES ===================================
+_ test_repository_read_preserves_exact_identity_values[https://accounts.example.invalid/realms/synthetic-other-CaseSensitive] _
+..\..\..\tests\unit\test_accounts.py:89: in test_repository_read_preserves_exact_identity_values
+    assert statement.params == {"issuer_1": issuer, "subject_1": subject}
+E   AssertionError: assert {'issuer_1': ...aseSensitive'} == {'issuer_1': ...aseSensitive'}
+E     
+E     Omitting 1 identical items, use -vv to show
+E     Differing items:
+E     {'issuer_1': 'https://accounts.example.invalid/realms/synthetic'} != {'issuer_1': 'https://accounts.example.invalid/realms/synthetic-other'}
+E     Use -v to get more diff
+=========================== short test summary info ===========================
+FAILED ..\..\..\tests\unit\test_accounts.py::test_repository_read_preserves_exact_identity_values[https://accounts.example.invalid/realms/synthetic-other-CaseSensitive]
+1 failed, 2 passed, 34 deselected in 0.27s

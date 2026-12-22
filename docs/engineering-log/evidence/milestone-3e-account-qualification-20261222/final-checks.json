@@ -1,0 +1,36 @@
+{
+  "branch": "feat/milestone-3e-account-foundation",
+  "head": "db62f333a393c3832c1161cf5cf3ce21e08da6e5",
+  "git_changed_paths": 136,
+  "modified": 16,
+  "untracked": 120,
+  "staged": 0,
+  "conflicts": 0,
+  "corrected_existing_paths": [
+    "database/readiness.py",
+    "docs/development/ACCOUNT_FOUNDATION.md",
+    "docs/development/CODEX_PROJECT_CONTINUITY.md",
+    "docs/engineering-log/MILESTONE_3E_ACCOUNT_FOUNDATION_BASELINE.md",
+    "tests/integration/test_account_foundation.py",
+    "tests/unit/test_accounts.py"
+  ],
+  "OPEN_identifiers_preserved": 17,
+  "prior_manifest_entries_verified": 41,
+  "prior_checksum_entries_verified": 42,
+  "privacy_screen": "No configured credential values, DSNs, private keys or bearer-token patterns found; limited checks, not comprehensive assurance.",
+  "protected_files_verified": 38338,
+  "preserved_databases": 25,
+  "new_database_oids": [
+    40970,
+    40971,
+    40972
+  ],
+  "offline_passed": 416,
+  "live_passed": 30,
+  "independent_audit_performed": false,
+  "independent_backup": "pending separate authorization",
+  "notes": [
+    "Sealed original evidence unchanged.",
+    "Fresh dependency-cache installation unavailable; wheel environment recovery recorded separately."
+  ]
+}
